@@ -1,0 +1,1673 @@
+# DEVELOPMENT BRIEF
+## Achala IT Solutions — Middle East Expansion
+### Interactive Executive Proposal Walkthrough
+
+---
+
+# 1. Project objective
+
+Design and develop a premium, self-contained, interactive executive presentation application for a commercial discussion with the Founder & CEO and Chief Growth Officer of Achala IT Solutions.
+
+This application will be used during a management meeting to present and discuss a proposed six-month Middle East market development and revenue acquisition engagement.
+
+This is **not** a CRM application, market intelligence platform, business administration portal or enterprise financial planning system.
+
+It is an interactive commercial proposal walkthrough designed to demonstrate:
+
+- Understanding of Achala's business and service capabilities.
+- Understanding of the UAE and Middle East enterprise market.
+- A structured customer acquisition strategy.
+- Practical enterprise sales execution.
+- Account-specific commercial intelligence.
+- Consulting, pre-sales and solutioning capabilities.
+- Commercial accountability.
+- Financial transparency.
+- Performance-linked commitment.
+- Readiness to execute the proposed engagement.
+
+The application must have the sophistication of an executive presentation prepared by a senior technology consulting professional.
+
+The underlying business content is more important than the number of features.
+
+---
+
+# 2. Reference documents
+
+Three documents will be supplied as the primary information sources.
+
+| Reference | Description | Purpose |
+|---|---|---|
+| Document A | UAE GTM, Sales and Revenue Generation Proposal | Commercial strategy, execution, investment and proposed engagement terms |
+| Document B | Strategic Account Acquisition Playbook | Ten detailed strategic account pursuits |
+| Document C | Strategic Account Working Thesis — Excel | Detailed research, account intelligence, commercial assumptions and opportunity calculations |
+
+## 2.1 Mandatory document analysis
+
+Before developing the application:
+
+1. Read Document A in its entirety.
+2. Read Document B in its entirety.
+3. Analyse every worksheet in Document C.
+4. Extract all relevant commercial information.
+5. Understand the relationship between the three documents.
+6. Reconcile commercial figures across the documents.
+7. Identify discrepancies before implementing any calculations.
+8. Create an internal content and financial validation matrix.
+9. Establish the authoritative source for every commercial figure.
+10. Map the extracted content to the proposed presentation sections.
+
+Document A governs the proposed commercial engagement and investment terms.
+
+Documents B and C govern strategic account intelligence and supporting opportunity assumptions.
+
+Where conflicting information exists, do not silently choose a value or invent a reconciliation. Identify the discrepancy for review.
+
+## 2.2 Information integrity
+
+Do not invent:
+
+- Market population statistics.
+- Customer requirements.
+- Qualified opportunities.
+- Confirmed customer meetings.
+- Customer relationships.
+- Existing sales pipeline.
+- Conversion benchmarks.
+- Customer budgets.
+- Achala service capabilities.
+- Technology partnerships.
+- Delivery credentials.
+- Customer references.
+- Commercial commitments.
+
+Clearly distinguish documented facts, proposed activities, illustrative scenarios and matters requiring validation.
+
+---
+
+# 3. Target audience
+
+The application is intended for:
+
+**Mr. Rajesh Raju**  
+Founder & CEO  
+Achala IT Solutions
+
+**Mr. Srinivas Adur**  
+Chief Growth Officer  
+Achala IT Solutions
+
+Presented by:
+
+**Ravi Shanker Pisupati**  
+Onsite Sales Consultant
+
+The audience consists of senior executives who understand business strategy, enterprise technology services, commercial economics and organisational management.
+
+Do not explain basic business terminology unnecessarily.
+
+Every section must contribute to an executive discussion or management decision.
+
+---
+
+# 4. Design philosophy
+
+## 4.1 Visual identity
+
+Use Achala's official logo and derive the visual palette from the supplied logo or verified official brand assets.
+
+The primary design palette should consist of:
+
+- Pure white.
+- Black.
+- Achala's official red.
+- Neutral grey.
+- Light grey for section differentiation.
+
+Use black instead of dark green.
+
+Avoid introducing unrelated brand colours.
+
+## 4.2 Design standards
+
+The application should have:
+
+- Premium executive presentation aesthetics.
+- Strong typography.
+- Consistent alignment.
+- Clearly structured information.
+- Professional commercial charts.
+- Meaningful diagrams.
+- Sufficient white space.
+- Clear numerical hierarchy.
+- Consistent visual language.
+- High-quality desktop presentation layout.
+
+Avoid:
+
+- Generic administrative dashboard designs.
+- Excessive rounded cards.
+- Decorative gradients.
+- Stock photography.
+- Futuristic AI graphics.
+- Unnecessary icons.
+- Animated backgrounds.
+- Neon colours.
+- Excessive shadows.
+- Decorative charts without business relevance.
+- Large empty spaces.
+- Repetitive KPI cards.
+- Generic marketing statements.
+
+Use white as the dominant background, black for primary typography and Achala red for important emphasis and selected visual elements.
+
+## 4.3 Information density
+
+Do not oversimplify the business content.
+
+The interface must accommodate meaningful commercial depth without overwhelming the user.
+
+Use three information levels:
+
+**Level 1 — Executive information**
+
+The primary content necessary to understand the commercial proposition.
+
+**Level 2 — Interactive commercial detail**
+
+Account strategies, industry propositions, acquisition routes and financial scenarios.
+
+**Level 3 — Supporting evidence**
+
+Detailed document references, underlying calculations and supporting research.
+
+Important commercial information must not be hidden inside excessive expandable sections.
+
+Only supporting technical detail should be collapsed by default.
+
+---
+
+# 5. Application architecture
+
+Develop a completely fresh application.
+
+Do not reuse code, calculation engines, layouts or architecture from any previous version of the Achala portal.
+
+Use a simple, maintainable architecture comprising:
+
+- HTML5.
+- CSS3.
+- JavaScript.
+- Structured JSON data.
+- SVG-based business diagrams and charts where appropriate.
+
+The final deliverable must be a standalone HTML application that can operate locally in a browser without requiring a server.
+
+It must not require:
+
+- Internet connectivity for its core presentation functionality.
+- Database infrastructure.
+- User registration.
+- Login.
+- API keys.
+- Paid services.
+- External AI models.
+- Backend deployment.
+
+Embed all necessary assets or package them locally.
+
+The application should remain functional when opened directly on a Mac or Windows computer.
+
+Use modular JavaScript functions with clear separation between presentation, content, financial calculations and user interaction.
+
+---
+
+# 6. Opening presentation screen
+
+The application must always start with a dedicated presentation cover.
+
+Do not launch directly into the dashboard.
+
+## Cover content
+
+**Achala IT Solutions**
+
+# Middle East Market Expansion
+
+### Commercial Strategy, Market Development & Revenue Acquisition
+
+**180-Day Onsite Commercial Engagement**
+
+Presented by:
+
+Ravi Shanker Pisupati  
+Onsite Sales Consultant
+
+Submitted to:
+
+Mr. Rajesh Raju  
+Founder & CEO
+
+Mr. Srinivas Adur  
+Chief Growth Officer
+
+Confidential — Management Discussion
+
+Include one prominent button:
+
+**Begin Presentation**
+
+The cover should resemble the opening page of a premium consulting proposal.
+
+Use the official Achala logo prominently.
+
+The design must be professional, minimal and memorable.
+
+Provide an option to return to the cover from anywhere in the application.
+
+---
+
+# 7. Navigation structure
+
+The presentation should contain eight principal chapters.
+
+| Chapter | Presentation section |
+|---|---|
+| 01 | Executive Overview |
+| 02 | Target Market & Achala ICP |
+| 03 | Revenue Acquisition Strategy |
+| 04 | Strategic Account Pursuits |
+| 05 | Commercial Engagement Models |
+| 06 | Execution & Governance |
+| 07 | Investment & Performance Assurance |
+| 08 | Management Discussion |
+
+Supporting documents should be accessible through a separate document library button.
+
+Do not create dozens of additional navigation modules.
+
+Include:
+
+- Previous chapter.
+- Next chapter.
+- Direct chapter navigation.
+- Return to cover.
+- Full-screen presentation option where supported.
+- Supporting document access.
+
+Support keyboard navigation without interfering with interactive form controls.
+
+The presenter must be able to navigate naturally during a management conversation.
+
+---
+
+# 8. Chapter 01 — Executive Overview
+
+## Management question
+
+What is being proposed, why should Achala consider it, and what commercial outcomes are expected?
+
+The executive overview must communicate the complete commercial proposition.
+
+## 8.1 Primary commercial objective
+
+Display prominently:
+
+**AED 1,836,250**
+
+Six-month new-logo contract acquisition objective.
+
+Explain that this represents eligible signed contract value, rather than recognised revenue, collected cash or guaranteed business.
+
+## 8.2 Geographic mandate
+
+Present:
+
+- UAE as the primary onsite execution market.
+- Other Middle East markets as permitted within the documented engagement scope.
+- USA expansion as a subsequent strategic opportunity, subject to successful execution and management agreement.
+
+Do not include immediate USA revenue within the initial commercial mandate.
+
+## 8.3 Commercial acquisition structure
+
+Present a simple visual showing:
+
+| Acquisition category | Objective |
+|---|---:|
+| Direct and other non-partner acquisition | AED 1,285,375 |
+| Partner-led acquisition | AED 550,875 |
+| Total | AED 1,836,250 |
+
+Show the corresponding 70:30 commercial target allocation.
+
+## 8.4 Engagement proposition
+
+Explain the engagement as a comprehensive commercial mandate covering:
+
+- Market development.
+- Account identification.
+- Lead generation.
+- Customer acquisition.
+- Consulting.
+- Pre-sales.
+- Solution conceptualisation.
+- Proposal development.
+- Negotiation.
+- Commercial closure.
+- Delivery handover.
+
+The consultant is supported by an offshore SDR and Achala's technical, commercial and delivery organisation.
+
+## 8.5 Financial proposition
+
+Display the following prominently, subject to reconciliation with Document A:
+
+| Parameter | Value |
+|---|---:|
+| Scheduled programme investment | AED 178,048 |
+| Maximum base programme investment | AED 179,672 |
+| Maximum conditional performance-linked refund | AED 42,000 |
+| Sales commission | 2.85% |
+
+Make clear that the base programme investment ceiling does not include customer-project delivery investment or sales commission.
+
+## 8.6 Commercial execution model
+
+Create a professional process diagram:
+
+Market Intelligence → Demand Generation → Customer Discovery → Solutioning → Commercial Proposal → Negotiation → Signed Contract → Delivery Handover
+
+Show the consultant's commercial ownership throughout the process.
+
+Show the offshore CGO as the central coordination point and Achala's technical organisation as the approval authority for technical and delivery commitments.
+
+## 8.7 Value to Achala
+
+Explain the expected benefits beyond immediate signed business:
+
+- Regional market access.
+- Enterprise account intelligence.
+- Established customer relationships.
+- Partner ecosystem development.
+- Reusable sales enablement assets.
+- Validated opportunity pipeline.
+- Commercial learning.
+- Foundation for subsequent regional expansion.
+
+Do not assign invented monetary valuations to these assets.
+
+---
+
+# 9. Chapter 02 — Target Market & Achala ICP
+
+## Management question
+
+Which customers should Achala pursue, and what makes them commercially relevant?
+
+This chapter must demonstrate a clear understanding of Achala's business.
+
+It must not resemble a generic market research platform.
+
+## 9.1 Market universe
+
+Present the 36-industry framework from Document A or the supporting market planning information.
+
+Cover all seven UAE emirates where relevant.
+
+The market universe must remain independent of Achala's capabilities.
+
+Achala-specific prioritisation should be applied separately.
+
+Where the original proposal specifies 813 accounts, describe this as a proposed account coverage allocation.
+
+Do not represent it as a verified UAE enterprise population.
+
+## 9.2 Account segmentation
+
+Display the documented tier structure:
+
+| Segment | Planned coverage |
+|---|---:|
+| Tier 1 | 50 |
+| Tier 2 | 213 |
+| Tier 3 | 550 |
+| Total | 813 |
+
+Validate the allocation against the reference documents.
+
+The partner universe must be treated separately from the direct customer account universe.
+
+Explain the pursuit strategy for each tier.
+
+## 9.3 Ideal Customer Profile
+
+Create a structured Achala-specific ICP covering:
+
+- Enterprise scale.
+- Employee strength.
+- Revenue scale.
+- Technology complexity.
+- Business transformation requirements.
+- Existing technology ecosystem.
+- Offshore delivery suitability.
+- Procurement accessibility.
+- Decision-maker accessibility.
+- Commercial viability.
+- Service capability alignment.
+
+Where the proposal uses a preferred revenue threshold equivalent to ten million US dollars, display the AED equivalent of **AED 36.725 million**.
+
+Do not claim a verified count of companies meeting both the revenue and employee thresholds unless supporting evidence establishes that count.
+
+## 9.4 Interactive industry explorer
+
+Provide an industry selection interface.
+
+When an industry is selected, display:
+
+- Relevant industry characteristics.
+- Common business and technology challenges.
+- Achala's relevant documented capabilities.
+- Potential entry propositions.
+- Relevant buyer functions.
+- Indicative procurement considerations.
+- Commercial qualification questions.
+- Applicable strategic accounts.
+- Appropriate acquisition routes.
+- Capability limitations requiring validation.
+
+The experience should demonstrate what Achala can sell within the selected industry.
+
+Do not simply display generic industry descriptions.
+
+## 9.5 Industry-to-service capability matrix
+
+Create a visual matrix mapping priority industries against Achala's documented service capabilities.
+
+Potential service categories include:
+
+- Data engineering and analytics.
+- AI and GenAI.
+- Process automation.
+- Digital transformation.
+- Product and software engineering.
+- Quality engineering.
+- Industry 4.0 and industrial IoT.
+- Relevant enterprise application and managed engineering services.
+
+Use the actual service classifications established in the reference documents.
+
+Do not assume that every capability is available across every industry.
+
+Differentiate:
+
+- Documented delivery credentials.
+- Transferable engineering capability.
+- Conditional capability requiring offshore validation.
+- Opportunities not currently prioritised.
+
+This distinction is essential to commercial credibility.
+
+---
+
+# 10. Chapter 03 — Revenue Acquisition Strategy
+
+## Management question
+
+How will the consultant realistically acquire AED 1,836,250 in new business?
+
+This must be one of the strongest sections of the presentation.
+
+## 10.1 Five acquisition routes
+
+Present the proposed acquisition strategy:
+
+| Acquisition route | Commercial objective |
+|---|---:|
+| Professional relationships and executive referrals | AED 550,875 |
+| UAE delivery and implementation partners | AED 550,875 |
+| Direct strategic account acquisition | AED 367,250 |
+| Funded demand and procurement opportunities | AED 275,437.50 |
+| Campaign-generated opportunities | AED 91,812.50 |
+| Total | AED 1,836,250 |
+
+Validate the allocation against Document A.
+
+Each route should be selectable.
+
+Selecting a route should reveal:
+
+- Acquisition methodology.
+- Target customer profile.
+- Relevant service propositions.
+- Entry strategy.
+- Commercial opportunity types.
+- Key activities.
+- Dependencies.
+- Expected commercial challenges.
+- Required Achala support.
+- Qualification criteria.
+- Consultant responsibilities.
+
+Do not represent the target allocation as existing pipeline.
+
+## 10.2 Practical sales funnel
+
+The funnel must be designed around the working capacity of one onsite consultant.
+
+Do not reverse-engineer unrealistic activity levels solely to achieve the target.
+
+Use the following proposed capacity-led discussion scenario:
+
+| Funnel stage | Planning quantity |
+|---|---:|
+| Initial discovery meetings | 60 |
+| Qualified opportunities | 26 |
+| Commercial proposals | 15 |
+| Negotiation-stage opportunities | 8 |
+| Conditional contract wins | 4 |
+| Additional meetings and workshops | 48 |
+| Total customer meetings | 108 |
+| Average monthly meetings | 18 |
+| Average meetings per productive week | 4.5 |
+
+These figures are illustrative planning assumptions approved for discussion, not historical performance or established conversion benchmarks.
+
+Display the funnel graphically.
+
+Each funnel stage should be selectable and explain:
+
+- What the consultant does.
+- What the customer must confirm.
+- What commercial information is captured.
+- What deliverables are produced.
+- What offshore support is required.
+- What conditions permit progression to the next stage.
+
+## 10.3 Commercial scenario comparison
+
+Provide four selectable planning scenarios.
+
+| Parameter | No sales | Downside | Capacity-led | Target |
+|---|---:|---:|---:|---:|
+| Initial meetings | 48 | 48 | 60 | 72 |
+| Repeat meetings | 36 | 36 | 48 | 72 |
+| Monthly meetings | 14 | 14 | 18 | 24 |
+| Qualified opportunities | 16 | 16 | 26 | 36 |
+| Commercial proposals | 8 | 8 | 15 | 22 |
+| Conditional wins | 0 | 2 | 4 | 9 |
+| Signed business | AED 0 | AED 275,437.50 | AED 918,125 | AED 1,836,250 |
+| Full-term base refund | AED 42,000 | AED 35,700 | AED 21,000 | AED 0 |
+
+These are discussion scenarios, not forecasts.
+
+Changing the selected scenario should update its associated presentation visuals.
+
+Do not create arbitrary stage conversion calculators.
+
+Do not automatically increase meeting quantities to force achievement of the commercial target.
+
+## 10.4 Consultant productivity
+
+Present an indicative 40-hour working week.
+
+| Activity | Weekly allocation |
+|---|---:|
+| Customer meetings, preparation, travel and notes | 13.5 hours |
+| Solutioning and proposal development | 10 hours |
+| Research, follow-ups and partner activation | 7 hours |
+| Governance and offshore coordination | 4 hours |
+| Administration and contingency | 5.5 hours |
+| Total | 40 hours |
+
+Explain the role of the offshore SDR.
+
+Ensure workshops and follow-up meetings are not counted twice.
+
+Clearly identify the target scenario as requiring stronger customer access, funded requirements and partner contribution.
+
+## 10.5 Partner development
+
+Create a separate interactive partner strategy within this chapter.
+
+Explain:
+
+- Regional system integrator partnerships.
+- Technology implementation partners.
+- Specialist consulting companies.
+- Joint customer acquisition.
+- Offshore delivery partnerships.
+- White-label engineering opportunities.
+- Commercial qualification.
+- Joint solutioning.
+- Partner enablement.
+- Deal registration and ownership.
+- Partner margins and commercial approvals.
+
+Use Document A's partner coverage assumptions.
+
+Prospective partners must not be represented as existing signed partnerships.
+
+---
+
+# 11. Chapter 04 — Strategic Account Pursuits
+
+## Management question
+
+How thoroughly has the consultant prepared for enterprise customer acquisition?
+
+This is a critical demonstration of the consultant's preparedness.
+
+Use Documents B and C extensively.
+
+All ten strategic accounts must be available for interactive exploration.
+
+## 11.1 Account selection
+
+Provide a clean account selection interface using the ten organisations identified in the submitted documents.
+
+Each account should have a structured commercial dossier.
+
+Do not create generic company profile cards containing only industry, employee count and revenue.
+
+## 11.2 Account dossier structure
+
+For each account, present:
+
+### A. Account intelligence
+
+- Business model.
+- Operating environment.
+- Relevant enterprise functions.
+- Documented business and technology initiatives.
+- Relevant external intelligence.
+- Strategic context.
+
+### B. Account acquisition thesis
+
+- Why the organisation is relevant to Achala.
+- Potential business challenges.
+- Commercial relevance.
+- Potential customer entry points.
+- Decision-making considerations.
+- Procurement considerations.
+- Alternative acquisition routes.
+
+### C. Stakeholder mind mapping
+
+Create an interactive business-function mind map showing:
+
+- Economic buyer.
+- Business sponsor.
+- Technology leadership.
+- Procurement.
+- Operational stakeholders.
+- Potential internal champions.
+- Risk and compliance functions where relevant.
+
+Do not invent individual stakeholder names or established relationships.
+
+### D. Opportunity hypotheses
+
+Present the two primary opportunity hypotheses identified in the reference documents.
+
+For each opportunity, explain:
+
+- Business context.
+- Proposed problem statement.
+- Evidence supporting the hypothesis.
+- Counter-hypothesis or reason the opportunity might not exist.
+- Achala service alignment.
+- Discovery questions.
+- Potential entry engagement.
+- Core implementation opportunity.
+- Expected customer benefit.
+- Technical and delivery dependencies.
+- Commercial qualification criteria.
+
+### E. Commercial potential
+
+Display the indicative opportunity values derived from Document C.
+
+Include:
+
+- Entry engagement.
+- Core engagement.
+- Resource assumptions.
+- Estimated effort.
+- Commercial range.
+- Non-overlapping combined opportunity potential.
+
+Convert all displayed commercial values into AED.
+
+Do not add overlapping opportunity values without checking whether an entry engagement may be credited against implementation.
+
+The opportunity values are planning hypotheses, not confirmed customer budgets.
+
+### F. Pursuit execution plan
+
+Present a practical sequence:
+
+Research → Stakeholder Access → Discovery → Qualification → Entry Proposal → Technical Validation → Commercial Proposal → Negotiation → Closure
+
+Explain the consultant's immediate next actions.
+
+### G. Supporting evidence
+
+Provide access to the relevant section of Document B and worksheet information from Document C.
+
+Preserve source traceability.
+
+## 11.3 Account exploration quality
+
+Each strategic account must have genuinely different commercial content.
+
+Do not generate ten accounts using an identical generic narrative.
+
+Reflect the unique business environment, opportunity assumptions, commercial potential and pursuit approach established in the documents.
+
+The account module should allow management to spend substantial time discussing an individual account without needing to leave the presentation.
+
+---
+
+# 12. Chapter 05 — Commercial Engagement Models
+
+## Management question
+
+What services will be sold, how will customers engage Achala, and how will commercial viability be maintained?
+
+## 12.1 Service proposition explorer
+
+Present Achala's documented service families as selectable commercial propositions.
+
+For each service family, display:
+
+- Business problems addressed.
+- Relevant customer segments.
+- Buyer personas.
+- Entry proposition.
+- Core implementation proposition.
+- Potential recurring engagement.
+- Delivery model.
+- Qualification requirements.
+- Technical validation requirements.
+
+Focus on commercially actionable propositions.
+
+Avoid generic service catalogue descriptions.
+
+## 12.2 Engagement ladder
+
+Create a visual commercial progression:
+
+Initial Discovery → Focused Assessment → Paid Proof of Value → Scoped Implementation → Enterprise Engineering Engagement → Managed Services
+
+Explain how a smaller entry engagement can develop into a larger commercial relationship.
+
+Do not assume that every assessment converts into implementation.
+
+## 12.3 Commercial models
+
+Present the applicable engagement models from Document A:
+
+- Fixed-price projects.
+- Time and material.
+- Dedicated engineering capacity.
+- Specialist consulting.
+- Managed engineering services.
+- Hybrid delivery.
+- Partner-led delivery engagements.
+
+For each model, explain:
+
+- Appropriate customer situations.
+- Commercial advantages.
+- Delivery responsibilities.
+- Pricing considerations.
+- Scope and risk considerations.
+- Approval requirements.
+
+## 12.4 Pricing framework
+
+Present the proposed pricing bands from Document A entirely in AED.
+
+Show the distinction between:
+
+- Market penetration pricing.
+- Standard engineering pricing.
+- Advanced engineering pricing.
+- Architecture and specialist consulting.
+- Partner-led commercial pricing.
+
+Pricing bands must be clearly described as proposed planning assumptions, not an approved Achala rate card.
+
+Do not introduce a complex deal pricing calculator.
+
+Use one or two independently verified example commercial engagements from the submitted documents.
+
+## 12.5 Commercial approval framework
+
+Explain that no customer commitment will be made before Achala validates:
+
+- Technical feasibility.
+- Resource availability.
+- Delivery scope.
+- Estimated effort.
+- Fully loaded delivery costs.
+- Commercial margin.
+- Contractual risks.
+- Payment terms.
+
+The consultant leads commercial development and conceptual solutioning.
+
+Achala retains final technical, delivery and commercial approval authority.
+
+---
+
+# 13. Chapter 06 — Execution & Governance
+
+## Management question
+
+What exactly will happen from commencement to completion, and who is accountable?
+
+## 13.1 Pre-travel execution
+
+Give substantial prominence to December preparation.
+
+Present the documented dates and activities from Document A.
+
+The pre-travel phase should demonstrate:
+
+- Internal alignment.
+- Achala capability familiarisation.
+- Target account segmentation.
+- SDR recruitment or mobilisation.
+- Stakeholder research.
+- Campaign preparation.
+- Personalised outreach.
+- Industry-specific presentations.
+- Account-specific presentations.
+- Remote discovery.
+- January meeting preparation.
+- Partner identification.
+- Travel and mobilisation readiness.
+
+Provide an interactive timeline.
+
+When a date or activity is selected, show:
+
+- Activity.
+- Owner.
+- Expected output.
+- Dependency.
+- Readiness condition.
+
+Do not represent planned activities as already completed.
+
+## 13.2 Onsite execution roadmap
+
+Present the six-month execution plan from the proposal.
+
+Include:
+
+- Market penetration.
+- Relationship development.
+- Initial discovery.
+- Partner activation.
+- Technical workshops.
+- Solution conceptualisation.
+- Commercial proposals.
+- Procurement navigation.
+- Negotiation.
+- Contract closure.
+- Delivery handover.
+- Account expansion.
+- Engagement reconciliation.
+
+Use a visual timeline with selectable months.
+
+Monthly activities should align with the proposed commercial scenarios and realistic consultant capacity.
+
+Do not create unsupported monthly revenue commitments.
+
+## 13.3 Consultant responsibilities
+
+Give significant prominence to the consultant's end-to-end responsibilities.
+
+Include:
+
+| Function | Consultant responsibility |
+|---|---|
+| Market intelligence | Account identification and prioritisation |
+| Demand generation | SDR management and campaign development |
+| Customer engagement | Meetings and stakeholder relationships |
+| Consulting | Business discovery and requirement understanding |
+| Pre-sales | Conceptual solutioning and proposition development |
+| Sales enablement | Customised presentations throughout the sales cycle |
+| Proposal development | Scope and commercial proposal coordination |
+| Negotiation | Commercial and procurement discussions |
+| Closure | Contract acquisition |
+| Handover | Coordination with delivery teams |
+| Account development | Relationship continuity and expansion |
+
+The consultant's role must not be reduced to appointment generation or business introductions.
+
+## 13.4 Offshore support
+
+Present the responsibilities of:
+
+- Chief Growth Officer.
+- Offshore SDR.
+- Pre-sales professionals.
+- Solution architects.
+- Practice leaders.
+- Delivery leadership.
+- Finance.
+- Legal and commercial teams.
+
+The CGO is the central offshore point of coordination.
+
+Show the relationship between consultant ownership and offshore approval clearly.
+
+## 13.5 Governance framework
+
+Present the proposed mechanisms for:
+
+- Weekly commercial review.
+- Opportunity progression.
+- Technical validation.
+- Proposal approval.
+- Pricing approval.
+- Delivery readiness.
+- Management escalation.
+- Monthly performance review.
+
+Use a concise responsibility matrix.
+
+Do not impose unsupported service-level commitments on Achala.
+
+## 13.6 Management intervention
+
+Provide discussion points for the proposed 60-day, 120-day and final engagement reviews.
+
+Explain the commercial and operational evidence management should evaluate at each checkpoint.
+
+Any corrective actions, revised commitments or extensions remain subject to mutual agreement.
+
+---
+
+# 14. Chapter 07 — Investment & Performance Assurance
+
+## Management question
+
+What is Achala being asked to invest, when is that investment required, and how is commercial performance addressed?
+
+This is a critical section.
+
+All values must be presented exclusively in AED.
+
+## 14.1 Currency standard
+
+The entire application must use AED.
+
+This includes:
+
+- Revenue objectives.
+- Company turnover thresholds.
+- Pipeline values.
+- Contract values.
+- Opportunity values.
+- Pricing bands.
+- Hourly rates.
+- Commission.
+- Investment.
+- Refund.
+- Tables.
+- Charts.
+- Tooltips.
+- Downloadable management summaries.
+
+Do not implement a global currency converter.
+
+Use the fixed proposal conversion factor of 3.6725 for applicable source commercial values.
+
+Amounts already denominated in AED must not be converted again.
+
+All currency conversions must be completed during data preparation.
+
+The application should operate using AED-denominated numeric commercial data.
+
+Do not perform currency conversion through text replacement or DOM manipulation.
+
+The original reference documents must remain unchanged.
+
+## 14.2 Investment structure
+
+Extract the complete investment structure from Document A.
+
+Present:
+
+- One-time mobilisation investment.
+- Incorporation and immigration requirements.
+- Operating advances.
+- Consulting retainer.
+- SDR component.
+- Technology and software subscriptions.
+- Travel.
+- Insurance.
+- Other approved programme components.
+- Approval-only contingency.
+
+Distinguish:
+
+- Scheduled investment.
+- Approval-only reserve.
+- Maximum base programme ceiling.
+- Conditional sales commission.
+- Customer-project delivery investment.
+
+Avoid double counting the SDR component.
+
+The scheduled funding and maximum base ceiling must reconcile with the source documents.
+
+## 14.3 Month-wise payment calendar
+
+This must be fully visible.
+
+Present the complete dated payment schedule extracted from Document A.
+
+Include:
+
+- Due date.
+- Payment component.
+- Amount.
+- Monthly subtotal.
+- Cumulative funding requirement.
+- Relevant payment condition.
+
+Allow the presenter to select a month to inspect the associated payment components.
+
+Do not hide the payment calendar behind an expandable section.
+
+Preserve the exact documented dates.
+
+Do not introduce a December retainer or additional July retainer unless explicitly established in the approved commercial proposal.
+
+## 14.4 Consulting compensation
+
+Explain the commercial compensation structure clearly.
+
+Distinguish:
+
+- Personal consulting compensation.
+- Included SDR component.
+- Gross retainer.
+- Applicable payment timing.
+- Operating advances.
+- Reconciliation of eligible expenses.
+
+Use the documented compensation amounts and terms.
+
+Do not present expense advances as additional personal compensation.
+
+## 14.5 Commission mechanics
+
+Display the proposed sales commission of 2.85%.
+
+Explain separately:
+
+- Commission accrual on eligible signed contract value.
+- Commission payment eligibility.
+- Relationship with customer collections.
+- Applicable exclusions.
+- Documented payment timing.
+
+Do not treat accrued commission as immediately payable cash.
+
+At full target achievement, accrued commission is approximately AED 52,333.13, subject to the documented eligibility conditions.
+
+## 14.6 Performance-linked refund
+
+Explain the voluntary performance-linked commercial arrangement.
+
+This should be presented as a meaningful commitment by the consultant, not as an unconditional revenue guarantee.
+
+Use the maximum full-term conditional refund of AED 42,000, subject to the eligibility, cap and adjustment provisions established in Document A.
+
+Explain:
+
+- Eligible personal compensation.
+- Applicable refund cap.
+- Achievement-linked calculation.
+- Accepted business assets, where applicable.
+- Approved relief conditions.
+- Late-order reconciliation.
+- Applicable settlement timing.
+- Mutually agreed adjustments.
+
+Do not introduce new refund provisions.
+
+## 14.7 Interactive performance assurance illustration
+
+This should be the only primary financial calculator.
+
+Provide five selectable achievement levels:
+
+- 0%.
+- 25%.
+- 50%.
+- 75%.
+- 100%.
+
+For each level, display:
+
+- Eligible signed contract value.
+- Achievement percentage.
+- Commission accrued.
+- Full-term conditional base refund.
+- Residual programme investment after receipt of the modeled refund.
+
+Use the following independently reconciled illustration:
+
+| Achievement | Signed business | Commission accrued | Conditional base refund |
+|---|---:|---:|---:|
+| 0% | AED 0 | AED 0 | AED 42,000 |
+| 25% | AED 459,062.50 | AED 13,083.28 | AED 31,500 |
+| 50% | AED 918,125 | AED 26,166.56 | AED 21,000 |
+| 75% | AED 1,377,187.50 | AED 39,249.84 | AED 10,500 |
+| 100% | AED 1,836,250 | AED 52,333.13 | AED 0 |
+
+The table assumes the full-term maximum eligible refund, no approved target adjustment and no asset-related reduction.
+
+Use decimal-safe monetary calculations and consistent rounding to two decimal places.
+
+The calculator is an illustration of the proposed settlement framework.
+
+It is not an accounting system or a complete contractual settlement engine.
+
+Do not combine unpaid commission and unpaid refunds into an apparent net cash position.
+
+## 14.8 Financial exposure illustration
+
+Explain the financial commitment under the no-sales scenario.
+
+Maximum base programme investment: AED 179,672.
+
+Maximum conditional refund: AED 42,000.
+
+Residual base programme investment after full receipt of the refund: AED 137,672.
+
+Clearly explain that the residual figure assumes:
+
+- Full base programme investment.
+- Full refund eligibility.
+- No relevant adjustments.
+- Actual receipt of the refund.
+
+Do not imply the refund is immediately available cash.
+
+## 14.9 Investment limitations
+
+Do not develop a speculative:
+
+- Working-capital simulator.
+- Revenue recognition system.
+- Project cash-flow forecast.
+- Tax calculator.
+- Corporate profitability simulator.
+- Automated ROI calculator.
+- Customer default prediction model.
+
+These require project-specific delivery cost, resource, invoicing, collection and overhead assumptions that have not been independently established.
+
+Explain the commercial principles where relevant without inventing financial outcomes.
+
+---
+
+# 15. Chapter 08 — Management Discussion
+
+## Management question
+
+What decisions and organisational commitments are required to proceed?
+
+The concluding chapter must bring the entire commercial proposition together.
+
+## 15.1 Management alignment
+
+Present the following areas for discussion:
+
+| Area | Discussion requirement |
+|---|---|
+| Commercial mandate | Alignment on the acquisition objective |
+| Geographic scope | Confirmation of initial market focus |
+| Target industries | Alignment on priority segments |
+| Service capabilities | Confirmation of sellable propositions |
+| Pricing | Approval of commercial pricing approach |
+| Offshore support | Availability of technical and delivery support |
+| Governance | Agreement on review and escalation |
+| Investment | Confirmation of programme funding |
+| Commission | Agreement on proposed commercial terms |
+| Performance assurance | Agreement on conditional refund provisions |
+| Mobilisation | Confirmation of commencement readiness |
+
+## 15.2 Interactive discussion register
+
+Provide a simple discussion register.
+
+Each item can be marked:
+
+- Open.
+- Agreed in principle.
+- Requires clarification.
+- Requires internal approval.
+- Deferred.
+
+Provide a short notes field.
+
+Allow downloading a concise meeting summary.
+
+Do not represent these selections as a legally binding approval or executed agreement.
+
+Store notes locally where browser permissions allow.
+
+Provide an export option so discussion notes can be preserved without relying on browser storage.
+
+## 15.3 Closing proposition
+
+Conclude with a concise statement emphasising:
+
+- Commercial preparedness.
+- Enterprise customer acquisition.
+- Consultant accountability.
+- Organisational collaboration.
+- Financial transparency.
+- Performance-linked commitment.
+- Long-term Middle East expansion potential.
+
+Do not use exaggerated sales language.
+
+---
+
+# 16. Supporting document library
+
+Provide permanent access to all three submitted documents.
+
+Display:
+
+- Document A — Commercial proposal.
+- Document B — Strategic account acquisition playbook.
+- Document C — Strategic account working thesis.
+
+Where practical, allow opening or downloading the original documents.
+
+Preserve the original files without modification.
+
+Provide relevant references throughout the presentation.
+
+Do not duplicate the entire content of the documents inside the primary presentation interface.
+
+The documents are supporting evidence for the commercial discussion.
+
+---
+
+# 17. Financial and data architecture
+
+This requirement is mandatory.
+
+## 17.1 Single source of truth
+
+Create a central commercial data structure containing:
+
+- Commercial target in AED.
+- Acquisition route allocations in AED.
+- Scenario values in AED.
+- Programme investment components.
+- Payment schedule.
+- Commission rate.
+- Refund parameters.
+- Account commercial values.
+- Pricing bands.
+- Source document references.
+
+Every financial figure displayed across the application must originate from this data structure or a verified derived calculation.
+
+Do not hardcode the same commercial figure independently across multiple screens.
+
+## 17.2 Calculation rules
+
+For the full-term performance illustration:
+
+Eligible signed value = Commercial target × Achievement percentage.
+
+Commission accrued = Eligible signed value × Commission rate.
+
+Conditional base refund = Maximum eligible full-term refund × Unachieved target proportion.
+
+Apply the complete contractual protections only where the source document supports them.
+
+The main illustration must clearly state its assumptions.
+
+Refund values must never be negative.
+
+Achievement beyond 100% must never generate a negative refund.
+
+Do not round intermediate calculation inputs unnecessarily.
+
+Round displayed monetary values to two decimal places.
+
+## 17.3 Data preparation
+
+Before application development:
+
+- Identify each source monetary amount and its original denomination.
+- Convert applicable commercial amounts to AED once.
+- Preserve the original source value for internal audit.
+- Leave existing AED amounts unchanged.
+- Validate all totals.
+- Store the normalised values as numeric data.
+- Render the user interface directly from those values.
+
+Never use text replacement to convert currencies.
+
+Never change currency symbols without converting values.
+
+Never calculate using formatted text.
+
+## 17.4 Source traceability
+
+Every significant commercial assumption should have an internal reference to:
+
+- Document.
+- Page or worksheet.
+- Relevant section.
+- Source value.
+- Calculation or interpretation, if applicable.
+
+Provide a concise validation report as a separate development deliverable.
+
+---
+
+# 18. User experience requirements
+
+The application should support a natural, non-linear commercial discussion.
+
+Required interactions:
+
+| Interaction | Result |
+|---|---|
+| Select industry | Industry-specific commercial proposition |
+| Select acquisition route | Detailed route execution strategy |
+| Select sales funnel stage | Activities, deliverables and progression requirements |
+| Select commercial scenario | Associated funnel and commercial outcomes |
+| Select strategic account | Detailed account pursuit |
+| Select account opportunity | Opportunity hypothesis and commercial details |
+| Select service proposition | Relevant business and engagement models |
+| Select execution month | Planned activities and milestones |
+| Select funding month | Payment components and cumulative investment |
+| Select target achievement | Performance assurance illustration |
+| Select management decision | Capture discussion status and notes |
+| Open supporting document | Access original reference |
+
+Do not add interaction merely for visual effect.
+
+Every interactive control must support a meaningful management discussion.
+
+Preserve the selected industry, account or discussion scenario when navigating between related sections where appropriate.
+
+Provide an obvious reset option for presentation selections.
+
+---
+
+# 19. Content writing standards
+
+Use professional British English.
+
+Write from the consultant's perspective.
+
+Use commercially mature, natural business language.
+
+Avoid language that sounds machine-generated.
+
+Avoid expressions such as:
+
+- Unlock unprecedented value.
+- Revolutionary transformation.
+- Seamlessly leverage.
+- Game-changing ecosystem.
+- Next-generation paradigm.
+- Transformative journey.
+- AI-powered excellence.
+- Disruptive synergies.
+
+Do not include unnecessarily lengthy introductions.
+
+Do not repeat the same commercial objective on every screen.
+
+Avoid generic descriptions where the submitted documents contain specific information.
+
+Use meaningful section headings framed around commercial decisions.
+
+The presentation must sound like a senior enterprise technology services professional explaining a carefully researched business proposal.
+
+---
+
+# 20. Presentation sequence
+
+Design the application to support approximately 45–60 minutes of structured discussion.
+
+| Section | Indicative duration |
+|---|---:|
+| Opening and executive proposition | 5 minutes |
+| Target market and ICP | 6 minutes |
+| Revenue acquisition strategy | 8 minutes |
+| Strategic account walkthrough | 10–15 minutes |
+| Commercial engagement models | 5 minutes |
+| Execution and governance | 6 minutes |
+| Investment and performance assurance | 10 minutes |
+| Management discussion | As required |
+
+Do not include timers or countdowns in the application.
+
+The presenter should remain in control of the conversation.
+
+---
+
+# 21. Quality assurance and acceptance criteria
+
+Do not deliver the application without completing the following checks.
+
+## 21.1 Content verification
+
+Verify that:
+
+- All eight presentation chapters are complete.
+- The three documents have been analysed.
+- All ten strategic accounts are represented.
+- Industry propositions are Achala-specific.
+- Account intelligence is not generic.
+- Opportunity values match the working thesis.
+- Commercial assumptions are clearly identified.
+- Consultant responsibilities are accurately represented.
+- No commercially important information has been removed merely to simplify the interface.
+- No unsupported statistics or commercial claims have been introduced.
+
+## 21.2 Currency verification
+
+Verify every visible screen, including:
+
+- Cover.
+- Dashboard.
+- Industry explorer.
+- Account dossiers.
+- Service propositions.
+- Commercial scenarios.
+- Payment calendar.
+- Performance assurance illustration.
+- Exported meeting summaries.
+
+All application monetary values must be AED.
+
+Original supporting documents are exempt because they must remain unchanged.
+
+## 21.3 Financial verification
+
+Independently verify:
+
+- Acquisition route allocations sum to AED 1,836,250.
+- Direct and partner targets reconcile.
+- Scheduled programme investment matches the payment calendar.
+- The approval-only reserve reconciles with the maximum base ceiling.
+- Consulting compensation reconciles with its components.
+- SDR costs are not counted twice.
+- Commission calculations are correct.
+- Refund calculations are correct.
+- Refund does not exceed eligible compensation-based limits.
+- Achievement scenarios are mathematically consistent.
+- Expense advances are distinguished from consulting compensation.
+- No unsupported delivery or cash-flow projections are displayed.
+
+Provide a financial reconciliation table showing expected and actual application outputs.
+
+## 21.4 Functional verification
+
+Test every:
+
+- Navigation item.
+- Industry selection.
+- Account selection.
+- Opportunity selection.
+- Service selection.
+- Sales stage selection.
+- Scenario selection.
+- Timeline selection.
+- Financial illustration.
+- Document download.
+- Discussion status control.
+- Notes field.
+- Export function.
+- Reset function.
+- Return-to-cover control.
+
+The application must always start with the presentation cover.
+
+There must be no broken links or unresponsive controls.
+
+## 21.5 Browser verification
+
+Test the actual final deliverable in:
+
+- Chrome.
+- Safari, where available.
+- Microsoft Edge or another Chromium-based browser.
+
+Test opening the HTML directly from local storage, not merely through a development server.
+
+Verify functionality without internet connectivity.
+
+If a browser or device cannot be tested, explicitly report that limitation.
+
+## 21.6 Visual verification
+
+Review every presentation chapter at:
+
+- 1920 × 1080.
+- 1440 × 900.
+- 1366 × 768.
+
+Prioritise laptop and meeting-room presentation usability.
+
+Verify that:
+
+- Text remains readable.
+- Tables do not overflow.
+- Charts are correctly labelled.
+- Content is not clipped.
+- Navigation remains accessible.
+- Important commercial figures are prominent.
+- There are no unnecessary empty spaces.
+- The opening screen is correctly aligned.
+- The Achala logo is rendered correctly.
+
+---
+
+# 22. Required deliverables
+
+Provide the following:
+
+1. Standalone interactive HTML application.
+2. Complete ZIP package.
+3. Maintainable source code.
+4. Structured commercial data file.
+5. Original embedded supporting documents.
+6. Screenshots of all eight chapters and the opening cover.
+7. Financial reconciliation and validation report.
+8. Functional testing report.
+9. Short instructions for opening the application locally.
+10. List of assumptions, discrepancies and limitations.
+
+The standalone HTML must be immediately usable without installation or technical configuration.
+
+---
+
+# 23. Development sequence
+
+Follow this sequence.
+
+**Stage 1 — Document analysis**
+
+Extract and reconcile content, commercial terms and financial information from all three documents.
+
+**Stage 2 — Information architecture**
+
+Map the commercial content into the eight presentation chapters.
+
+**Stage 3 — Design**
+
+Develop the visual identity, cover, navigation and representative screen layouts.
+
+**Stage 4 — Content development**
+
+Populate the industry propositions, account pursuits, commercial strategy, execution plan and financial information.
+
+**Stage 5 — Interaction development**
+
+Implement the presentation controls and limited verified financial illustration.
+
+**Stage 6 — Validation**
+
+Independently reconcile all commercial calculations and compare the rendered output against the reference documents.
+
+**Stage 7 — Final testing**
+
+Test the complete standalone application and prepare the required deliverables.
+
+Do not begin by building a generic dashboard and subsequently attempting to fit the commercial proposal into it.
+
+The reference documents must determine the presentation content and architecture.
+
+---
+
+# 24. Final non-negotiable requirements
+
+- Fresh development.
+- No inherited application code.
+- Achala-aligned red, black, white and neutral grey palette.
+- Professional presentation cover.
+- Eight coherent commercial chapters.
+- Complete Achala-specific commercial content.
+- Detailed ten-account exploration.
+- Practical sales capacity assumptions.
+- AED-only monetary presentation.
+- Exact source-based payment schedule.
+- Independently validated commission and refund calculations.
+- No speculative financial simulation.
+- No fabricated market or pipeline information.
+- No unnecessary administrative features.
+- No excessive information reduction.
+- Complete offline presentation functionality.
+- Original supporting documents preserved.
+- Commercial and financial accuracy before visual sophistication.
+
+The success of this application will be determined by how effectively it supports a credible, detailed management discussion about establishing and growing Achala's Middle East business.
+
+The application is a presentation medium. The commercial proposal is the product.
