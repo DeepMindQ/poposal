@@ -21,7 +21,7 @@ export const CHAPTERS = [
   { num: "01", title: "Executive Overview", short: "Overview" },
   { num: "02", title: "Target Market & Achala ICP", short: "Target Market" },
   { num: "03", title: "Revenue Acquisition Strategy", short: "Revenue Strategy" },
-  { num: "04", title: "Strategic Account Pursuits", short: "Accounts" },
+  { num: "04", title: "Illustrative Account Pursuits — The Approach", short: "Accounts" },
   { num: "05", title: "Commercial Engagement Models", short: "Engagement" },
   { num: "06", title: "Execution & Governance", short: "Execution" },
   { num: "07", title: "Investment & Performance Assurance", short: "Investment" },

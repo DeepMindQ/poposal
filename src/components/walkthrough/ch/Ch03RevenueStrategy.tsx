@@ -14,9 +14,19 @@ import {
   Headset,
   type LucideIcon,
 } from "lucide-react";
+import {
+  Bar,
+  BarChart,
+  CartesianGrid,
+  ComposedChart,
+  Line,
+  XAxis,
+  YAxis,
+} from "recharts";
 import { Reveal, Item, ChapterHeader, Section, StatTile, SourceChip, IntegrityChip } from "../primitives";
-import { ROUTES, ROUTE_TOTAL, CALENDAR, CALENDAR_NOTE, FUNNEL, AWARENESS, type Route } from "@/data/commercial";
-import { aed, usdSource, pct } from "@/lib/format";
+import { ChartFrame, ACHART, tip, axisTick, aedTick } from "../charts";
+import { ROUTES, ROUTE_TOTAL, CALENDAR, CALENDAR_NOTE, FUNNEL, AWARENESS, usdToAed, type Route } from "@/data/commercial";
+import { aed, aedShort, usdSource, pct } from "@/lib/format";
 
 const ROUTE_ICONS: LucideIcon[] = [Handshake, Network, Target, ClipboardCheck, Megaphone];
 const ROUTE_SHORT = ["Relationships & referrals", "Delivery partners", "Direct strategic", "Funded demand", "Campaign inbound"];
@@ -76,6 +86,23 @@ function RouteCard({ route, index }: { route: Route; index: number }) {
   );
 }
 
+const ROUTE_CHART_DATA = ROUTES.map((r, i) => ({
+  short: ROUTE_SHORT[i],
+  route: r.name,
+  targetAed: r.targetAed,
+  wins: r.wins,
+}));
+const CALENDAR_CHART_DATA = CALENDAR.map((m) => ({
+  month: m.month.slice(0, 3),
+  newSignedAed: usdToAed(m.newSignedUsd),
+  cumulativeAed: m.cumulativeAed,
+}));
+
+const chartClickMonth = (e: unknown, setMonth: (i: number) => void) => {
+  const idx = (e as { activeTooltipIndex?: number } | null)?.activeTooltipIndex;
+  if (typeof idx === "number") setMonth(idx);
+};
+
 export default function Ch03() {
   const [month, setMonth] = useState(2);
   const sel = CALENDAR[month];
@@ -98,6 +125,23 @@ export default function Ch03() {
             <RouteCard key={r.name} route={r} index={i} />
           ))}
         </div>
+
+        <ChartFrame
+          className="mt-4"
+          title="Route composition — the objective by acquisition route"
+          caption="Hover any bar to read its share; the five routes reconcile exactly to the AED 1,836,250 objective"
+          right={<SourceChip source={ROUTE_TOTAL.source} />}
+          height={252}
+        >
+          <BarChart data={ROUTE_CHART_DATA} layout="vertical" margin={{ left: 6, right: 34, top: 4, bottom: 4 }}>
+            <CartesianGrid horizontal={false} stroke={ACHART.grid} />
+            <XAxis type="number" tickFormatter={aedTick} tick={axisTick} tickLine={false} axisLine={{ stroke: ACHART.faint }} />
+            <YAxis type="category" dataKey="short" width={132} tick={{ fontSize: 10, fill: ACHART.mid }} tickLine={false} axisLine={false} />
+            {tip("Route", (v) => aedShort(v))}
+            <Bar dataKey="targetAed" name="Route target" fill={ACHART.ink} radius={[0, 3, 3, 0]} barSize={18} cursor="pointer" />
+          </BarChart>
+        </ChartFrame>
+
         <Item className="mt-4 flex flex-wrap items-center gap-2">
           <SourceChip source={ROUTE_TOTAL.source} />
           <span className="text-[11px] text-zinc-400">
@@ -139,7 +183,35 @@ export default function Ch03() {
         title="Monthly closure calendar"
         caption="January → June cumulative build to the target — select a month to inspect it"
       >
-        <Item className="overflow-hidden rounded-xl border border-zinc-200 bg-white">
+        <ChartFrame
+          title="Cumulative build to the objective"
+          caption="Interactive — click any month to load its closure plan below"
+          right={<IntegrityChip label="Illustrative sequencing — not booked closures" tone="amber" />}
+          height={248}
+        >
+          <ComposedChart
+            data={CALENDAR_CHART_DATA}
+            margin={{ left: 6, right: 12, top: 10, bottom: 2 }}
+            onClick={(e: unknown) => chartClickMonth(e, setMonth)}
+          >
+            <CartesianGrid stroke={ACHART.grid} vertical={false} />
+            <XAxis dataKey="month" tick={axisTick} tickLine={false} axisLine={{ stroke: ACHART.faint }} />
+            <YAxis tickFormatter={aedTick} tick={axisTick} tickLine={false} axisLine={false} width={52} />
+            {tip("Month", (v) => aedShort(v))}
+            <Bar dataKey="newSignedAed" name="Signed in month" fill={ACHART.ink} radius={[3, 3, 0, 0]} barSize={26} cursor="pointer" />
+            <Line
+              type="monotone"
+              dataKey="cumulativeAed"
+              name="Cumulative"
+              stroke={ACHART.accent}
+              strokeWidth={2.5}
+              dot={{ r: 3.5, fill: ACHART.accent, strokeWidth: 0 }}
+              activeDot={{ r: 5 }}
+            />
+          </ComposedChart>
+        </ChartFrame>
+
+        <Item className="mt-4 overflow-hidden rounded-xl border border-zinc-200 bg-white">
           {CALENDAR.map((m, i) => {
             const active = i === month;
             return (

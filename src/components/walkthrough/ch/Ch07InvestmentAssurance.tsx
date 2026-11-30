@@ -3,12 +3,15 @@
 import { useMemo, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Calculator, Coins, Landmark, ReceiptText, ShieldCheck, Info } from "lucide-react";
+import { Bar, BarChart, CartesianGrid, Cell, ComposedChart, Line, XAxis, YAxis } from "recharts";
 import { Input } from "@/components/ui/input";
 import { Slider } from "@/components/ui/slider";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Button } from "@/components/ui/button";
 import { Reveal, Item, ChapterHeader, Section, SourceChip, IntegrityChip, StatTile, KV, AnimatedNumber } from "../primitives";
-import { aed, aedNum, usdSource } from "@/lib/format";
+import { ChartFrame, ACHART, axisTick, aedTick, tip } from "../charts";
+import Ch07Judgment from "./Ch07Judgment";
+import { aed, aedNum, aedShort, usdSource } from "@/lib/format";
 import {
   ONE_TIME_ITEMS,
   ONE_TIME_TOTAL,
@@ -33,6 +36,27 @@ import {
 
 const PRESET_LEVELS = [0, 20, 50, 80, 100];
 
+/** Table 49 ladder for the interactive refund chart. */
+const REFUND_LADDER = ASSURANCE.presetLevels.map((level, i) => ({
+  level: level as number,
+  levelLabel: `${level}%`,
+  refundAed: ASSURANCE.presetRefunds[i],
+}));
+
+/** Table 47 as an interactive funding curve — scheduled payments only. */
+const FUNDING_CHART = (() => {
+  const rows = [
+    { month: "Dec '26", paymentAed: DECEMBER_TOTAL },
+    { month: "Jan '27", paymentAed: JANUARY_TOTAL },
+    ...PAYMENTS_MONTHLY.map((m) => ({ month: m.month.slice(0, 3), paymentAed: MONTHLY_PATTERN.total })),
+  ];
+  let cum = 0;
+  return rows.map((r) => {
+    cum += r.paymentAed;
+    return { ...r, cumulativeAed: cum };
+  });
+})();
+
 export default function Ch07() {
   return (
     <Reveal className="space-y-2">
@@ -40,7 +64,7 @@ export default function Ch07() {
         num="07"
         kicker="Chapter 07 · Investment & personal accountability"
         title="AED 178,048 scheduled funding — with the consultant's own fees at risk"
-        lead="The investment framework separates establishment, recurring operations and consulting resources. Every figure below is AED as published in the proposal; the payment calendar governs actual cash flow."
+        lead="The investment framework separates establishment, recurring operations and consulting resources. Every figure below is AED as published in the proposal; the payment calendar governs actual cash flow — and the judgment tools at the end of this chapter let the CEO test achievement, recovery and deal economics directly in the meeting."
       />
 
       <Section title="The investment stack" caption="One-time establishment, recurring operations, technology and reserves">
@@ -127,7 +151,31 @@ export default function Ch07() {
       </Section>
 
       <Section title="Dated payment calendar" caption="Actual cash flow — no December retainer; retainers in arrears thereafter">
-        <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
+        <ChartFrame
+          title="Scheduled funding by month"
+          caption="Interactive — hover any month; the red line is the cumulative draw on the AED 178,048 schedule"
+          right={<SourceChip source={{ doc: "A", location: "§10.4 Table 47" }} />}
+          height={248}
+        >
+          <ComposedChart data={FUNDING_CHART} margin={{ left: 6, right: 12, top: 10, bottom: 2 }}>
+            <CartesianGrid stroke={ACHART.grid} vertical={false} />
+            <XAxis dataKey="month" tick={axisTick} tickLine={false} axisLine={{ stroke: ACHART.faint }} />
+            <YAxis tickFormatter={aedTick} tick={axisTick} tickLine={false} axisLine={false} width={52} />
+            {tip("Month", (v) => aedShort(v))}
+            <Bar dataKey="paymentAed" name="Payment in month" fill={ACHART.ink} radius={[3, 3, 0, 0]} barSize={30} />
+            <Line
+              type="monotone"
+              dataKey="cumulativeAed"
+              name="Cumulative"
+              stroke={ACHART.accent}
+              strokeWidth={2.5}
+              dot={{ r: 3, fill: ACHART.accent, strokeWidth: 0 }}
+              activeDot={{ r: 5 }}
+            />
+          </ComposedChart>
+        </ChartFrame>
+
+        <div className="mt-4 grid grid-cols-1 gap-4 lg:grid-cols-2">
           <Item className="overflow-hidden rounded-xl border border-zinc-200 bg-white">
             <div className="border-b border-zinc-100 px-5 py-3">
               <p className="text-xs font-semibold text-zinc-950">December 2026 — mobilisation funding</p>
@@ -257,6 +305,8 @@ export default function Ch07() {
       </Section>
 
       <AssuranceCalculator />
+
+      <Ch07Judgment />
     </Reveal>
   );
 }
@@ -284,8 +334,8 @@ function AssuranceCalculator() {
 
   return (
     <Section
-      title="Performance assurance illustration"
-      caption="The single financial calculation in this walkthrough — replicating Document A §10.5 exactly"
+      title="Performance assurance — the refund engine"
+      caption="Replicating Document A §10.5 exactly; relief, months-paid caps and accepted-asset adjustments fully bounded"
       right={
         <div className="flex items-center gap-2">
           <Calculator className="h-4 w-4 text-achala" />
@@ -452,6 +502,40 @@ function AssuranceCalculator() {
                     <p className="mt-0.5 font-mono text-[10px] text-achala">{aed(ASSURANCE.presetRefunds[i])}</p>
                   </button>
                 ))}
+              </div>
+
+              <div className="mt-4">
+                <ChartFrame
+                  title="The refund ladder — performance-linked recovery"
+                  caption="Click any rung to load that scenario; red marks the rung currently loaded in the engine"
+                  height={170}
+                >
+                  <BarChart
+                    data={REFUND_LADDER}
+                    margin={{ left: 6, right: 12, top: 8, bottom: 2 }}
+                    onClick={(e: unknown) => {
+                      const idx = (e as { activeTooltipIndex?: number } | null)?.activeTooltipIndex;
+                      if (typeof idx === "number" && REFUND_LADDER[idx]) applyPreset(REFUND_LADDER[idx].level);
+                    }}
+                  >
+                    <CartesianGrid stroke={ACHART.grid} vertical={false} />
+                    <XAxis dataKey="levelLabel" tick={axisTick} tickLine={false} axisLine={{ stroke: ACHART.faint }} />
+                    <YAxis tickFormatter={aedTick} tick={axisTick} tickLine={false} axisLine={false} width={52} domain={[0, 42000]} />
+                    {tip("Achievement", (v) => aedShort(v))}
+                    <Bar dataKey="refundAed" name="Base refund" radius={[3, 3, 0, 0]} barSize={30} cursor="pointer">
+                      {REFUND_LADDER.map((r) => (
+                        <Cell
+                          key={r.level}
+                          fill={
+                            achievedUsd === Math.round((r.level / 100) * ASSURANCE.targetUsd) && reliefUsd === 0 && monthsPaid === 6 && assetReductionPct === 0
+                              ? ACHART.accent
+                              : ACHART.ink
+                          }
+                        />
+                      ))}
+                    </Bar>
+                  </BarChart>
+                </ChartFrame>
               </div>
             </div>
 
