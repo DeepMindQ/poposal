@@ -1,0 +1,1090 @@
+
+===== PAGE 1 =====
+ACHALA IT SOLUTIONS / MIDDLE EAST NEW-LOGO ACQUISITION                                                      ACCOUNT 01 / 10 • UAE / INSURANCE
+Sukoon Insurance                                                                                     Account thesis & opportunity map
+
+
+01 Why this account, and what I would sell                                                                                         Proposed commercial opportunities
+
+
+  Sukoon is already investing in digital insurance and        O1 / REVENUE ENTRY                              O2 / STRATEGIC OPPORTUNITY
+  distribution. I would enter as a specialist engineering        Digital journey & claims assurance            Embedded insurance engineering
+  partner, helping its existing teams and vendors
+  improve release reliability and scale partner
+                                              One motor claims journey; 25–40 regression and         One partner quote-to-policy flow; up to 3 interfaces;
+  integrations. I would not lead with a platform                                                             exception scenarios; synthetic claim records.               payment/policy matching and exception queue.
+  replacement or a broad AI pitch.
+
+  Commercial potential
+ $43.8K–$86.28K                                    Entry $2.4K–$4.32K  | Core $12.8K–$24K                  Entry $4.4K–$8.96K  | Core $24.2K–$49K
+
+02  Commercial mind map
+
+OBSERVED BUSINESS SIGNAL                QUESTION TO VALIDATE                   STAKEHOLDER TO ENGAGE                PROPOSED VALUE
+
+
+ AI/OCR first notice of loss; existing           Release and claims quality Where do         Rahul Ramakrishnan Digital Sales;         O1 | Assurance Measure regression
+  digital claims journey.                          regressions, exception cases or manual        Louise O’Donnell, Claims. Seek joint          coverage, escaped defects and exception
+                                            reviews still consume effort?                  sponsorship.                                  handling.
+
+
+  Doc C: 01-E01
+
+
+                                               Shared approval path: Sreedhar Suragouni (technology & operations); Jagmohan S (security). Confirm delegated budget owner. Engage Hammad Khan
+                                                   only if executive approval is required.
+
+
+  Mashreq launched embedded SME           Partner scalability Do new partner            Aditya Kulkarni Distribution; Celine        O2 | Integration Measure launch effort,
+  insurance with Sukoon.                      launches expose gaps in API reliability,        Messerschmitt, Strategy & Partnerships.        failed handoffs and reconciliation
+                                                   reconciliation or exception ownership?                                                     exceptions.
+
+
+  Doc C: 01-E02
+
+03  Achala capability alignment
+
+     QE / test automation                    German automotive automated tests; reported 50% lower manual effort. O1
+
+
+         Digital engineering / data management         Indian bank loan OCR and workflow engineering; adjacent experience only. O2
+
+Pursuit boundaries: O1 - Core insurance replacement or broad AI; O2 - Existing distribution platform replacement.  | Doc C: decision review, row 307.
+
+
+Strategic Account Acquisition Playbook • Final V4.0 • November 2026                                                                               ACCOUNT 01 / 1 OF 2
+===== PAGE 2 =====
+ACHALA IT SOLUTIONS / MIDDLE EAST NEW-LOGO ACQUISITION                                                      ACCOUNT 01 / 10 • UAE / INSURANCE
+Sukoon Insurance                                                                         Account entry, conversion & regional replication
+
+
+04 How I would acquire the account
+
+  SALES STAGE         O1 | DIGITAL JOURNEY & CLAIMS ASSURANCE                       O2 | EMBEDDED INSURANCE ENGINEERING
+
+
+  01 Access & engage      Seek a warm introduction to Rahul; otherwise send a short note on Sukoon 2.0    Approach Aditya with the MashreqBiz launch as context. Ask about upcoming
+                          with Achala’s German QE case. Ask where release assurance is hardest.            partner integrations. If direct access fails, seek a referral through Celine or
+                         Request a joint claims discussion with Louise.                                  Mashreq’s business banking team.
+
+
+  02 Discover & qualify     Ask for release/test baseline, automation scope, claims exceptions and vendor    Map quote, payment and policy issuance for one partner. Identify API owners,
+                           coverage. Confirm sponsor, spending authority and decision process. Estimate      reconciliation rules, vendor coverage, budget and approval process. Quantify
+                           value from test effort and release rework.                                      launch effort and manual exception handling.
+
+
+  03 Solution & prove       Bring an offshore QE lead and AI test specialist. Demonstrate a bounded           Bring an offshore integration architect and QA lead. In a sandbox, demonstrate
+                           journey using synthetic cases: missing documents, incorrect OCR output and      API contract tests, duplicate-issuance prevention and payment/policy
+                     human escalation. Agree measures before the demo.                                 reconciliation against agreed criteria.
+
+
+  04 Negotiate & close        If the incumbent covers testing, offer co-delivery or a separate scope. Agree a        If a bank or vendor owns integration, seek a separate work package. Price the
+                            paid assessment and defined QE scope; trade scope, not arbitrary discounts.       defined integration by milestones; reduce scope before reducing fees. Agree
+                         Agree acceptance and obtain a signed PO/SOW.                               acceptance and secure PO/SOW.
+
+
+  05 Proceed or pause    No validated gap or sponsor: pause presales and nurture. Proceed only with     No funded initiative or sponsor: redirect to a validated workflow need or
+                          agreed scope, commercial backing and acceptance criteria.                            deprioritise. Proceed only with a defined, funded work package.
+
+
+05  Commercial sizing & delivery effort                                                                                                                Total potential $43.8K–$86.28K
+
+                                           QE analyst; automation lead                                                                                  Integration engineer; QE
+  Entry $2.4K–$4.32K      120–180h × $20–24/h                                               Entry $4.4K–$8.96K      200–320h × $22–28/h
+
+                                                         Automation engineer; QE lead                                                                                Integration engineers; QE; architect
+ Core $12.8K–$24K       640–1,000h × $20–24/h                                         Core $24.2K–$49K        1,100–1,750h × $22–28/h
+
+06  From first delivery to the next customer                                                                                                         Regional reference strategy
+
+
+ O1  | Orient Insurance                                           O2  | Qatar Insurance Company
+
+  Package reusable scenarios, synthetic data and a focused assessment. Qualify the peer            Package an API test harness and reconciliation pattern. Qualify the peer independently;
+  independently; customer reference subject to permission.                                     customer reference subject to permission.
+
+
+
+Commercial estimates are scope-based; purchasing authority, requirements and delivery margin to be validated.           Doc C: 01 Sukoon Insurance | rows 307+ | O1/O2 review & approval inputs.
+
+
+Strategic Account Acquisition Playbook • Final V4.0 • November 2026                                                                               ACCOUNT 01 / 2 OF 2
+===== PAGE 3 =====
+ACHALA IT SOLUTIONS / MIDDLE EAST NEW-LOGO ACQUISITION                                                        ACCOUNT 02 / 10 • UAE / BANKING
+Sharjah Islamic Bank                                                                                Account thesis & opportunity map
+
+
+01 Why this account, and what I would sell                                                                                         Proposed commercial opportunities
+
+
+  SIB is expanding digital payments and financing. I         O1 / REVENUE ENTRY                              O2 / STRATEGIC OPPORTUNITY
+  would target settlement exceptions and trade finance     Merchant settlement integration                Corporate & trade finance workflow
+  document workflows, using Achala’s finance
+  integration and banking automation experience
+                                              One merchant settlement channel; two approved data     One guarantee or collection workflow; two document
+  without replacing existing platforms.                                                                      extracts, match rules and exception report.                   types; maker-checker routing and audit evidence.
+
+
+  Commercial potential
+ $38K–$73.4K                                        Entry $2K–$4K  | Core $9.6K–$19K                        Entry $4.4K–$8.4K  | Core $22K–$42K
+
+02  Commercial mind map
+
+OBSERVED BUSINESS SIGNAL                QUESTION TO VALIDATE                   STAKEHOLDER TO ENGAGE                PROPOSED VALUE
+
+
+  SIB Pay / Network International              Settlement visibility Where do                Nabil Abou Alwan Retail Banking; ask      O1 | Reconciliation Track match rate,
+  merchant payment partnership.             unmatched settlements, fees or refunds       for introduction to SIB Pay product and       unresolved items and investigation
+                                                require manual work?                        settlement owners.                               effort.
+
+
+  Doc C: 02-E01
+
+
+                                               Shared path: Hakam Abu-Zarour (COO) and Myron Britto (CIO). Confirm technology ownership, security review, delegated budget and applicable
+                                                     Sharia approvals.
+
+
+  Trade-finance hiring calls for                 Financing workflow controls Where do      Rahma Mohammed Al Shamsi           O2 | Workflow Track rework, processing
+  automation; haifin membership.            document exceptions or approval            Corporate Banking; Sumit Malik, Credit.       time and completeness of audit
+                                            handoffs still delay processing?             Seek a joint operations discussion.            evidence.
+
+
+  Doc C: 02-E02 + 02-E03
+
+03  Achala capability alignment
+
+       Data management / quality engineering    BMW SAP finance support across 100+ interfaces; transferable finance-data engineering. O1
+
+
+     OCR document automation / software         Indian bank loan OCR case; 40–60% reduction in manual effort in that case. O2
+        engineering
+
+Pursuit boundaries: O1 - Core banking or payments replacement; O2 - Automated credit decisions or trade-platform replacement.  | Doc C: decision review, row 260.
+
+
+Strategic Account Acquisition Playbook • Final V4.0 • November 2026                                                                               ACCOUNT 02 / 1 OF 2
+===== PAGE 4 =====
+ACHALA IT SOLUTIONS / MIDDLE EAST NEW-LOGO ACQUISITION                                                        ACCOUNT 02 / 10 • UAE / BANKING
+Sharjah Islamic Bank                                                                    Account entry, conversion & regional replication
+
+
+04 How I would acquire the account
+
+  SALES STAGE         O1 | MERCHANT SETTLEMENT INTEGRATION                        O2 | CORPORATE & TRADE FINANCE WORKFLOW
+
+
+  01 Access & engage      Approach Nabil with SIB Pay as context. Ask who owns merchant settlement      Approach Rahma with SIB’s trade‐finance automation priority (Jan 2026 job
+                        and exception handling. If direct access stalls, explore a referral through             posting). Ask Sumit and operations to validate document exceptions. Explore
+                       Network International’s bank account team.                            e& enterprise as an alternate route.
+
+
+  02 Discover & qualify    Map one settlement file to merchant ledger and bank posting. Ask for         Map one guarantee or documentary collection workflow. Identify manual
+                       unmatched volumes, investigation time and vendor coverage. Confirm sponsor,    document checks, discrepancies, approval handoffs and haifin interfaces.
+                           budget, data access and decision process.                                    Confirm funded scope, process owner and applicable Sharia review.
+
+
+  03 Solution & prove       Mobilise a data/integration engineer and QE lead. With synthetic transactions,     Bring a workflow engineer and integration architect. Demonstrate OCR,
+                         demonstrate matching, duplicate detection and refund/fee exceptions. Agree      missing‐document queues and maker‐checker evidence using synthetic cases.
+                           match-rate and investigation-effort measures.                                  Preserve bank‐owned credit and trade‐finance authorisations.
+
+
+  04 Negotiate & close        If the payment provider already covers the requirement, offer a distinct                 If existing workflow tools cover the need, offer integration or exception
+                           bank-side reconciliation work package or partner delivery. Quote bounded         controls within that stack. Price agreed deliverables by milestones; limit
+                         scope and acceptance tests; secure a signed PO/SOW.                             interfaces before reducing fees. Secure PO/SOW after approvals.
+
+
+  05 Proceed or pause    No measurable exception workload, sponsor or funding: pause. Proceed only     No validated processing gap or approval path: pause. Redirect only to a
+                          with agreed baseline, access and a defined paid work package.                   confirmed financing operations requirement; do not propose automated credit
+                                                                                                                    decisions.
+
+05  Commercial sizing & delivery effort                                                                                                                   Total potential $38K–$73.4K
+
+                                                        Data analyst; QE lead                                                                       Workflow engineer; architect
+  Entry $2K–$4K          100–160h × $20–25/h                                               Entry $4.4K–$8.4K       200–300h × $22–28/h
+
+                                                        Data engineer; QE                                                                         Workflow engineer; integration; QE
+ Core $9.6K–$19K        480–760h × $20–25/h                                          Core $22K–$42K         1,000–1,500h × $22–28/h
+
+06  From first delivery to the next customer                                                                                                         Regional reference strategy
+
+
+ O1  | Emirates Islamic                                           O2  | Dubai Islamic Bank
+
+  Package anonymised matching rules and exception test scenarios after delivery. Qualify the        Package document-check patterns and approval evidence tests with measured rework
+  peer independently; customer reference subject to permission.                                      reduction. Qualify the peer independently; customer reference subject to permission.
+
+
+
+Commercial estimates are scope-based; purchasing authority, requirements and delivery margin to be validated.           Doc C: 02 Sharjah Islamic Bank | rows 260+ | O1/O2 review & approval inputs.
+
+
+Strategic Account Acquisition Playbook • Final V4.0 • November 2026                                                                               ACCOUNT 02 / 2 OF 2
+===== PAGE 5 =====
+ACHALA IT SOLUTIONS / MIDDLE EAST NEW-LOGO ACQUISITION                                                       ACCOUNT 03 / 10 • UAE / LOGISTICS
+AD Ports Group                                                                                        Account thesis & opportunity map
+
+
+01 Why this account, and what I would sell                                                                                         Proposed commercial opportunities
+
+
+    I would approach Noatum Logistics with Achala’s         O1 / REVENUE ENTRY                              O2 / STRATEGIC OPPORTUNITY
+  automotive and enterprise analytics experience:           Freight job profitability                           Fleet & shipment event assurance
+  improve freight cost visibility and validate
+  vehicle‐to‐backend events. Work alongside Maqta
+                                              One freight business unit; 3 approved cost/billing         One trucking/rail corridor; up to 4 event interfaces;
+  and existing platforms, not replace them.                                                                   feeds, job-key reconciliation and exception reports.           replay, duplicate and missing-event tests.
+
+
+  Commercial potential
+ $75.62K–$133.96K                                Entry $3.96K–$7.28K  | Core $27.5K–$49.4K               Entry $5.76K–$10.08K  | Core $38.4K–$67.2K
+
+02  Commercial mind map
+
+OBSERVED BUSINESS SIGNAL                QUESTION TO VALIDATE                   STAKEHOLDER TO ENGAGE                PROPOSED VALUE
+
+
+ Noatum logistics cluster expansion; job        Job-level cost visibility Are unbilled        Ahmed Samir Noatum regional IT; seek     O1 | Job margin Track billing
+  cost and billing integration merit              charges, late accruals or margin               finance controller and freight                completeness, cost exceptions and time
+  discovery.                                   variances still investigated manually?          operations owner. Jochen Thewes:            to close jobs.
+                                                                                                    cluster sponsorship.
+  Doc C: 03-E02
+
+
+                                               Shared path: Mohamed Jamal-Eddine (Group CDIO) for architecture and sponsorship; confirm Maqta/IHQ ownership, security review, data access and
+                                               budget authority.
+
+
+ Noatum doubled its trucking fleet to           Fleet event reliability Are vehicle          Hamad Al Nahdi Noatum operations       O2 | Event assurance Measure missing
+ 850+ units and combines road and rail.        events, shipment status and depot             lead; confirm fleet owner. Rajendra            events, duplicate messages and manual
+                                            handoffs complete and consistent?            Prasad: enterprise applications.                follow‐ups.
+
+
+  Doc C: 03-E01
+
+03  Achala capability alignment
+
+       Data management / BI             BMW SAP finance interface support; KIMS operational/financial dashboards. O1
+
+
+       Connected systems / quality engineering      German Teleservice Switchboard vehicle-to-backend engineering and telematics testing. O2
+
+Pursuit boundaries: O1 - Freight or port platform replacement; O2 - Rail signalling and safety-critical controls.  | Doc C: decision review, row 263.
+
+
+Strategic Account Acquisition Playbook • Final V4.0 • November 2026                                                                               ACCOUNT 03 / 1 OF 2
+===== PAGE 6 =====
+ACHALA IT SOLUTIONS / MIDDLE EAST NEW-LOGO ACQUISITION                                                       ACCOUNT 03 / 10 • UAE / LOGISTICS
+AD Ports Group                                                                            Account entry, conversion & regional replication
+
+
+04 How I would acquire the account
+
+  SALES STAGE         O1 | FREIGHT JOB PROFITABILITY                                O2 | FLEET & SHIPMENT EVENT ASSURANCE
+
+
+  01 Access & engage      Approach Ahmed to discuss freight reporting; request a finance controller and     Approach Hamad on fleet scale and shipment handoffs; request the current
+                               freight operations owner. Use BMW finance support and KIMS analytics to          fleet and service owners. Lead with German telematics testing; seek access
+                              establish credibility before seeking Jochen’s sponsorship.                        through Maqta or Etihad Rail if needed.
+
+
+  02 Discover & qualify     Trace a sample job from quotation to invoice. Verify existing                Map one road/rail shipment from dispatch to inland release. Confirm telematics
+                          CargoWise/finance reports, manual effort, data access and sponsor. Ask            feeds, event ownership, gaps, incumbent scope and funding. Exclude rail
+                         customer finance to validate cost allocation and exception rules.                     signalling and other safety‐critical systems.
+
+
+  03 Solution & prove       Mobilise Achala data/BI and QE engineers; use synthetic job records to show     Use Achala’s telematics and QE experience to simulate missing, duplicate and
+                              reconciliation and exception reporting. Customer finance validates rules. Agree     delayed vehicle events. Test backend delivery and handoff status; agree event
+                          a baseline before a separately scoped build.                                   completeness and manual follow‐up measures.
+
+
+  04 Negotiate & close      Offer a fixed‐scope diagnostic followed by a reporting build for one unit. Use     Quote a bounded fleet‐event test and integration package; coordinate
+                         approved extracts; CargoWise configuration remains with its owner. Confirm       interfaces with incumbent owners. If access is limited, offer test automation
+                              prequalification or approved partner route; secure PO/SOW.                        only. Confirm security, procurement and acceptance; secure PO/SOW.
+
+
+  05 Proceed or pause      Pause if existing reports meet the need or the finance owner cannot validate a     Pause if current systems cover events or interface access is unavailable.
+                            gap. Proceed only with agreed data access, rules, sponsorship and funding.        Proceed only with service‐owner approval, technical feasibility and a
+                                                                                                                      non‐safety‐critical scope.
+
+05  Commercial sizing & delivery effort                                                                                                              Total potential $75.62K–$133.96K
+
+                                                        Data engineer; finance analyst                                                                                Integration architect; QE
+  Entry $3.96K–$7.28K     180–280h × $22–26/h                                               Entry $5.76K–$10.08K    240–360h × $24–28/h
+
+                                                        Data engineers; BI; QE                                                                                          Integration engineers; test automation;
+ Core $27.5K–$49.4K      1,250–1,900h × $22–26/h                                       Core $38.4K–$67.2K      1,600–2,400h × $24–28/h
+                                                                                                                                                                                lead
+
+06  From first delivery to the next customer                                                                                                         Regional reference strategy
+
+
+ O1  | Kanoo Logistics                                           O2  | CEVA Almajdouie Logistics
+
+  After delivery, package anonymised cost/billing checks and baseline improvements. Qualify         After delivery, reuse permitted event‐test patterns and measured results. Qualify the peer
+  the peer independently; customer reference subject to permission.                                independently; customer reference subject to permission.
+
+
+
+Commercial estimates are scope-based; purchasing authority, requirements and delivery margin to be validated.           Doc C: 03 AD Ports Group | rows 263+ | O1/O2 review & approval inputs.
+
+
+Strategic Account Acquisition Playbook • Final V4.0 • November 2026                                                                               ACCOUNT 03 / 2 OF 2
+===== PAGE 7 =====
+ACHALA IT SOLUTIONS / MIDDLE EAST NEW-LOGO ACQUISITION                                                 ACCOUNT 04 / 10 • UAE / FOOD & BEVERAGE
+Kitopi                                                                                                          Account thesis & opportunity map
+
+
+01 Why this account, and what I would sell                                                                                         Proposed commercial opportunities
+
+
+    I would approach Kitopi as an engineering partner to       O1 / REVENUE ENTRY                              O2 / STRATEGIC OPPORTUNITY
+   its in-house SKOS team. With more brands, outlets       Order & loyalty journey assurance               Multi-brand operating analytics
+  and franchise markets, I would first test whether
+  order and rewards releases need additional QA
+                                              One app/order/rewards journey in one market; 20–35     One brand and market; two approved sales/refund
+  capacity, then explore cross-brand operating data                                                       automated regression scenarios.                               extracts; 3–5 agreed reports.
+  where existing dashboards leave gaps.
+
+  Commercial potential
+ $22.6K–$44.4K                                      Entry $1.8K–$3.36K  | Core $8.4K–$16.8K                  Entry $2K–$3.84K  | Core $10.4K–$20.4K
+
+02  Commercial mind map
+
+OBSERVED BUSINESS SIGNAL                QUESTION TO VALIDATE                   STAKEHOLDER TO ENGAGE                PROPOSED VALUE
+
+
+ $50M growth capital; expansion of           Release coverage Do order, refund and      Saman Darkan Chief Product &          O1 | Journey reliability Measure
+  loyalty and franchise operations.            reward changes create regression work       Technology Officer; seek product QA         regression coverage, failed order
+                                              across markets or brands?                owner and Badih Hachem, Chief             handoffs and reward inconsistencies.
+                                                                           Consumer Officer.
+  Doc C: 04-E01 + 04-E02
+
+
+                                               Shared path: Saman Darkan is a technology lead to validate; Sami Bejjani (CFO) and Mohamad Sami Ballout (COO) can validate operational value,
+                                               budget and data access.
+
+
+  Regional and franchise growth across        Comparable operating data Can             Sami Bejjani CFO; involve Mohamad       O2 | Operating visibility Measure
+  the food-brand portfolio.                     operators compare channel fees, net         Sami Ballout, COO, and Imad El Fay,           reconciliation effort, reporting lag and
+                                                       sales, refunds and fulfilment across         CCO, for operational reporting needs.        completeness of channel-level data.
+                                            brands? Where is manual effort?
+  Doc C: 04-E01 + 04-E02
+
+03  Achala capability alignment
+
+        Quality / mobile engineering               German automotive connected-platform automation; transferable testing approach. O1
+
+
+        BI / data management                   KIMS hospital BI case with 150+ dashboards; transferable reporting design. O2
+
+Pursuit boundaries: O1 - SKOS replacement; O2 - Enterprise BI replacement or forecasting.  | Doc C: decision review, row 264.
+
+
+Strategic Account Acquisition Playbook • Final V4.0 • November 2026                                                                               ACCOUNT 04 / 1 OF 2
+===== PAGE 8 =====
+ACHALA IT SOLUTIONS / MIDDLE EAST NEW-LOGO ACQUISITION                                                 ACCOUNT 04 / 10 • UAE / FOOD & BEVERAGE
+Kitopi                                                                                              Account entry, conversion & regional replication
+
+
+04 How I would acquire the account
+
+  SALES STAGE         O1 | ORDER & LOYALTY JOURNEY ASSURANCE                       O2 | MULTI-BRAND OPERATING ANALYTICS
+
+
+  01 Access & engage      Approach Saman with loyalty rollout context; request a product QA discussion.    Engage Sami on reporting for new brands and franchise markets; seek a joint
+                                         If access stalls, seek Badih Hachem’s consumer product team for an                finance and operations discussion with the COO.
+                              introduction.
+
+
+  02 Discover & qualify    Map one order and reward journey across app, SKOS and one existing           Review one brand’s approved sales, refund and fee extracts. Validate reporting
+                               interface. Check test coverage, release frequency, backlog and owner; confirm     gaps, reconciliation effort, data ownership and existing SKOS/BI coverage.
+                          a funded work package.
+
+
+  03 Solution & prove       Bring a QE lead and automation engineer. Use synthetic orders to demonstrate     Mobilise data engineer and BI lead. Reconcile sample totals to source, show
+                             duplicate rewards, cancellations and failed handoffs. Agree coverage and          exception queues and a finance-approved contribution view; no new
+                              repeatability targets.                                                              forecasting platform.
+
+
+  04 Negotiate & close      Offer fixed-price assessment, then scoped automation suite; fit the team’s test    Quote a bounded data model, validation rules and dashboards with signed-off
+                            stack and IP ownership. Reduce journey count before cutting price; secure          definitions. If SKOS already covers KPIs, offer only unresolved data quality
+                    PO/SOW.                                                                  work.
+
+
+  05 Proceed or pause      Pause if the product team already has adequate coverage or no budget.           Proceed only with data access, an accountable finance owner and agreed
+                            Redirect only to an identified test backlog.                                     measures; otherwise nurture.
+
+
+05  Commercial sizing & delivery effort                                                                                                                 Total potential $22.6K–$44.4K
+
+                                           QE analyst; lead                                                                                         BI analyst; data engineer
+  Entry $1.8K–$3.36K      90–140h × $20–24/h                                                Entry $2K–$3.84K        100–160h × $20–24/h
+
+                                                         Automation engineer; QE                                                                                 BI developer; data engineer; QE
+ Core $8.4K–$16.8K       420–700h × $20–24/h                                          Core $10.4K–$20.4K      520–850h × $20–24/h
+
+06  From first delivery to the next customer                                                                                                         Regional reference strategy
+
+
+ O1  | Americana Restaurants                                       O2  | Alamar Foods
+
+  Package a permissioned, anonymised example of the delivered work, with baseline and           Use accepted brand/channel KPI definitions and data-quality checks as a repeatable
+  accepted results. Qualify the peer independently; customer reference subject to permission.        multi-brand restaurant reporting offer; qualify the existing reporting stack first. Qualify the
+                                                                                           peer independently; customer reference subject to permission.
+
+
+Commercial estimates are scope-based; purchasing authority, requirements and delivery margin to be validated.           Doc C: 04 Kitopi | rows 264+ | O1/O2 review & approval inputs.
+
+
+Strategic Account Acquisition Playbook • Final V4.0 • November 2026                                                                               ACCOUNT 04 / 2 OF 2
+===== PAGE 9 =====
+ACHALA IT SOLUTIONS / MIDDLE EAST NEW-LOGO ACQUISITION                                                ACCOUNT 05 / 10 • UAE / FINANCIAL SERVICES
+MultiBank Group                                                                                      Account thesis & opportunity map
+
+
+01 Why this account, and what I would sell                                                                                         Proposed commercial opportunities
+
+
+    I would focus on the control and integration work         O1 / REVENUE ENTRY                              O2 / STRATEGIC OPPORTUNITY
+  around MultiBank’s growing regulated institutional         Client onboarding assurance                    Settlement interface & exception assurance
+  business. The proposition is not to build a trading
+  engine or blockchain platform. I would validate
+                                              One regulated entity and institutional onboarding flow;     Two approved non-production settlement interfaces;
+  onboarding exceptions and settlement-reporting                                                     document completeness, exception queues and               replay, matching and exception controls; no blockchain
+  needs with the responsible operating entity.                                                                   regression.                                                        build.
+
+  Commercial potential
+ $57.04K–$105.86K                                Entry $3.52K–$6.24K  | Core $15.84K–$29.9K              Entry $5.28K–$9.52K  | Core $32.4K–$60.2K
+
+02  Commercial mind map
+
+OBSERVED BUSINESS SIGNAL                QUESTION TO VALIDATE                   STAKEHOLDER TO ENGAGE                PROPOSED VALUE
+
+
+  Institutional exchange growth and          Document and approval exceptions         Marc Aspinall Group CCO; seek Jeremy     O1 | Onboarding controls Measure
+  regulated customer onboarding.           Where do entity documents,                  Pearce, Middle East COO, and Courtney      document rework, exception resolution
+                                                    verification and manual review create         Fitzsimmons, Group Compliance.            and completeness of approval evidence.
+                                          rework? Is existing tooling sufficient?
+  Doc C: 05-E02
+
+
+                                               Shared path: Courtney Fitzsimmons (Group Compliance), Jeremy Pearce (Middle East COO) and the relevant entity’s technology owner; confirm
+                                                     decision rights, security and data boundaries.
+
+
+  Universal settlement MoU announced;        Settlement evidence Who owns            James Longo Exchange CTO; seek Brian     O2 | Interface assurance Measure
+  scope remains subject to approvals.           transaction-to-ledger matching,             Andreyko (Exchange CEO) and                 reconciliation completeness, unmatched
+                                                   reconciliation exceptions and interface        settlement operations owner for scope.       records and exception ageing.
+                                               regression tests?
+  Doc C: 05-E01
+
+03  Achala capability alignment
+
+      KYC automation / quality engineering         Achala AI-powered KYC system; published 60% faster onboarding in that case. O1
+
+
+        Quality engineering / data management    BMW SAP finance interface support and German automotive regression automation. O2
+
+Pursuit boundaries: O1 - Identity/screening replacement; O2 - Blockchain, custody or trading-engine build.  | Doc C: decision review, row 263.
+
+
+Strategic Account Acquisition Playbook • Final V4.0 • November 2026                                                                               ACCOUNT 05 / 1 OF 2
+===== PAGE 10 =====
+ACHALA IT SOLUTIONS / MIDDLE EAST NEW-LOGO ACQUISITION                                                ACCOUNT 05 / 10 • UAE / FINANCIAL SERVICES
+MultiBank Group                                                                          Account entry, conversion & regional replication
+
+
+04 How I would acquire the account
+
+  SALES STAGE         O1 | CLIENT ONBOARDING ASSURANCE                           O2 | SETTLEMENT INTERFACE & EXCEPTION ASSURANCE
+
+
+  01 Access & engage      Approach Marc on institutional onboarding for the UAE business; ask Jeremy      Engage James Longo via Marc or the institutional team; reference the
+                          Pearce to identify the operational owner. Involve compliance before proposing    announced settlement initiative. Explore introduction via Universal only if both
+                           automation.                                                                          parties approve.
+
+
+  02 Discover & qualify    Map one corporate onboarding flow and existing KYC provider; quantify         Ask for one approved settlement reporting flow, status definitions and
+                       document rework and handoffs. Confirm approved entity, budget and               reconciliation ownership. Confirm pilot approvals, data permissions and existing
+                           permitted data access.                                                          partner responsibilities.
+
+
+  03 Solution & prove       Mobilise workflow and QE specialists; use synthetic entity documents to           Bring integration engineer and QE lead; test synthetic status events, duplicate
+                         demonstrate missing-field checks, human review and traceable exceptions. No     messages and ledger mismatches against agreed criteria. No custody or trade
+                        automated acceptance.                                                       execution changes.
+
+
+  04 Negotiate & close      Offer a paid assessment and bounded implementation with                   Quote a defined interface assurance package with milestone acceptance. If
+                          compliance-approved acceptance criteria. Keep the incumbent screening           partner covers settlement integration, offer only a separately owned reporting
+                             provider; agree scope and PO/SOW.                                            or test gap.
+
+
+  05 Proceed or pause      Pause without compliance sponsorship or a measurable gap. Do not propose      Pause if approval, accountable entity or test environment is missing. Avoid
+                             replacing identity or screening systems.                                           speculative tokenisation or trading-engine scope.
+
+
+05  Commercial sizing & delivery effort                                                                                                              Total potential $57.04K–$105.86K
+
+                                           QE analyst; workflow lead                                                                                    Integration lead; QE
+  Entry $3.52K–$6.24K     160–240h × $22–26/h                                               Entry $5.28K–$9.52K     220–340h × $24–28/h
+
+                                                      Workflow engineer; QE; lead                                                                                  Integration engineers; QE; architect
+ Core $15.84K–$29.9K     720–1,150h × $22–26/h                                         Core $32.4K–$60.2K      1,350–2,150h × $24–28/h
+
+06  From first delivery to the next customer                                                                                                         Regional reference strategy
+
+
+ O1  | BHM Capital                                             O2  | ADSS
+
+  Package document-completeness checks and approval regression scenarios after successful        Reuse anonymised status-matching and interface test patterns for institutional API reporting
+  delivery; qualify corporate account onboarding gaps at BHM. Qualify the peer independently;        after customer acceptance; qualify ADSS’s existing controls first. Qualify the peer
+  customer reference subject to permission.                                                       independently; customer reference subject to permission.
+
+
+Commercial estimates are scope-based; purchasing authority, requirements and delivery margin to be validated.           Doc C: 05 MultiBank Group | rows 263+ | O1/O2 review & approval inputs.
+
+
+Strategic Account Acquisition Playbook • Final V4.0 • November 2026                                                                               ACCOUNT 05 / 2 OF 2
+===== PAGE 11 =====
+ACHALA IT SOLUTIONS / MIDDLE EAST NEW-LOGO ACQUISITION                                                ACCOUNT 06 / 10 • UAE / PHARMACEUTICALS
+Julphar                                                                                                        Account thesis & opportunity map
+
+
+01 Why this account, and what I would sell                                                                                         Proposed commercial opportunities
+
+
+    I would enter Julphar through discrete work packages      O1 / REVENUE ENTRY                              O2 / STRATEGIC OPPORTUNITY
+  around the IBM-led SAP programme rather than        SAP finance interface assurance               Commercial margin & supply analytics
+  compete for the core implementation. Finance
+  interface assurance and commercial reporting offer
+                                             Up to 5 finance interfaces in IBM-approved test          One market or product family; 2–3 approved
+  two routes that build on Achala’s documented SAP                                                            environment; regression evidence and reconciliation.        commercial extracts; margin/cost reporting, no GxP
+  support, testing and analytics experience.                                                                                                                        systems.
+
+  Commercial potential
+ $49.8K–$89.24K                                    Entry $4.4K–$7.8K  | Core $33K–$57.2K                    Entry $2K–$3.84K  | Core $10.4K–$20.4K
+
+02  Commercial mind map
+
+OBSERVED BUSINESS SIGNAL                QUESTION TO VALIDATE                   STAKEHOLDER TO ENGAGE                PROPOSED VALUE
+
+
+ IBM and SAP S/4HANA modernisation        Interface and cutover coverage Are           Khalid Malkawi CFO; request IT          O1 | Finance assurance Measure
+ programme announced in July 2026.          selected finance interfaces and             programme owner via Srinivasa N (SAIF        interface test coverage, reconciliation
+                                                   reconciliations fully covered by IBM’s          lead; title to confirm) and IBM delivery        differences and unresolved defects.
+                                                   test scope?                                team.
+  Doc C: 06-E01 + 06-E02
+
+
+                                               Shared path: CFO Khalid Malkawi and IT programme owner; coordinate with IBM and Malik Metahri for technical boundaries. Quality and security
+                                                  approval where applicable.
+
+
+ ERP modernisation creates a reason to        Reporting and margin visibility Can           Khaled Khalil Chief Commercial Officer;     O2 | Commercial insight Measure
+  validate commercial reporting and cost        finance and commercial teams reconcile       involve Khalid Malkawi, CFO, and Malik       reporting lag, data completeness and
+  data.                                     product/market margins and stock            Metahri, CTO, for data and operational       unresolved inventory or margin
+                                                   signals without manual extracts?              context.                                       differences.
+  Doc C: 06-E01 + 06-E02
+
+03  Achala capability alignment
+
+      SAP finance support / quality engineering   BMW SAP finance support since 2013, 100+ interfaces; no S/4HANA migration claim. O1
+
+
+        BI / data management                   KIMS operational and financial dashboard case. O2
+
+Pursuit boundaries: O1 - Lead SAP migration or GxP validation; O2 - Regulated manufacturing or clinical systems.  | Doc C: decision review, row 260.
+
+
+Strategic Account Acquisition Playbook • Final V4.0 • November 2026                                                                               ACCOUNT 06 / 1 OF 2
+===== PAGE 12 =====
+ACHALA IT SOLUTIONS / MIDDLE EAST NEW-LOGO ACQUISITION                                                ACCOUNT 06 / 10 • UAE / PHARMACEUTICALS
+Julphar                                                                                            Account entry, conversion & regional replication
+
+
+04 How I would acquire the account
+
+  SALES STAGE         O1 | SAP FINANCE INTERFACE ASSURANCE                         O2 | COMMERCIAL MARGIN & SUPPLY ANALYTICS
+
+
+  01 Access & engage      Approach Khalid on finance readiness for the SAP programme; seek the IT        Approach Khaled with the reported growth and cost context; ask finance and
+                       programme owner. If direct access is limited, qualify an IBM subcontract work      supply-chain owners to nominate a reporting issue not already in SAP
+                           package.                                                           programme scope.
+
+
+  02 Discover & qualify    Map a bounded finance interface set and current test ownership. Ask about     Map one product family’s authorised sales, returns, stock and cost data.
+                               test gaps, source-to-target reconciliation, environments and funded scope.         Validate definitions, reporting effort, owners, system roadmap and budget.
+
+
+
+  03 Solution & prove       Mobilise SAP finance/interface specialist and QE lead. Demonstrate synthetic      Mobilise data engineer and BI specialist. Build sample reconciled margin and
+                            invoice/posting test cases and reconciliation checks; use programme-approved     inventory exceptions; agree finance-approved definitions and data quality
+                          evidence format.                                                            measures.
+
+
+  04 Negotiate & close      Offer milestone-based interface tests with defect and acceptance criteria.        Quote a scoped data model and reports, aligned to the SAP architecture. If
+                         Avoid duplication of IBM scope; agree responsibilities and signed PO/SOW         existing SAP reporting covers the need, sell only verified reconciliation or data
+                          through the approved route.                                                         quality gaps.
+
+
+  05 Proceed or pause      Pause if IBM scope is complete, access is unavailable or quality approval is        Pause if there is no data owner or demonstrable gap. Keep scope outside batch
+                            absent. Exclude regulated production validation unless separately qualified.         release, validated manufacturing and clinical decisions.
+
+
+05  Commercial sizing & delivery effort                                                                                                                Total potential $49.8K–$89.24K
+
+                                                             Finance interface lead; QE                                                                                BI analyst; data engineer
+  Entry $4.4K–$7.8K       200–300h × $22–26/h                                               Entry $2K–$3.84K        100–160h × $20–24/h
+
+                                                             Finance engineers; QE; lead                                                                     Data engineer; BI; QE
+ Core $33K–$57.2K        1,500–2,200h × $22–26/h                                       Core $10.4K–$20.4K      520–850h × $20–24/h
+
+06  From first delivery to the next customer                                                                                                         Regional reference strategy
+
+
+ O1  | SPIMACO                                               O2  | Alpha Pharma
+
+  Package a permissioned, anonymised example of the delivered work, with baseline and            Package anonymised commercial reporting definitions and data tests after delivery, subject to
+  accepted results. Qualify the peer independently; customer reference subject to permission.        customer permission. Qualify the peer independently; customer reference subject to
+                                                                                                    permission.
+
+
+Commercial estimates are scope-based; purchasing authority, requirements and delivery margin to be validated.           Doc C: 06 Julphar | rows 260+ | O1/O2 review & approval inputs.
+
+
+Strategic Account Acquisition Playbook • Final V4.0 • November 2026                                                                               ACCOUNT 06 / 2 OF 2
+===== PAGE 13 =====
+ACHALA IT SOLUTIONS / MIDDLE EAST NEW-LOGO ACQUISITION                                                    ACCOUNT 07 / 10 • UAE / FLEET LEASING
+LeasePlan Emirates                                                                                  Account thesis & opportunity map
+
+
+01 Why this account, and what I would sell                                                                                         Proposed commercial opportunities
+
+
+    I would approach the UAE business as a locally           O1 / REVENUE ENTRY                              O2 / STRATEGIC OPPORTUNITY
+  owned fleet operator, not as an Ayvens global IT           Fleet service cost visibility                       Vehicle data interface assurance
+  account. The new shareholder structure creates a
+  reason to discuss fleet cost visibility and vehicle-data
+                                              One fleet segment; service, maintenance and vehicle      Two vehicle/service-event feeds; data completeness
+  quality without proposing a replacement leasing                                                                cost exports; 3–5 dashboards.                          and repeatable non-production regression.
+  platform.
+
+  Commercial potential
+ $37.12K–$68.28K                                  Entry $2K–$3.84K  | Core $9.6K–$19.2K                    Entry $3.52K–$6.24K  | Core $22K–$39K
+
+02  Commercial mind map
+
+OBSERVED BUSINESS SIGNAL                QUESTION TO VALIDATE                   STAKEHOLDER TO ENGAGE                PROPOSED VALUE
+
+
+  Solutions+ 51%, BlueFive 49%; local         Cost and utilisation Can local teams           Local fleet operations / finance Seek an     O1 | Service-cost visibility Measure
+  business operates about 7,000 vehicles.       reconcile workshop costs and vehicle          introduction through Solutions+ MD         matched records, reporting effort and
+                                                        availability without repeated                  Nasir Al Nabhani; confirm the UAE            cost exceptions per vehicle.
+                                            spreadsheet work?                        budget owner.
+  Doc C: 07-E01 + 07-E02
+
+
+                                                    Local fleet and finance owners must approve scope. Nasir Al Nabhani (Solutions+ MD) is a possible introduction route; Vivvek Bajaj and Michael Castro
+                                                       (SAIF) are leads only, not confirmed UAE budget owners.
+
+
+  Established fleet-management                Vehicle record consistency Are mileage,       Local IT / fleet service owner Use         O2 | Reliable fleet data Measure
+  operations; ownership and system           maintenance events and status updates       Vivvek Bajaj or Michael Castro as             missing/duplicate events, mismatch
+  boundaries must be confirmed.                consistent between the existing               possible referrals after role verification;        rates and test coverage.
+                                           systems?                                  confirm local architecture ownership.
+  Doc C: 07-E01 + 07-E02
+
+03  Achala capability alignment
+
+        BI / data management                   KIMS BI financial and operational reporting. O1
+
+
+        Telematics engineering / QE               German vehicle-to-backend TSSB and connected-platform tests. O2
+
+Pursuit boundaries: O1 - Fleet platform replacement; O2 - Telematics platform replacement.  | Doc C: decision review, row 257.
+
+
+Strategic Account Acquisition Playbook • Final V4.0 • November 2026                                                                               ACCOUNT 07 / 1 OF 2
+===== PAGE 14 =====
+ACHALA IT SOLUTIONS / MIDDLE EAST NEW-LOGO ACQUISITION                                                    ACCOUNT 07 / 10 • UAE / FLEET LEASING
+LeasePlan Emirates                                                                      Account entry, conversion & regional replication
+
+
+04 How I would acquire the account
+
+  SALES STAGE         O1 | FLEET SERVICE COST VISIBILITY                              O2 | VEHICLE DATA INTERFACE ASSURANCE
+
+
+  01 Access & engage      Request a fleet operating review through Solutions+ or the UAE office; lead       Ask the local IT owner for a known vehicle-data issue; use the Ayvens alliance
+                          with maintenance spend visibility, not group transformation.                      only if it can identify the local system owner.
+
+
+
+  02 Discover & qualify     Select one fleet cohort and two or three authorised exports; confirm repair cost    Confirm actual feed formats, rights, event volume and incumbent responsibility.
+                                definitions, data owner, reporting baseline and funded scope.                   Scope one feed for the assessment and up to three for implementation.
+
+
+
+  03 Solution & prove       Bring a data engineer and BI lead. Demonstrate reconciled synthetic cost        Show a synthetic mileage/event test harness and missing or duplicate event
+                             records, vehicle availability and exception drill-down.                             checks; agree data and environment access.
+
+
+
+  04 Negotiate & close     Quote a fixed-scope data model and agreed dashboard set; accept on              Price by approved interface count and test acceptance; obtain local IT and fleet
+                            reconciled totals and approved definitions. Separate any new interfaces.             sign-off. Exclude hardware, licences and global platform changes.
+
+
+
+  05 Proceed or pause      Pause if the existing fleet reporting meets the need or data access is              Stop if the telematics vendor owns and resolves all issues, or if integration
+                              unavailable; do not assume savings.                                             permissions cannot be obtained.
+
+
+05  Commercial sizing & delivery effort                                                                                                               Total potential $37.12K–$68.28K
+
+                                                                BI analyst; lead                                                                                               Integration specialist; QE
+  Entry $2K–$3.84K        100–160h × $20–24/h                                               Entry $3.52K–$6.24K     160–240h × $22–26/h
+
+                                                        Data engineer; BI; QE                                                                                           Integration engineer; automation QE;
+ Core $9.6K–$19.2K       480–800h × $20–24/h                                          Core $22K–$39K         1,000–1,500h × $22–26/h
+                                                                                                                                                                                lead
+
+06  From first delivery to the next customer                                                                                                         Regional reference strategy
+
+
+ O1  | Massar Solutions                                          O2  | Al-Futtaim Vehicle Rentals
+
+  Use a permissioned, anonymised vehicle-cost and availability reporting pattern for another        Use the verified delivery pattern and a scoped assessment for a comparable prospect; validate
+  fleet operator. Qualify the peer independently; customer reference subject to permission.               its existing systems first. Qualify the peer independently; customer reference subject to
+                                                                                                    permission.
+
+
+Commercial estimates are scope-based; purchasing authority, requirements and delivery margin to be validated.           Doc C: 07 LeasePlan Emirates | rows 257+ | O1/O2 review & approval inputs.
+
+
+Strategic Account Acquisition Playbook • Final V4.0 • November 2026                                                                               ACCOUNT 07 / 2 OF 2
+===== PAGE 15 =====
+ACHALA IT SOLUTIONS / MIDDLE EAST NEW-LOGO ACQUISITION                                               ACCOUNT 08 / 10 • UAE / CORPORATE BANKING
+Mashreq Corporate & Investment Banking                                                  Account thesis & opportunity map
+
+
+01 Why this account, and what I would sell                                                                                         Proposed commercial opportunities
+
+
+    I would enter through Global Transaction Banking,        O1 / REVENUE ENTRY                              O2 / STRATEGIC OPPORTUNITY
+  where Mashreq already has mature corporate            Corporate payment interface assurance         Trade-document exception workflow
+  channels and a broad partner ecosystem. The
+  proposition is a bounded, multi-interface engineering
+                                                            Assess two API/H2H flows; core 6–10 authorised        One document class at entry; core up to 3 document
+  package around existing payment and trade                                                                      interfaces, regression and reconciliation evidence.           types and 2 handoffs outside incumbent scope.
+  workflows, not a new banking platform.
+
+  Commercial potential
+ $97.68K–$174.32K                                Entry $5.76K–$10.08K  | Core $57.6K–$100.8K             Entry $3.52K–$6.24K  | Core $30.8K–$57.2K
+
+02  Commercial mind map
+
+OBSERVED BUSINESS SIGNAL                QUESTION TO VALIDATE                   STAKEHOLDER TO ENGAGE                PROPOSED VALUE
+
+
+  Corporate API marketplace; ISO 20022        Interoperability at scale Which API or        Devendra Kumar / Vivek Batra Channel     O1 | Payment interface reliability
+  changes for H2H and API clients.              file-based flows still need regression          product lead and GTB sponsor; seek         Measure regression coverage,
+                                        and exception coverage following            Suresh Thota for architecture, Darshan        failed-message handling and matched
+                                             corporate messaging changes?          MS for security review.                      settlement reports.
+  Doc C: 08-E01 + 08-E02
+
+
+                                                 Vivek Batra (Global Head, GTB) connects both opportunities. Devendra Kumar (channel products) is a business route; Suresh Thota and Darshan MS are
+                                              SAIF architecture/security leads whose current remit must be confirmed.
+
+
+  Traydstream partnership expanded;            Residual manual exceptions Do document       Vivek Batra / trade operations Ask GTB      O2 | Exception handling Measure
+  residual document exceptions need           handoffs or review queues outside partner       sponsor to nominate trade operations and       extraction accuracy, review effort and
+  validation.                                 scope still require duplicate checks,             product owners; use Lavanya Roopesh           traceability; retain human approval.
+                                                  re-keying or reconciliation?                       (SAIF) only after confirming remit.
+  Doc C: 08-E03
+
+03  Achala capability alignment
+
+        Quality engineering / finance systems     BMW SAP finance 100+ interfaces; connected-platform regression. O1
+
+
+     OCR / software engineering                   Indian-bank OCR loan disbursement; transferable document handling, not trade-specific. O2
+
+Pursuit boundaries: O1 - Core banking, SWIFT certification or payment rails; O2 - Trade-platform replacement or compliance decisions.  | Doc C: decision review, row 259.
+
+
+Strategic Account Acquisition Playbook • Final V4.0 • November 2026                                                                               ACCOUNT 08 / 1 OF 2
+===== PAGE 16 =====
+ACHALA IT SOLUTIONS / MIDDLE EAST NEW-LOGO ACQUISITION                                               ACCOUNT 08 / 10 • UAE / CORPORATE BANKING
+Mashreq Corporate & Investment Banking                                       Account entry, conversion & regional replication
+
+
+04 How I would acquire the account
+
+  SALES STAGE         O1 | CORPORATE PAYMENT INTERFACE ASSURANCE                  O2 | TRADE-DOCUMENT EXCEPTION WORKFLOW
+
+
+  01 Access & engage      Use the API marketplace and messaging changes to request a channel-products    Approach Vivek through the trade-technology conversation; ask the
+                             discussion with Devendra; seek Vivek’s sponsorship for a defined work           Traydstream or CODIX account team about complementary work if direct
+                           package.                                                                     access stalls.
+
+
+  02 Discover & qualify     Ask for 2 representative flows and the current regression baseline. Identify      Map one document class and handoff; quantify review effort, exception
+                          gaps across 6–10 interfaces, release ownership, bank security and funded          categories and ownership. Confirm existing vendor boundaries and risk
+                          procurement.                                                                            sign-off.
+
+
+  03 Solution & prove       Bring QE architect and integration engineers. Demonstrate synthetic              Mobilise workflow, OCR and integration specialists; demonstrate synthetic
+                            payment-file variations, API error handling and reconciled test outputs in a       document field extraction with a human-review queue and audit trail.
+                         bank-approved environment.
+
+
+  04 Negotiate & close      Offer a milestone-based package by interface and scenario count. Seek vendor      Sell a capped implementation by document types and interfaces. Obtain trade
+                          onboarding or approved incumbent subcontract; agree defect and acceptance      operations, IT and security acceptance before scope commitment.
+                                   criteria.
+
+
+  05 Proceed or pause    No bank production access without approval; do not sell payment rail, SWIFT    Do not propose automated trade-compliance decisions or replacement of
+                                certification or blockchain implementation. Pause if coverage is already             existing platforms. Pause without a verified residual gap or funded sponsor.
+                           complete.
+
+05  Commercial sizing & delivery effort                                                                                                              Total potential $97.68K–$174.32K
+
+                                                                     Architect; QE lead                                                                         Workflow engineer; lead
+  Entry $5.76K–$10.08K    240–360h × $24–28/h                                               Entry $3.52K–$6.24K     160–240h × $22–26/h
+
+                                                                     Integration engineers; automation QE;                                                          Workflow engineers; integration; QE
+ Core $57.6K–$100.8K     2,400–3,600h × $24–28/h                                       Core $30.8K–$57.2K      1,400–2,200h × $22–26/h
+                                                                   lead
+
+06  From first delivery to the next customer                                                                                                         Regional reference strategy
+
+
+ O1  | Emirates NBD                                            O2  | Commercial Bank of Dubai
+
+  Package a reusable corporate API/H2H regression harness and scenario catalogue for a           Reuse a generic document exception workflow and approved demonstration for a trade
+  separate bank’s channel engineering team. Qualify the peer independently; customer               operations discovery discussion, not a claimed trade-compliance product. Qualify the peer
+  reference subject to permission.                                                                independently; customer reference subject to permission.
+
+
+Commercial estimates are scope-based; purchasing authority, requirements and delivery margin to be validated.           Doc C: 08 Mashreq Corporate | rows 259+ | O1/O2 review & approval inputs.
+
+
+Strategic Account Acquisition Playbook • Final V4.0 • November 2026                                                                               ACCOUNT 08 / 2 OF 2
+===== PAGE 17 =====
+ACHALA IT SOLUTIONS / MIDDLE EAST NEW-LOGO ACQUISITION                                          ACCOUNT 09 / 10 • UAE / OFFSHORE ENERGY SERVICES
+Telford Offshore                                                                                      Account thesis & opportunity map
+
+
+01 Why this account, and what I would sell                                                                                         Proposed commercial opportunities
+
+
+    I would seek a narrow shore-side reporting engagement       O1 / REVENUE ENTRY                              O2 / STRATEGIC OPPORTUNITY
+  with the finance or commercial team first. Telford’s           Charter & utilisation reporting                 Commercial document workflow
+  asset-intensive charter model makes visibility of utilisation
+  and project performance commercially relevant. A second
+  route is administrative document handling, strictly outside      One selected fleet; charter-day, off-hire and cost         One shore-side review process; two document types;
+  vessel control and safety-critical systems.                         extracts; one finance reporting model.                       extraction and human approval.
+
+
+  Commercial potential
+ $25K–$47.34K                                       Entry $1.6K–$2.88K  | Core $8K–$15.6K                    Entry $2.2K–$4.16K  | Core $13.2K–$24.7K
+
+02  Commercial mind map
+
+OBSERVED BUSINESS SIGNAL                QUESTION TO VALIDATE                   STAKEHOLDER TO ENGAGE                PROPOSED VALUE
+
+
+ Q2 revenue $52M; Q3 transitional           Charter performance Can finance            Olav Andreas Sissener / Ben Isles CFO     O1 | Charter performance view Measure
+  vessel utilisation and revised guidance.        reconcile hire days, contract terms and       and CCO; involve Mark Harvey for             reconciliation variance and manual
+                                                 project costs with one approved                off-hire and utilisation definitions.             reporting effort.
+                                                reporting model?
+  Doc C: 09-E01 + 09-E02 + 09-E03
+
+
+                                                Robert Duncan (CEO) is the escalation sponsor. Mark Harvey (COO) and Ben Isles (CCO) validate operational definitions; Olav Andreas Sissener is the
+                                   CFO appointed 1 March 2026, replacing the outdated SAIF finance lead.
+
+
+  Charter mobilisation and off-hire create       Administrative bottlenecks Do contract      Ben Isles / Mark Harvey Commercial       O2 | Faster document review Measure
+  a reason to assess shore-side reporting         variations, supplier invoices or              and operations owners; CFO to validate      review time, exceptions and approval
+  and workflows.                             supporting documents require repeat           financial controls. Confirm shore-side IT        traceability.
+                                            checking or manual tracking?                owner.
+  Doc C: 09-E02 + 09-E03
+
+03  Achala capability alignment
+
+        BI / data management                   KIMS operational and financial analytics. O1
+
+
+     OCR / workflow automation                  Indian-bank OCR document analysis; transferable administrative workflow. O2
+
+Pursuit boundaries: O1 - Vessel systems or forecasting guarantees; O2 - Safety-critical vessel controls or certification.  | Doc C: decision review, row 259.
+
+
+Strategic Account Acquisition Playbook • Final V4.0 • November 2026                                                                               ACCOUNT 09 / 1 OF 2
+===== PAGE 18 =====
+ACHALA IT SOLUTIONS / MIDDLE EAST NEW-LOGO ACQUISITION                                          ACCOUNT 09 / 10 • UAE / OFFSHORE ENERGY SERVICES
+Telford Offshore                                                                           Account entry, conversion & regional replication
+
+
+04 How I would acquire the account
+
+  SALES STAGE         O1 | CHARTER & UTILISATION REPORTING                          O2 | COMMERCIAL DOCUMENT WORKFLOW
+
+
+  01 Access & engage      Approach Olav and Ben with a narrow charter reporting question. Ask whether    Ask Ben and Mark about one recurring contract or invoice handoff; use the
+                             project profitability or utilisation reporting is a live concern.                       shore-side finance route if commercial access is limited.
+
+
+
+  02 Discover & qualify     Select one fleet/reporting cohort and approved contract and financial extracts.    Review an approved sample of one document type, current routing and
+                         Agree hire-day and cost definitions and current report preparation effort.          exceptions. Confirm document ownership and that the requirement is
+                                                                                                                administrative only.
+
+
+  03 Solution & prove       Bring BI lead; demonstrate a sample reconciled charter-day and cost dashboard    Demonstrate synthetic field extraction, manual review and an approval audit
+                            using synthetic data.                                                                                      trail. Bring workflow engineer and QE support.
+
+
+
+  04 Negotiate & close     Quote a capped reporting model and agreed dashboard count; secure finance     Quote by document type and approved interface; agree extraction thresholds
+                          acceptance of reconciled figures and commercial sign-off.                     and human review rules; secure PO after owner acceptance.
+
+
+
+  05 Proceed or pause      Pause if the ERP/reporting tool already covers the gap; exclude forecasting      Do not touch vessel control, dynamic positioning, safety, maintenance
+                          guarantees and direct access to vessel systems.                                        certification or class approvals. Pause if no owner or justified benefit.
+
+
+05  Commercial sizing & delivery effort                                                                                                                  Total potential $25K–$47.34K
+
+                                                                BI analyst; finance review                                                                    Workflow engineer; lead
+  Entry $1.6K–$2.88K      80–120h × $20–24/h                                                Entry $2.2K–$4.16K      100–160h × $22–26/h
+
+                                                        Data engineer; BI; QE                                                                       Workflow engineer; QE; analyst
+ Core $8K–$15.6K        400–650h × $20–24/h                                          Core $13.2K–$24.7K      600–950h × $22–26/h
+
+06  From first delivery to the next customer                                                                                                         Regional reference strategy
+
+
+ O1  | Gulf Marine Services                                        O2  | ZMI Holdings
+
+  Reuse a charter-day and project reporting template for a separately qualified offshore             Reuse an anonymised contract/invoice intake workflow for a comparable offshore operator,
+  services operator. Qualify the peer independently; customer reference subject to permission.        subject to permission and discovery. Qualify the peer independently; customer reference
+                                                                                                    subject to permission.
+
+
+Commercial estimates are scope-based; purchasing authority, requirements and delivery margin to be validated.           Doc C: 09 Telford Offshore | rows 259+ | O1/O2 review & approval inputs.
+
+
+Strategic Account Acquisition Playbook • Final V4.0 • November 2026                                                                               ACCOUNT 09 / 2 OF 2
+===== PAGE 19 =====
+ACHALA IT SOLUTIONS / MIDDLE EAST NEW-LOGO ACQUISITION                                            ACCOUNT 10 / 10 • UAE / REAL ESTATE BROKERAGE
+Banke International Properties                                                             Account thesis & opportunity map
+
+
+01 Why this account, and what I would sell                                                                                         Proposed commercial opportunities
+
+
+    I would approach Banke with small, commercially         O1 / REVENUE ENTRY                              O2 / STRATEGIC OPPORTUNITY
+  measurable improvements to its existing brokerage        Lead-to-agent response visibility               Developer inventory reporting
+  and portal operations, not a new CRM or property
+  platform. The founder-led business offers a route to
+                                              One Dubai team and one authorised lead export; lead      One authorised project; up to two feeds;
+  direct decision-making; pricing must match a focused                                                             ageing and response dashboard.                             inventory-status checks and exception reporting.
+  local brokerage work package.
+
+  Commercial potential
+ $12.64K–$25.72K                                  Entry $0.72K–$1.32K  | Core $4.32K–$8.8K                 Entry $1.2K–$2.4K  | Core $6.4K–$13.2K
+
+02  Commercial mind map
+
+OBSERVED BUSINESS SIGNAL                QUESTION TO VALIDATE                   STAKEHOLDER TO ENGAGE                PROPOSED VALUE
+
+
+  Founder-led brokerage; affiliate Banke       Lead follow-through Can marketing and      Natasha Chandnani / Aditi Marketing      O1 | Lead response visibility Measure
+  Capital announced Samana master             sales teams identify unassigned or            lead from SAIF and confirmed               assignment completeness, response time
+  agency.                                    ageing enquiries and measure response       Operations Head; ask Porush to            and unresolved leads.
+                                        by channel?                              nominate the Dubai sales owner.
+  Doc C: 10-E01
+
+
+                                               Porush Jhunjhunwala (Founder & CEO) provides executive access; Aditi Jhunjhunwala (Operations) validates workflow and budget. Natasha Chandnani
+                                            and Owen Moores are SAIF marketing/sales leads; confirm current titles.
+
+
+  Banke Capital’s Samana mandate:             Inventory consistency Is project             Porush / Aditi Jhunjhunwala Founder       O2 | Inventory status control Measure
+  confirm which entity owns inventory            availability, reservation and sales status      and Operations Head; request the Banke       status differences, stale records and
+  and purchasing.                               consistently reflected across authorised        Capital project owner if that affiliate          manual reconciliation time.
+                                             broker and developer reports?             owns the data and procurement.
+  Doc C: 10-E01
+
+03  Achala capability alignment
+
+        BI / data management                   KIMS operational dashboards; transferable reporting. O1
+
+
+       Software product engineering / BI          KIMS operational analytics plus published software product engineering capability; no property SaaS credential assumed. O2
+
+Pursuit boundaries: O1 - CRM replacement; O2 - CRM migration, payment handling or marketing execution.  | Doc C: decision review, row 263.
+
+
+Strategic Account Acquisition Playbook • Final V4.0 • November 2026                                                                               ACCOUNT 10 / 1 OF 2
+===== PAGE 20 =====
+ACHALA IT SOLUTIONS / MIDDLE EAST NEW-LOGO ACQUISITION                                            ACCOUNT 10 / 10 • UAE / REAL ESTATE BROKERAGE
+Banke International Properties                                                 Account entry, conversion & regional replication
+
+
+04 How I would acquire the account
+
+  SALES STAGE         O1 | LEAD-TO-AGENT RESPONSE VISIBILITY                         O2 | DEVELOPER INVENTORY REPORTING
+
+
+  01 Access & engage      Request a short meeting with Aditi and Natasha; focus on one team’s enquiry     Use the developer-distribution context to engage Porush and Aditi; confirm
+                           follow-through and operational visibility.                                    whether Banke International or Banke Capital owns the proposed work.
+
+
+
+  02 Discover & qualify     Ask for an anonymised export and agreed definition of assigned, contacted and   Map one project and two authorised exports; validate status definitions,
+                               qualified leads. Verify existing CRM reports and actual buying owner.              sharing permissions and refresh needs. No scraping or unauthorised developer
+                                                                                                                 access.
+
+
+  03 Solution & prove     Show a sample dashboard from synthetic leads; measure ageing and channel      Demonstrate a synthetic unit-level status comparison and exception report;
+                           response. Bring a BI developer only after data access is agreed.                   agree sample acceptance with the project owner.
+
+
+
+  04 Negotiate & close      Offer a small fixed-price dashboard sprint with a capped data source and report   Quote by project, feed count and refresh frequency. Secure a PO from the
+                            count; seek founder or delegated approval.                                         actual buyer with a capped scope and data owner sign-off.
+
+
+
+  05 Proceed or pause         If native CRM reports already meet the need, do not sell duplicate analytics;       Pause if the portal already synchronises inventory or developer data cannot be
+                           stop if there is no data owner or clear benefit.                                     shared. Exclude CRM migration, payment handling and marketing spend.
+
+
+05  Commercial sizing & delivery effort                                                                                                               Total potential $12.64K–$25.72K
+
+                                                                BI analyst; lead review                                                                         Data analyst; integration lead
+  Entry $0.72K–$1.32K     40–60h × $18–22/h                                                 Entry $1.2K–$2.4K       60–100h × $20–24/h
+
+                                                                BI developer; fractional data/QE                                                                 Data engineer; BI; QE
+ Core $4.32K–$8.8K       240–400h × $18–22/h                                          Core $6.4K–$13.2K       320–550h × $20–24/h
+
+06  From first delivery to the next customer                                                                                                         Regional reference strategy
+
+
+ O1  | Betterhomes                                             O2  | fäm Properties
+
+  Package a lead-response dashboard pattern and measurement checklist for a new brokerage       Reuse a permissioned, generic developer-inventory reporting pattern for a separately
+  prospect. Qualify the peer independently; customer reference subject to permission.                 qualified brokerage or distribution business. Qualify the peer independently; customer
+                                                                                                reference subject to permission.
+
+
+Commercial estimates are scope-based; purchasing authority, requirements and delivery margin to be validated.           Doc C: 10 Banke International | rows 263+ | O1/O2 review & approval inputs.
+
+
+Strategic Account Acquisition Playbook • Final V4.0 • November 2026                                                                               ACCOUNT 10 / 2 OF 2

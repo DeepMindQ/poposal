@@ -1,0 +1,1166 @@
+
+########## SHEET: 02 Sharjah Islamic Bank ##########
+  1: 02  |  SHARJAH ISLAMIC BANK
+  2: ACHALA IT SOLUTIONS  /  STRATEGIC ACCOUNT WORKING THESIS  /  DOCUMENT B SUPPORT
+  3: UAE  •  Banking  •  New logo  •  Working hypotheses; not an active pipeline or customer commitment
+  4: ACCOUNT POTENTIAL — LOW |  |  | ACCOUNT POTENTIAL — HIGH |  |  | OPPORTUNITIES |  | QUALIFICATION
+  5: 38000 |  |  | 73400 |  |  | 2 |  | Not validated
+  6: Read in sequence: thesis → evidence → opportunities → stakeholders → execution → sizing → original research. New decision revie...
+  8: 01  /  ACCOUNT THESIS & ENTERPRISE INTELLIGENCE
+  9: Account acquisition thesis |  | SIB is expanding digital payments and financing. I would target settlement exceptions and trade finance document workflows, usi... |  |  |  |  |  | Proposed approach | Document B V4.0
+ 10: Company context |  | Sharjah Islamic Bank, formerly known as the National Bank of Sharjah, is a publicly listed Islamic bank headquartered in the em... |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / A9
+ 11: Business & revenue model |  | Sharjah Islamic Bank PJSC is a UAE-based, fully Shariah-compliant bank that makes money primarily through Islamic financing (mu... |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / A11
+ 12: Website / industry |  | www.sib.ae  |  Banking  |  Source employee count: 1.5K |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / row 7
+ 14: 02  /  STRATEGIC PRIORITIES & BUSINESS CHALLENGES
+ 15: SP-01 |  | Profitable growth through expansion of Sharia-compliant financing and investment activities
+Sharjah Islamic Bank is focused on ... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A15
+ 16: SP-02 |  | Strengthening capital base and prudential risk management
+The bank is actively seeking a bigger capital buffer to meet more dem... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A17
+ 17: SP-03 |  | Enhancing operational efficiency and network-driven customer reach
+Sharjah Islamic Bank is improving operating efficiency while... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A19
+ 18: BC-01 |  | Margin Pressure from Rising Expenses and Lower Fee Income
+Sharjah Islamic Bank’s net income slipped in 3Q 2026 despite higher o... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A22
+ 19: BC-02 |  | Balancing Growth with Prudent Credit and Risk Management
+The bank emphasizes prudent credit policy and effective risk managemen... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A24
+ 20: BC-03 |  | Accelerating Digital Transformation and Payments Innovation
+Sharjah Islamic Bank is investing in platforms like SIB Pay to expa... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A26
+ 22: 03  /  EXTERNAL COMMERCIAL INTELLIGENCE & SOURCE REGISTER
+ 23: Evidence ID | Business signal |  |  |  |  |  |  | Evidence status | Source URL
+ 24: E01 | Network International merchant payments partnership |  |  |  |  |  |  | Public evidence | https://www.network.ae/en/about-us/press-and-media/news/sharjah-islamic-bank-partners-with-network-international-to-offer-integ...
+ 25: E02 | Trade finance job posting identifies manual process automation |  |  |  |  |  |  | Public evidence | https://www.sib.ae/en/Job-detail?id=53979293-d527-4594-94f7-44e7dc161220
+ 26: E03 | haifin membership |  |  |  |  |  |  | Public evidence | https://www.wam.ae/en/article/b38cg1n-sharjah-islamic-bank-joins-haifin-platform-combat
+ 27: Interpretation boundary |  | External signals establish context, not procurement, outsourcing demand or available IT budget. Validate buyer, current program... |  |  |  |  |  | Working rule | Evidence checked November 2026
+ 29: 04  /  TWO COMMERCIAL OPPORTUNITIES — WORKING THESIS
+ 30: Opportunity ID |  | 02-O1  |  Merchant settlement integration |  |  |  | 02-O2  |  Corporate & trade finance workflow
+ 31: Business signal (prior plan) |  | SIB Pay / Network International Merchant POS and digital payment acceptance already exist. |  |  |  | Trade finance / haifin Jan 2026 trade‐finance job posting calls for workflow automation; existing invoice verification alliance.
+ 32: Discovery question |  | Settlement visibility Where do unmatched settlements, fees or refunds require manual work? |  |  |  | Financing workflow controls Where do document exceptions or approval handoffs still delay processing?
+ 33: Proposed scope |  | One merchant settlement channel; two approved data extracts, match rules and exception report. |  |  |  | One guarantee or collection workflow; two document types; maker-checker routing and audit evidence.
+ 34: Target business measures |  | O1 | Reconciliation Track match rate, unresolved items and investigation effort. |  |  |  | O2 | Workflow Track rework, processing time and completeness of audit evidence.
+ 35: Initial buying route |  | Nabil Abou Alwan; Hakam Abu-Zarour |  |  |  | Rahma Mohammed Al Shamsi; Sumit Malik
+ 36: Account-specific engagement |  | Nabil Abou Alwan Retail Banking; ask for introduction to SIB Pay product and settlement owners. |  |  |  | Rahma Mohammed Al Shamsi Corporate Banking; Sumit Malik, Credit. Seek a joint operations discussion.
+ 37: Shared decision path |  | Shared path: Hakam Abu-Zarour (COO) and Myron Britto (CIO). Confirm technology ownership, security review, delegated budget and... |  |  |  |  |  | Roles to confirm | Account plan / SAIF
+ 38: Commercial status |  | Hypothesis — no verified procurement requirement |  |  |  | Hypothesis — no verified procurement requirement
+ 40: 05  /  ACHALA STRENGTHS & NEAREST PUBLISHED DELIVERY EVIDENCE
+ 41: Opportunity | Official service |  | Closest published use case |  |  |  |  | Fit / limitation | Official URL
+ 42: 02-O1 | Data management / quality engineering |  | BMW SAP finance support across 100+ interfaces; transferable finance-data engineering. |  |  |  |  | Transferable; validate domain fit | https://www.achalasolutions.com/automotivesolutions
+ 43: 02-O2 | OCR document automation / software engineering |  | Indian bank loan OCR case; 40–60% reduction in manual effort in that case. |  |  |  |  | Transferable; validate domain fit | https://www.achalasolutions.com/
+ 44: Official service catalogue |  | Software application development, product engineering, BI and analytics, data management and quality engineering are listed by ... |  |  |  |  |  | Published capability | https://www.achalasolutions.com/whoweare
+ 45: Boundary |  | The proposed customer-specific solution is not an assertion that Achala previously delivered it. Do not claim product certifica... |  |  |  |  |  | Working rule | Official website / technical validation
+ 47: 06  /  STAKEHOLDER DIRECTORY & BUYING CENTRE
+ 48: SAIF ID | Name | Recorded designation |  |  |  |  | Status | LinkedIn / professional source | Contact from SAIF
+ 49: ST-01 | Hakam Abu-Zarour | Chief Operating Officer |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/hakam-abu-zarour-8bb45a7
+ 50: ST-02 | Saif AlAlkeem | Strategic Banking Leader | Expert in Leadership Development & Execution Excellence |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/saif-alalkeem-83815288
+ 51: ST-03 | Nabil Abou Alwan | EVP - Head of Retail Banking Group |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/nabil-abou-alwan-32a5b44
+ 52: ST-04 | Sumit Malik | Chief Credit Officer | Credit Risk Underwriting, Governance & Assurance | Commercial Banking | Risk Management | Sustainable Fi... |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/sumitmalikbankcreditrisk
+ 53: ST-05 | Sriram Venkita | Group Chief Financial Officer, Strategic Business Enabler |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/sriram-venkita-823b116
+ 54: ST-06 | Bobby Shankeshwar | Head of Treasury |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/bobby-shankeshwar-2672a88
+ 55: ST-07 | Myron Britto | CIO |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/myron-britto-168983a
+ 56: ST-08 | Shaheer NT | Relationship Officer |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/shaheer-nt-3002b19a
+ 57: ST-09 | Ahmed Nazih | Team leader |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/ahmed-nazih-a3140634
+ 58: ST-10 | Ahmed Saad Ibrahim | DCEO |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/ahmed-saad-ibrahim-50667a25
+ 59: O1 priority engagement |  | Nabil Abou Alwan; Hakam Abu-Zarour — Nabil Abou Alwan Retail Banking; ask for introduction to SIB Pay product and settlement ow... |  |  |  |  |  | Proposed buying role | Document B V4.0
+ 60: O2 priority engagement |  | Rahma Mohammed Al Shamsi; Sumit Malik — Rahma Mohammed Al Shamsi Corporate Banking; Sumit Malik, Credit. Seek a joint operation... |  |  |  |  |  | Proposed buying role | Document B V4.0
+ 61: Approval & sponsorship |  | Shared path: Hakam Abu-Zarour (COO) and Myron Britto (CIO). Confirm technology ownership, security review, delegated budget and... |  |  |  |  |  | Validate authority | Document B V4.0
+ 63: 07  /  ACCOUNT PENETRATION, QUALIFICATION & COMMERCIAL CONVERSION
+ 64: Decision stage |  | 02-O1  |  Merchant settlement integration |  |  |  | 02-O2  |  Corporate & trade finance workflow
+ 65: Access & engage |  | Approach Nabil with SIB Pay as context. Ask who owns merchant settlement and exception handling. If direct access stalls, explo... |  |  |  | Approach Rahma with SIB’s trade‐finance automation priority (Jan 2026 job posting). Ask Sumit and operations to validate docume...
+ 66: Discover & qualify |  | Map one settlement file to merchant ledger and bank posting. Ask for unmatched volumes, investigation time and vendor coverage.... |  |  |  | Map one guarantee or documentary collection workflow. Identify manual document checks, discrepancies, approval handoffs and hai...
+ 67: Solution & prove |  | Mobilise a data/integration engineer and QE lead. With synthetic transactions, demonstrate matching, duplicate detection and re... |  |  |  | Bring a workflow engineer and integration architect. Demonstrate OCR, missing‐document queues and maker‐checker evidence using ...
+ 68: Negotiate & close |  | If the payment provider already covers the requirement, offer a distinct bank-side reconciliation work package or partner deliv... |  |  |  | If existing workflow tools cover the need, offer integration or exception controls within that stack. Price agreed deliverables...
+ 69: Proceed or pause |  | No measurable exception workload, sponsor or funding: pause. Proceed only with agreed baseline, access and a defined paid work ... |  |  |  | No validated processing gap or approval path: pause. Redirect only to a confirmed financing operations requirement; do not prop...
+ 70: Next action / owner |  | Request initial discussion; sales owner to confirm access, sponsor and urgency. |  |  |  | Request initial discussion; sales owner to confirm gap and current incumbent scope.
+ 71: Current status |  | Not contacted / not qualified |  |  |  | Not contacted / not qualified
+ 73: 08  /  COMMERCIAL SIZING & DELIVERY EFFORT — USD
+ 74: Engagement ID | Work package | Resource mix | Hours low | Hours high | Rate low | Rate high | Value low | Value high | Sizing basis / scope
+ 75: 02-O1-E | Merchant settlement integration / Entry | Data analyst; QE lead | 100 | 160 | 20 | 25 | 2000 | 4000 | Assessment, baseline and agreed demonstration; One merchant settlement channel; two approved data extracts, match rules and exc...
+ 76: 02-O1-C | Merchant settlement integration / Core | Data engineer; QE | 480 | 760 | 20 | 25 | 9600 | 19000 | Bounded implementation and acceptance testing; One merchant settlement channel; two approved data extracts, match rules and exc...
+ 77: 02-O2-E | Corporate & trade finance workflow / Entry | Workflow engineer; architect | 200 | 300 | 22 | 28 | 4400 | 8400 | Assessment, baseline and agreed demonstration; One guarantee or collection workflow; two document types; maker-checker routing ...
+ 78: 02-O2-C | Corporate & trade finance workflow / Core | Workflow engineer; integration; QE | 1000 | 1500 | 22 | 28 | 22000 | 42000 | Bounded implementation and acceptance testing; One guarantee or collection workflow; two document types; maker-checker routing ...
+ 79: TOTAL |  |  |  |  |  |  | 38000 | 73400 | Both opportunities; separately billable scopes
+ 80: Entry fee credit / overlap |  |  |  |  |  |  | 0 | 0 | Editable adjustment if entry fees are credited toward implementation
+ 81: NET NON-OVERLAPPING POTENTIAL |  |  |  |  |  |  | 38000 | 73400 | Planning range, not forecast or qualified pipeline
+ 82: Pricing assumptions |  | Hourly rates are proposed blended offshore customer-facing billing rates. No approved Achala rate card or loaded cost has been ... |  |  |  |  |  | Planning input | Document A pricing framework; internal approval required
+ 83: Margin check |  | Do not quote until delivery validates hours, resource availability, fully loaded cost, utilisation, required margin, and any pa... |  |  |  |  |  | Pending internal data | Achala finance / delivery
+ 85: 09  /  REGIONAL REFERENCE-LED ACQUISITION
+ 86: Candidate peer |  | Emirates Islamic |  |  |  | Dubai Islamic Bank
+ 87: Reusable delivery pattern |  | O1 | Merchant settlement reconciliation Package anonymised matching rules and exception test scenarios after delivery. Emirates... |  |  |  | O2 | Financing workflow controls Package document-check patterns and approval evidence tests with measured rework reduction. Du...
+ 88: Reference use |  | Only after successful delivery, measured acceptance and customer permission; qualify each peer independently. No account expans... |  |  |  |  |  | Conditional | Document B V4.0
+ 90: 10  /  WORKING ASSUMPTIONS & QUALITY REVIEW
+ 91: Scope |  | Two opportunity hypotheses, not confirmed demand. All deliverables limited to approved data, systems and scope. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 92: Customer access |  | Current designations and decision authority require confirmation. Original SAIF records may be stale. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 93: Commercial assumptions |  | Exact range = hours × blended hourly rate. Core work and entry work are separate only if not credited or overlapping. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 94: Capability |  | Only official Achala published credentials used. Cross-industry mapping is a sales hypothesis. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 95: Sales discipline |  | Proceed only with business sponsor, measurable gap, budget/approval route and suitable delivery scope. No calendar milestones i... |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 97: [SAIF ARCHIVE SECTION - 297 total rows; omitted]
+260: 12  /  COMMERCIAL DECISION REVIEW — PROPOSED REFINEMENT
+261: Added for management review after the initial submission. These are proposed commercial judgements, not a historical decision l...
+262: Opportunity |  | 02-O1  |  Merchant settlement integration |  |  |  | 02-O2  |  Corporate & trade finance workflow
+263: Evidence IDs |  | 02-E01 | 02-CAP1 |  |  |  | 02-E02 + 02-E03 | 02-CAP2
+264: Selection rationale |  | The merchant partnership provides a specific settlement interface to discuss; reconciliation can be separated from payment proc... |  |  |  | Trade-finance automation signals suggest testing document handoffs, not a mandate to replace existing financing systems.
+265: Counter-hypothesis |  | Network International or bank reporting may already reconcile fees and refunds. |  |  |  | haifin and existing workflow providers may already cover the relevant controls.
+266: Alternative not prioritised |  | Core banking or payment-platform replacement |  |  |  | Automated credit decisioning / trade platform replacement
+267: First access & buyer logic |  | Seek the SIB Pay settlement owner through retail banking; ask who owns unmatched settlements. |  |  |  | Start with corporate banking and credit operations to identify one manual workflow.
+268: Gate before paid pursuit |  | Obtain two permitted extracts, exception baseline and finance/operations sponsorship. |  |  |  | Confirm document types, maker-checker ownership, required Sharia/security approval and funded gap.
+269: Capability / limit |  | BMW SAP finance support across 100+ interfaces; transferable finance-data engineering. | Transferable; validate domain fit |  |  |  | Indian bank loan OCR case; 40–60% reduction in manual effort in that case. | Transferable; validate domain fit
+270: Decision / current status |  | Conditional pursuit; not contacted or qualified |  |  |  | Conditional pursuit; not contacted or qualified
+271: Owner / validation |  | Onsite Sales Consultant: access and commercial qualification; offshore CGO: technical fit and delivery capacity. |  |  |  | Onsite Sales Consultant: access and commercial qualification; offshore CGO: technical fit and delivery capacity.
+273: 13  /  PURSUIT PRIORITY — COMPLETE AFTER VALIDATION
+274: Score 1 (weak) to 5 (strong) only where there is evidence. Leave unknowns blank. Weighted percentage appears only when every cr...
+275: Criterion | Weight | O1 score | O2 score | Evidence / assessment note
+276: Strength of buying trigger | 0.2
+277: Achala delivery evidence | 0.2
+278: Decision-maker accessibility | 0.15
+279: Incumbent entry feasibility | 0.15
+280: Purchasing-cycle fit | 0.1
+281: Commercial value | 0.1
+282: Delivery feasibility | 0.05
+283: Reference-led value | 0.05
+284: Weighted priority |  | Not assessed | Not assessed
+286: 14  /  COMMERCIAL APPROVAL — EDITABLE NET ACHALA SCENARIO (USD)
+287: Planning ranges remain unchanged. Enter discount, actual loaded delivery cost and incremental delivery contingency only after f...
+288: Scenario | Low | High | Basis
+289: Net opportunity potential | 38000 | 73400 | Links to net non-overlapping commercial range above
+290: Partner discount (%) | 0 | 0 | Editable; 0% is a direct-sale scenario, not an agreed partner term
+291: Net Achala value | 38000 | 73400 | Net range less partner discount
+292: Loaded delivery cost |  |  | Enter approved total direct delivery cost for each matched scenario
+293: Delivery contingency |  |  | Enter incremental delivery cost allowance; not additional revenue
+294: Gross contribution | Pending | Pending | Only calculated after both cost assumptions are entered
+295: Gross contribution % | Pending | Pending | Contribution / net Achala value
+296: Minimum approved margin |  |  | Optional finance-approved threshold
+297: Commercial approval | Pending | Pending | Pending until inputs and threshold supplied; actual approval by Achala
+
+########## SHEET: 03 AD Ports Group ##########
+  1: 03  |  AD PORTS GROUP
+  2: ACHALA IT SOLUTIONS  /  STRATEGIC ACCOUNT WORKING THESIS  /  DOCUMENT B SUPPORT
+  3: UAE  •  Logistics  •  New logo  •  Working hypotheses; not an active pipeline or customer commitment
+  4: ACCOUNT POTENTIAL — LOW |  |  | ACCOUNT POTENTIAL — HIGH |  |  | OPPORTUNITIES |  | QUALIFICATION
+  5: 75620 |  |  | 133960 |  |  | 2 |  | Not validated
+  6: Read in sequence: thesis → evidence → opportunities → stakeholders → execution → sizing → original research. New decision revie...
+  8: 01  /  ACCOUNT THESIS & ENTERPRISE INTELLIGENCE
+  9: Account acquisition thesis |  | I would approach Noatum Logistics with Achala’s automotive and enterprise analytics experience: improve freight cost visibility... |  |  |  |  |  | Proposed approach | Document B V4.0
+ 10: Company context |  | AD Ports Group, a leading global enabler of integrated trade, industry and logistics solutions, is committed to building elite ... |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / A9
+ 11: Business & revenue model |  | Abu Dhabi Ports Group (AD Ports Group) is a UAE-based integrated trade, logistics, and industrial ecosystem operator that makes... |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / A11
+ 12: Website / industry |  | www.adportsgroup.com  |  Logistics  |  Source employee count: 3K |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / row 7
+ 14: 02  /  STRATEGIC PRIORITIES & BUSINESS CHALLENGES
+ 15: SP-01 |  | Expand and integrate a global trade, logistics, and ports network
+AD Ports Group is transforming from a local Gulf port operato... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A15
+ 16: SP-02 |  | Support UAE economic diversification through investment and strategic partnerships
+The Group prioritizes continued investment i... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A17
+ 17: SP-03 |  | Leverage digitalisation and AI to enhance operational efficiency and customer-centric services
+AD Ports Group is deploying adva... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A19
+ 18: BC-01 |  | Exposure to Global Trade Volatility and Geopolitical Disruptions
+AD Ports Group’s corridor strategy and earnings narrative expl... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A22
+ 19: BC-02 |  | Execution Risk in Aggressive International Expansion
+AD Ports Group is rapidly transforming from a Gulf port operator into a br... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A24
+ 20: BC-03 |  | Need to Sustain High Growth and Profitability Amid Capital‑Intensive Investments
+While Q2 2026 showed record revenue and net pr... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A26
+ 22: 03  /  EXTERNAL COMMERCIAL INTELLIGENCE & SOURCE REGISTER
+ 23: Evidence ID | Business signal |  |  |  |  |  |  | Evidence status | Source URL
+ 24: E01 | Noatum doubles trucking fleet to over 850 and combines with rail |  |  |  |  |  |  | Public evidence | https://www.adportsgroup.com/news-and-media/2026/10/28/noatum-logistics-accelerates-gcc-growth-by-doubling-its-trucking-fleet-t...
+ 25: E02 | Noatum integrated into operating clusters |  |  |  |  |  |  | Public evidence | https://www.noatumports.com/news-media/ad-ports-group-completes-restructuring-of-noatum-group-assets/
+ 26: Interpretation boundary |  | External signals establish context, not procurement, outsourcing demand or available IT budget. Validate buyer, current program... |  |  |  |  |  | Working rule | Evidence checked November 2026
+ 28: 04  /  TWO COMMERCIAL OPPORTUNITIES — WORKING THESIS
+ 29: Opportunity ID |  | 03-O1  |  Freight job profitability |  |  |  | 03-O2  |  Fleet & shipment event assurance
+ 30: Business signal (prior plan) |  | CargoWise / CRM Middle East deployment disclosed; logistics growth and margin discipline. |  |  |  | 850+ trucks / rail service Noatum doubled its fleet in Oct 2026; new Fujairah–ICAD rail link.
+ 31: Discovery question |  | Job-level cost visibility Are unbilled charges, late accruals or margin variances still investigated manually? |  |  |  | Fleet event reliability Are vehicle events, shipment status and depot handoffs complete and consistent?
+ 32: Proposed scope |  | One freight business unit; 3 approved cost/billing feeds, job-key reconciliation and exception reports. |  |  |  | One trucking/rail corridor; up to 4 event interfaces; replay, duplicate and missing-event tests.
+ 33: Target business measures |  | O1 | Job margin Track billing completeness, cost exceptions and time to close jobs. |  |  |  | O2 | Event assurance Measure missing events, duplicate messages and manual follow‐ups.
+ 34: Initial buying route |  | Ahmed Samir; Jochen Thewes |  |  |  | Hamad Al Nahdi; Mohamed Jamal-Eddine
+ 35: Account-specific engagement |  | Ahmed Samir Noatum regional IT; seek finance controller and freight operations owner. Jochen Thewes: cluster sponsorship. |  |  |  | Hamad Al Nahdi Noatum operations lead; confirm fleet owner. Rajendra Prasad: enterprise applications.
+ 36: Shared decision path |  | Shared path: Mohamed Jamal-Eddine (Group CDIO) for architecture and sponsorship; confirm Maqta/IHQ ownership, security review, ... |  |  |  |  |  | Roles to confirm | Account plan / SAIF
+ 37: Commercial status |  | Hypothesis — no verified procurement requirement |  |  |  | Hypothesis — no verified procurement requirement
+ 39: 05  /  ACHALA STRENGTHS & NEAREST PUBLISHED DELIVERY EVIDENCE
+ 40: Opportunity | Official service |  | Closest published use case |  |  |  |  | Fit / limitation | Official URL
+ 41: 03-O1 | Data management / BI |  | BMW SAP finance interface support; KIMS operational/financial dashboards. |  |  |  |  | Transferable; validate domain fit | https://www.achalasolutions.com/automotivesolutions
+ 42: 03-O2 | Connected systems / quality engineering |  | German Teleservice Switchboard vehicle-to-backend engineering and telematics testing. |  |  |  |  | Transferable; validate domain fit | https://www.achalasolutions.com/automotivesolutions
+ 43: Official service catalogue |  | Software application development, product engineering, BI and analytics, data management and quality engineering are listed by ... |  |  |  |  |  | Published capability | https://www.achalasolutions.com/whoweare
+ 44: Additional BI credential |  | KIMS hospital analytics platform includes operational and financial dashboards. |  |  |  |  |  | Published use case | https://www.achalasolutions.com/healthcaresolutions
+ 45: Boundary |  | The proposed customer-specific solution is not an assertion that Achala previously delivered it. Do not claim product certifica... |  |  |  |  |  | Working rule | Official website / technical validation
+ 47: 06  /  STAKEHOLDER DIRECTORY & BUYING CENTRE
+ 48: SAIF ID | Name | Recorded designation |  |  |  |  | Status | LinkedIn / professional source | Contact from SAIF
+ 49: ST-01 | Mohamed Jamal-Eddine | Group Chief Digital & Information Officer |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/mouhamad
+ 50: ST-02 | Ahmed Samir | Head of IT Noatum Logistics ME, CIS and India |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/ahmedsarhaan
+ 51: ST-03 | Rejish Krishnan | Cybersecurity Leader, Chief Information Security Officer (CISO) |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/rejishk
+ 52: ST-04 | Rajendra Prasad | Head of Enterprise Applications & Database |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/rajendra-prasad-ocp-certified-38118a20
+ 53: ST-05 | Laila Al Dhaheri | Innovation Technology Specialist |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/laila-al-dhaheri-62a209163
+ 54: ST-06 | SARATH MOHAN | D365 CRM & Powerplatform Architect |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/sarathmohan2025
+ 55: ST-07 | Moustafa A | Senior Information Technology Engineer |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/moustafa-a-340950387
+ 56: ST-08 | Linoy Pappachan Malakkaran | Solution Architect |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/linoymalakkaran
+ 57: O1 priority engagement |  | Ahmed Samir; Jochen Thewes — Ahmed Samir Noatum regional IT; seek finance controller and freight operations owner. Jochen Thewe... |  |  |  |  |  | Proposed buying role | Document B V4.0
+ 58: O2 priority engagement |  | Hamad Al Nahdi; Mohamed Jamal-Eddine — Hamad Al Nahdi Noatum operations lead; confirm fleet owner. Rajendra Prasad: enterprise ... |  |  |  |  |  | Proposed buying role | Document B V4.0
+ 59: Approval & sponsorship |  | Shared path: Mohamed Jamal-Eddine (Group CDIO) for architecture and sponsorship; confirm Maqta/IHQ ownership, security review, ... |  |  |  |  |  | Validate authority | Document B V4.0
+ 61: 07  /  ACCOUNT PENETRATION, QUALIFICATION & COMMERCIAL CONVERSION
+ 62: Decision stage |  | 03-O1  |  Freight job profitability |  |  |  | 03-O2  |  Fleet & shipment event assurance
+ 63: Access & engage |  | Approach Ahmed to discuss freight reporting; request a finance controller and freight operations owner. Use BMW finance support... |  |  |  | Approach Hamad on fleet scale and shipment handoffs; request the current fleet and service owners. Lead with German telematics ...
+ 64: Discover & qualify |  | Trace a sample job from quotation to invoice. Verify existing CargoWise/finance reports, manual effort, data access and sponsor... |  |  |  | Map one road/rail shipment from dispatch to inland release. Confirm telematics feeds, event ownership, gaps, incumbent scope an...
+ 65: Solution & prove |  | Mobilise Achala data/BI and QE engineers; use synthetic job records to show reconciliation and exception reporting. Customer fi... |  |  |  | Use Achala’s telematics and QE experience to simulate missing, duplicate and delayed vehicle events. Test backend delivery and ...
+ 66: Negotiate & close |  | Offer a fixed‐scope diagnostic followed by a reporting build for one unit. Use approved extracts; CargoWise configuration remai... |  |  |  | Quote a bounded fleet‐event test and integration package; coordinate interfaces with incumbent owners. If access is limited, of...
+ 67: Proceed or pause |  | Pause if existing reports meet the need or the finance owner cannot validate a gap. Proceed only with agreed data access, rules... |  |  |  | Pause if current systems cover events or interface access is unavailable. Proceed only with service‐owner approval, technical f...
+ 68: Next action / owner |  | Request initial discussion; sales owner to confirm access, sponsor and urgency. |  |  |  | Request initial discussion; sales owner to confirm gap and current incumbent scope.
+ 69: Current status |  | Not contacted / not qualified |  |  |  | Not contacted / not qualified
+ 71: 08  /  COMMERCIAL SIZING & DELIVERY EFFORT — USD
+ 72: Engagement ID | Work package | Resource mix | Hours low | Hours high | Rate low | Rate high | Value low | Value high | Sizing basis / scope
+ 73: 03-O1-E | Freight job profitability / Entry | Data engineer; finance analyst | 180 | 280 | 22 | 26 | 3960 | 7280 | Assessment, baseline and agreed demonstration; One freight business unit; 3 approved cost/billing feeds, job-key reconciliation...
+ 74: 03-O1-C | Freight job profitability / Core | Data engineers; BI; QE | 1250 | 1900 | 22 | 26 | 27500 | 49400 | Bounded implementation and acceptance testing; One freight business unit; 3 approved cost/billing feeds, job-key reconciliation...
+ 75: 03-O2-E | Fleet & shipment event assurance / Entry | Integration architect; QE | 240 | 360 | 24 | 28 | 5760 | 10080 | Assessment, baseline and agreed demonstration; One trucking/rail corridor; up to 4 event interfaces; replay, duplicate and miss...
+ 76: 03-O2-C | Fleet & shipment event assurance / Core | Integration engineers; test automation; lead | 1600 | 2400 | 24 | 28 | 38400 | 67200 | Bounded implementation and acceptance testing; One trucking/rail corridor; up to 4 event interfaces; replay, duplicate and miss...
+ 77: TOTAL |  |  |  |  |  |  | 75620 | 133960 | Both opportunities; separately billable scopes
+ 78: Entry fee credit / overlap |  |  |  |  |  |  | 0 | 0 | Editable adjustment if entry fees are credited toward implementation
+ 79: NET NON-OVERLAPPING POTENTIAL |  |  |  |  |  |  | 75620 | 133960 | Planning range, not forecast or qualified pipeline
+ 80: Pricing assumptions |  | Hourly rates are proposed blended offshore customer-facing billing rates. No approved Achala rate card or loaded cost has been ... |  |  |  |  |  | Planning input | Document A pricing framework; internal approval required
+ 81: Margin check |  | Do not quote until delivery validates hours, resource availability, fully loaded cost, utilisation, required margin, and any pa... |  |  |  |  |  | Pending internal data | Achala finance / delivery
+ 83: 09  /  REGIONAL REFERENCE-LED ACQUISITION
+ 84: Candidate peer |  | Kanoo Logistics |  |  |  | CEVA Almajdouie Logistics
+ 85: Reusable delivery pattern |  | O1 | Freight profitability controls After delivery, package anonymised cost/billing checks and baseline improvements. Approach ... |  |  |  | O2 | Fleet & shipment event assurance After delivery, reuse permitted event‐test patterns and measured results. Approach CEVA A...
+ 86: Reference use |  | Only after successful delivery, measured acceptance and customer permission; qualify each peer independently. No account expans... |  |  |  |  |  | Conditional | Document B V4.0
+ 88: 10  /  WORKING ASSUMPTIONS & QUALITY REVIEW
+ 89: Scope |  | Two opportunity hypotheses, not confirmed demand. All deliverables limited to approved data, systems and scope. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 90: Customer access |  | Current designations and decision authority require confirmation. Original SAIF records may be stale. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 91: Commercial assumptions |  | Exact range = hours × blended hourly rate. Core work and entry work are separate only if not credited or overlapping. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 92: Capability |  | Only official Achala published credentials used. Cross-industry mapping is a sales hypothesis. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 93: Sales discipline |  | Proceed only with business sponsor, measurable gap, budget/approval route and suitable delivery scope. No calendar milestones i... |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 95: [SAIF ARCHIVE SECTION - 300 total rows; omitted]
+263: 12  /  COMMERCIAL DECISION REVIEW — PROPOSED REFINEMENT
+264: Added for management review after the initial submission. These are proposed commercial judgements, not a historical decision l...
+265: Opportunity |  | 03-O1  |  Freight job profitability |  |  |  | 03-O2  |  Fleet & shipment event assurance
+266: Evidence IDs |  | 03-E02 | 03-CAP1 |  |  |  | 03-E01 | 03-CAP2
+267: Selection rationale |  | Operating-cluster integration makes job-level cost visibility a sensible finance discovery topic; one unit contains delivery risk. |  |  |  | Fleet expansion and road/rail handoffs support a testable event-reliability discussion; connected-system QA is adjacent to Acha...
+268: Counter-hypothesis |  | CargoWise or group finance reports may already provide adequate cost and billing controls. |  |  |  | Maqta or existing telematics providers may already handle event integrity.
+269: Alternative not prioritised |  | Replace freight or port operating systems |  |  |  | Rail signalling / safety-critical platform engineering
+270: First access & buyer logic |  | Seek the Noatum IT lead and a freight finance controller before group-level sponsorship. |  |  |  | Approach the fleet/operations owner and architecture owner for a non-safety-critical interface map.
+271: Gate before paid pursuit |  | Require finance-approved allocation rules, one job baseline, data permission and a measurable exception workload. |  |  |  | Require an approved corridor, event owners, non-production access and scope outside safety-critical controls.
+272: Capability / limit |  | BMW SAP finance interface support; KIMS operational/financial dashboards. | Transferable; validate domain fit |  |  |  | German Teleservice Switchboard vehicle-to-backend engineering and telematics testing. | Transferable; validate domain fit
+273: Decision / current status |  | Conditional pursuit; not contacted or qualified |  |  |  | Conditional pursuit; not contacted or qualified
+274: Owner / validation |  | Onsite Sales Consultant: access and commercial qualification; offshore CGO: technical fit and delivery capacity. |  |  |  | Onsite Sales Consultant: access and commercial qualification; offshore CGO: technical fit and delivery capacity.
+276: 13  /  PURSUIT PRIORITY — COMPLETE AFTER VALIDATION
+277: Score 1 (weak) to 5 (strong) only where there is evidence. Leave unknowns blank. Weighted percentage appears only when every cr...
+278: Criterion | Weight | O1 score | O2 score | Evidence / assessment note
+279: Strength of buying trigger | 0.2
+280: Achala delivery evidence | 0.2
+281: Decision-maker accessibility | 0.15
+282: Incumbent entry feasibility | 0.15
+283: Purchasing-cycle fit | 0.1
+284: Commercial value | 0.1
+285: Delivery feasibility | 0.05
+286: Reference-led value | 0.05
+287: Weighted priority |  | Not assessed | Not assessed
+289: 14  /  COMMERCIAL APPROVAL — EDITABLE NET ACHALA SCENARIO (USD)
+290: Planning ranges remain unchanged. Enter discount, actual loaded delivery cost and incremental delivery contingency only after f...
+291: Scenario | Low | High | Basis
+292: Net opportunity potential | 75620 | 133960 | Links to net non-overlapping commercial range above
+293: Partner discount (%) | 0 | 0 | Editable; 0% is a direct-sale scenario, not an agreed partner term
+294: Net Achala value | 75620 | 133960 | Net range less partner discount
+295: Loaded delivery cost |  |  | Enter approved total direct delivery cost for each matched scenario
+296: Delivery contingency |  |  | Enter incremental delivery cost allowance; not additional revenue
+297: Gross contribution | Pending | Pending | Only calculated after both cost assumptions are entered
+298: Gross contribution % | Pending | Pending | Contribution / net Achala value
+299: Minimum approved margin |  |  | Optional finance-approved threshold
+300: Commercial approval | Pending | Pending | Pending until inputs and threshold supplied; actual approval by Achala
+
+########## SHEET: 04 Kitopi ##########
+  1: 04  |  KITOPI
+  2: ACHALA IT SOLUTIONS  /  STRATEGIC ACCOUNT WORKING THESIS  /  DOCUMENT B SUPPORT
+  3: UAE  •  Food & beverage  •  New logo  •  Working hypotheses; not an active pipeline or customer commitment
+  4: ACCOUNT POTENTIAL — LOW |  |  | ACCOUNT POTENTIAL — HIGH |  |  | OPPORTUNITIES |  | QUALIFICATION
+  5: 22600 |  |  | 44400 |  |  | 2 |  | Not validated
+  6: Read in sequence: thesis → evidence → opportunities → stakeholders → execution → sizing → original research. New decision revie...
+  8: 01  /  ACCOUNT THESIS & ENTERPRISE INTELLIGENCE
+  9: Account acquisition thesis |  | I would approach Kitopi as an engineering partner to its in-house SKOS team. With more brands, outlets and franchise markets, I... |  |  |  |  |  | Proposed approach | Document B V4.0
+ 10: Company context |  | Kitopi is a creator of magical food experiences - we discover, create and curate homegrown brands from the region, for the regi... |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / A9
+ 11: Business & revenue model |  | Kitopi FZ-LLC is a Dubai-based cloud kitchen and food brand operator that makes money by running delivery-only kitchens, franch... |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / A11
+ 12: Website / industry |  | www.kitopi.com  |  Food & beverage  |  Source employee count: 3.5K |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / row 7
+ 14: 02  /  STRATEGIC PRIORITIES & BUSINESS CHALLENGES
+ 15: SP-01 |  | Scale and internationalize Kitopi’s portfolio of food brands
+Kitopi is prioritizing regional and international franchising of i... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A15
+ 16: SP-02 |  | Enhance proprietary Smart Kitchen Operating System (SKOS) and operational efficiency
+A core strategic priority is continuously ... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A17
+ 17: SP-03 |  | Build ecosystem partnerships and support local culinary entrepreneurs
+Kitopi is investing in ecosystem initiatives such as The ... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A19
+ 18: BC-01 |  | Intense Competition and Market Saturation in Cloud Kitchens
+Kitopi operates in a rapidly crowding global cloud kitchen and food... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A22
+ 19: BC-02 |  | Operational Scalability and Complexity Across Multi‑Country Network
+Running a large network of central kitchens across several ... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A24
+ 20: BC-03 |  | High Dependence on Technology, Data, and Delivery Ecosystems
+Kitopi’s model relies heavily on its proprietary SKOS, data scienc... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A26
+ 22: 03  /  EXTERNAL COMMERCIAL INTELLIGENCE & SOURCE REGISTER
+ 23: Evidence ID | Business signal |  |  |  |  |  |  | Evidence status | Source URL
+ 24: E01 | EvolutionX led $50M growth capital round, Jan 2026 |  |  |  |  |  |  | Public evidence | https://evolutionx.com.sg/news/evolutionx-makes-first-investment-in-gcc-leads-50m-growth-capital-raised-by-fb-tech-leader-kitopi/
+ 25: E02 | Funding supports loyalty and franchise growth |  |  |  |  |  |  | Public evidence | https://www.wamda.com/en/2026/02/kitopi-raises-50-million-growth-capital-led-evolutionx
+ 26: Interpretation boundary |  | External signals establish context, not procurement, outsourcing demand or available IT budget. Validate buyer, current program... |  |  |  |  |  | Working rule | Evidence checked November 2026
+ 28: 04  /  TWO COMMERCIAL OPPORTUNITIES — WORKING THESIS
+ 29: Opportunity ID |  | 04-O1  |  Order & loyalty journey assurance |  |  |  | 04-O2  |  Multi-brand operating analytics
+ 30: Business signal (prior plan) |  | Loyalty app and market rollout EvolutionX funding supports franchise growth and loyalty app scale; Avalanche announced a reward... |  |  |  | Franchise & brand growth Growth capital and Dubai SME’s Founder Series support an expanding multi-brand portfolio.
+ 31: Discovery question |  | Release coverage Do order, refund and reward changes create regression work across markets or brands? |  |  |  | Comparable operating data Can operators compare channel fees, net sales, refunds and fulfilment across brands? Where is manual ...
+ 32: Proposed scope |  | One app/order/rewards journey in one market; 20–35 automated regression scenarios. |  |  |  | One brand and market; two approved sales/refund extracts; 3–5 agreed reports.
+ 33: Target business measures |  | O1 | Journey reliability Measure regression coverage, failed order handoffs and reward inconsistencies. |  |  |  | O2 | Operating visibility Measure reconciliation effort, reporting lag and completeness of channel-level data.
+ 34: Initial buying route |  | Saman Darkan; Badih Hachem |  |  |  | Sami Bejjani; Mohamad Sami Ballout
+ 35: Account-specific engagement |  | Saman Darkan Chief Product & Technology Officer; seek product QA owner and Badih Hachem, Chief Consumer Officer. |  |  |  | Sami Bejjani CFO; involve Mohamad Sami Ballout, COO, and Imad El Fay, CCO, for operational reporting needs.
+ 36: Shared decision path |  | Shared path: Saman Darkan owns the technology discussion; Sami Bejjani (CFO) and Mohamad Sami Ballout (COO) can validate operat... |  |  |  |  |  | Roles to confirm | Account plan / SAIF
+ 37: Commercial status |  | Hypothesis — no verified procurement requirement |  |  |  | Hypothesis — no verified procurement requirement
+ 39: 05  /  ACHALA STRENGTHS & NEAREST PUBLISHED DELIVERY EVIDENCE
+ 40: Opportunity | Official service |  | Closest published use case |  |  |  |  | Fit / limitation | Official URL
+ 41: 04-O1 | Quality / mobile engineering |  | German automotive connected-platform automation; transferable testing approach. |  |  |  |  | Transferable; validate domain fit | https://www.achalasolutions.com/automotivesolutions
+ 42: 04-O2 | BI / data management |  | KIMS hospital BI case with 150+ dashboards; transferable reporting design. |  |  |  |  | Transferable; validate domain fit | https://www.achalasolutions.com/healthcaresolutions
+ 43: Official service catalogue |  | Software application development, product engineering, BI and analytics, data management and quality engineering are listed by ... |  |  |  |  |  | Published capability | https://www.achalasolutions.com/whoweare
+ 44: Boundary |  | The proposed customer-specific solution is not an assertion that Achala previously delivered it. Do not claim product certifica... |  |  |  |  |  | Working rule | Official website / technical validation
+ 46: 06  /  STAKEHOLDER DIRECTORY & BUYING CENTRE
+ 47: SAIF ID | Name | Recorded designation |  |  |  |  | Status | LinkedIn / professional source | Contact from SAIF
+ 48: ST-01 | Mohamad Sami Ballout | Group Chief Operating Officer |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/mohamad-ballout-retail
+ 49: ST-02 | Mohamad Ballout | CEO & Co-Founder |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/mohamad-ballout-6b88b584
+ 50: ST-03 | Sami Bejjani | CFO & Co-Founder |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/sami-bejjani-5a04666
+ 51: ST-04 | Saman Darkan | Chief Product & Technology Officer / Co-Founder |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/saman-darkan-7872b216
+ 52: ST-05 | Bader Ataya | CGO + Cofounder |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/bader-ataya-b5885517
+ 53: ST-06 | Imad El Fay | VP, Growth |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/imadelfay
+ 54: ST-07 | George C | Performance-Obsessed F&B Leader |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/george-c-b1474433
+ 55: ST-08 | Faisal Al-Ghusain | Managing Director |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/faisal-al-ghusain-78068982
+ 56: ST-09 | Aakash A | Office of the VP |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/aakash-a-a98a68198
+ 57: ST-10 | Andres Arenas | CCO, Co-Founder Executive Operations |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/andres-arenas-a35476261
+ 58: ST-11 | Raju Raj | Chief Executive |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/raju-raj-25b64a352
+ 59: O1 priority engagement |  | Saman Darkan; Badih Hachem — Saman Darkan Chief Product & Technology Officer; seek product QA owner and Badih Hachem, Chief Con... |  |  |  |  |  | Proposed buying role | Document B V4.0
+ 60: O2 priority engagement |  | Sami Bejjani; Mohamad Sami Ballout — Sami Bejjani CFO; involve Mohamad Sami Ballout, COO, and Imad El Fay, CCO, for operational... |  |  |  |  |  | Proposed buying role | Document B V4.0
+ 61: Approval & sponsorship |  | Shared path: Saman Darkan owns the technology discussion; Sami Bejjani (CFO) and Mohamad Sami Ballout (COO) can validate operat... |  |  |  |  |  | Validate authority | Document B V4.0
+ 63: 07  /  ACCOUNT PENETRATION, QUALIFICATION & COMMERCIAL CONVERSION
+ 64: Decision stage |  | 04-O1  |  Order & loyalty journey assurance |  |  |  | 04-O2  |  Multi-brand operating analytics
+ 65: Access & engage |  | Approach Saman with loyalty rollout context; request a product QA discussion. If access stalls, seek Badih Hachem’s consumer pr... |  |  |  | Engage Sami on reporting for new brands and franchise markets; seek a joint finance and operations discussion with the COO.
+ 66: Discover & qualify |  | Map one order and reward journey across app, SKOS and one existing interface. Check test coverage, release frequency, backlog a... |  |  |  | Review one brand’s approved sales, refund and fee extracts. Validate reporting gaps, reconciliation effort, data ownership and ...
+ 67: Solution & prove |  | Bring a QE lead and automation engineer. Use synthetic orders to demonstrate duplicate rewards, cancellations and failed handof... |  |  |  | Mobilise data engineer and BI lead. Reconcile sample totals to source, show exception queues and a finance-approved contributio...
+ 68: Negotiate & close |  | Offer fixed-price assessment, then scoped automation suite; fit the team’s test stack and IP ownership. Reduce journey count be... |  |  |  | Quote a bounded data model, validation rules and dashboards with signed-off definitions. If SKOS already covers KPIs, offer onl...
+ 69: Proceed or pause |  | Pause if the product team already has adequate coverage or no budget. Redirect only to an identified test backlog. |  |  |  | Proceed only with data access, an accountable finance owner and agreed measures; otherwise nurture.
+ 70: Next action / owner |  | Request initial discussion; sales owner to confirm access, sponsor and urgency. |  |  |  | Request initial discussion; sales owner to confirm gap and current incumbent scope.
+ 71: Current status |  | Not contacted / not qualified |  |  |  | Not contacted / not qualified
+ 73: 08  /  COMMERCIAL SIZING & DELIVERY EFFORT — USD
+ 74: Engagement ID | Work package | Resource mix | Hours low | Hours high | Rate low | Rate high | Value low | Value high | Sizing basis / scope
+ 75: 04-O1-E | Order & loyalty journey assurance / Entry | QE analyst; lead | 90 | 140 | 20 | 24 | 1800 | 3360 | Assessment, baseline and agreed demonstration; One app/order/rewards journey in one market; 20–35 automated regression scenarios.
+ 76: 04-O1-C | Order & loyalty journey assurance / Core | Automation engineer; QE | 420 | 700 | 20 | 24 | 8400 | 16800 | Bounded implementation and acceptance testing; One app/order/rewards journey in one market; 20–35 automated regression scenarios.
+ 77: 04-O2-E | Multi-brand operating analytics / Entry | BI analyst; data engineer | 100 | 160 | 20 | 24 | 2000 | 3840 | Assessment, baseline and agreed demonstration; One brand and market; two approved sales/refund extracts; 3–5 agreed reports.
+ 78: 04-O2-C | Multi-brand operating analytics / Core | BI developer; data engineer; QE | 520 | 850 | 20 | 24 | 10400 | 20400 | Bounded implementation and acceptance testing; One brand and market; two approved sales/refund extracts; 3–5 agreed reports.
+ 79: TOTAL |  |  |  |  |  |  | 22600 | 44400 | Both opportunities; separately billable scopes
+ 80: Entry fee credit / overlap |  |  |  |  |  |  | 0 | 0 | Editable adjustment if entry fees are credited toward implementation
+ 81: NET NON-OVERLAPPING POTENTIAL |  |  |  |  |  |  | 22600 | 44400 | Planning range, not forecast or qualified pipeline
+ 82: Pricing assumptions |  | Hourly rates are proposed blended offshore customer-facing billing rates. No approved Achala rate card or loaded cost has been ... |  |  |  |  |  | Planning input | Document A pricing framework; internal approval required
+ 83: Margin check |  | Do not quote until delivery validates hours, resource availability, fully loaded cost, utilisation, required margin, and any pa... |  |  |  |  |  | Pending internal data | Achala finance / delivery
+ 85: 09  /  REGIONAL REFERENCE-LED ACQUISITION
+ 86: Candidate peer |  | Americana Restaurants |  |  |  | Alamar Foods
+ 87: Reusable delivery pattern |  | O1 | Americana Restaurants | UAE/GCC After accepted delivery, package anonymised ordering and loyalty test patterns. Americana’... |  |  |  | O2 | Alamar Foods | Saudi Arabia Use accepted brand/channel KPI definitions and data-quality checks as a repeatable multi-brand...
+ 88: Reference use |  | Only after successful delivery, measured acceptance and customer permission; qualify each peer independently. No account expans... |  |  |  |  |  | Conditional | Document B V4.0
+ 90: 10  /  WORKING ASSUMPTIONS & QUALITY REVIEW
+ 91: Scope |  | Two opportunity hypotheses, not confirmed demand. All deliverables limited to approved data, systems and scope. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 92: Customer access |  | Current designations and decision authority require confirmation. Original SAIF records may be stale. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 93: Commercial assumptions |  | Exact range = hours × blended hourly rate. Core work and entry work are separate only if not credited or overlapping. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 94: Capability |  | Only official Achala published credentials used. Cross-industry mapping is a sales hypothesis. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 95: Sales discipline |  | Proceed only with business sponsor, measurable gap, budget/approval route and suitable delivery scope. No calendar milestones i... |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 97: [SAIF ARCHIVE SECTION - 301 total rows; omitted]
+264: 12  /  COMMERCIAL DECISION REVIEW — PROPOSED REFINEMENT
+265: Added for management review after the initial submission. These are proposed commercial judgements, not a historical decision l...
+266: Opportunity |  | 04-O1  |  Order & loyalty journey assurance |  |  |  | 04-O2  |  Multi-brand operating analytics
+267: Evidence IDs |  | 04-E01 + 04-E02 | 04-CAP1 |  |  |  | 04-E01 + 04-E02 | 04-CAP2
+268: Selection rationale |  | Growth and loyalty expansion justify testing whether release coverage scales with brands and markets; a bounded order journey s... |  |  |  | Multi-brand growth can expose inconsistent channel reporting; one brand allows finance to validate a bounded proposition.
+269: Counter-hypothesis |  | The internal SKOS team may already have sufficient regression coverage. |  |  |  | Existing SKOS and BI dashboards may already reconcile refunds and channel fees.
+270: Alternative not prioritised |  | Replace SKOS or rebuild the ordering platform |  |  |  | Enterprise-wide BI replacement or speculative forecasting
+271: First access & buyer logic |  | Engage product and consumer leadership to identify one real test backlog. |  |  |  | Seek finance and operations jointly to establish a single agreed KPI definition.
+272: Gate before paid pursuit |  | Require release cadence, uncovered regression scenarios, an owner and funded test scope. |  |  |  | Require an approved sales/refund extract, finance owner and material reconciliation gap.
+273: Capability / limit |  | German automotive connected-platform automation; transferable testing approach. | Transferable; validate domain fit |  |  |  | KIMS hospital BI case with 150+ dashboards; transferable reporting design. | Transferable; validate domain fit
+274: Decision / current status |  | Conditional pursuit; not contacted or qualified |  |  |  | Conditional pursuit; not contacted or qualified
+275: Owner / validation |  | Onsite Sales Consultant: access and commercial qualification; offshore CGO: technical fit and delivery capacity. |  |  |  | Onsite Sales Consultant: access and commercial qualification; offshore CGO: technical fit and delivery capacity.
+277: 13  /  PURSUIT PRIORITY — COMPLETE AFTER VALIDATION
+278: Score 1 (weak) to 5 (strong) only where there is evidence. Leave unknowns blank. Weighted percentage appears only when every cr...
+279: Criterion | Weight | O1 score | O2 score | Evidence / assessment note
+280: Strength of buying trigger | 0.2
+281: Achala delivery evidence | 0.2
+282: Decision-maker accessibility | 0.15
+283: Incumbent entry feasibility | 0.15
+284: Purchasing-cycle fit | 0.1
+285: Commercial value | 0.1
+286: Delivery feasibility | 0.05
+287: Reference-led value | 0.05
+288: Weighted priority |  | Not assessed | Not assessed
+290: 14  /  COMMERCIAL APPROVAL — EDITABLE NET ACHALA SCENARIO (USD)
+291: Planning ranges remain unchanged. Enter discount, actual loaded delivery cost and incremental delivery contingency only after f...
+292: Scenario | Low | High | Basis
+293: Net opportunity potential | 22600 | 44400 | Links to net non-overlapping commercial range above
+294: Partner discount (%) | 0 | 0 | Editable; 0% is a direct-sale scenario, not an agreed partner term
+295: Net Achala value | 22600 | 44400 | Net range less partner discount
+296: Loaded delivery cost |  |  | Enter approved total direct delivery cost for each matched scenario
+297: Delivery contingency |  |  | Enter incremental delivery cost allowance; not additional revenue
+298: Gross contribution | Pending | Pending | Only calculated after both cost assumptions are entered
+299: Gross contribution % | Pending | Pending | Contribution / net Achala value
+300: Minimum approved margin |  |  | Optional finance-approved threshold
+301: Commercial approval | Pending | Pending | Pending until inputs and threshold supplied; actual approval by Achala
+
+########## SHEET: 05 MultiBank Group ##########
+  1: 05  |  MULTIBANK GROUP
+  2: ACHALA IT SOLUTIONS  /  STRATEGIC ACCOUNT WORKING THESIS  /  DOCUMENT B SUPPORT
+  3: UAE  •  Financial services  •  New logo  •  Working hypotheses; not an active pipeline or customer commitment
+  4: ACCOUNT POTENTIAL — LOW |  |  | ACCOUNT POTENTIAL — HIGH |  |  | OPPORTUNITIES |  | QUALIFICATION
+  5: 57040 |  |  | 105860 |  |  | 2 |  | Not validated
+  6: Read in sequence: thesis → evidence → opportunities → stakeholders → execution → sizing → original research. New decision revie...
+  8: 01  /  ACCOUNT THESIS & ENTERPRISE INTELLIGENCE
+  9: Account acquisition thesis |  | I would focus on the control and integration work around MultiBank’s growing regulated institutional business. The proposition ... |  |  |  |  |  | Proposed approach | Document B V4.0
+ 10: Company context |  | Founded in 2005 in California and headquartered in Dubai, MultiBank Group is one of the world’s largest and most regulated fina... |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / A9
+ 11: Business & revenue model |  | MultiBank Group Limited is a Dubai-headquartered, globally regulated financial derivatives broker that makes money primarily th... |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / A11
+ 12: Website / industry |  | multibank.com/en  |  Financial services  |  Source employee count: 1K |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / row 7
+ 14: 02  /  STRATEGIC PRIORITIES & BUSINESS CHALLENGES
+ 15: SP-01 |  | Global expansion across traditional and digital markets
+MultiBank Group is accelerating international growth of its financial d... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A15
+ 16: SP-02 |  | Building an integrated ecosystem for fiat and digital assets
+The Group is focused on integrating traditional financial derivati... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A17
+ 17: SP-03 |  | Strengthening leadership, brand, and regulatory excellence
+MultiBank Group is enhancing its leadership bench, exemplified by ap... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A19
+ 18: BC-01 |  | Navigating complex multi‑jurisdiction regulatory and compliance requirements
+As one of the most regulated global financial deri... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A22
+ 19: BC-02 |  | Intense competition and margin pressure in brokerage and crypto exchange markets
+MultiBank Group’s core businesses in financial... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A24
+ 20: BC-03 |  | Scaling new Real‑World Asset (RWA) and tokenization offerings while managing adoption risk
+The Group’s push into tokenized real... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A26
+ 22: 03  /  EXTERNAL COMMERCIAL INTELLIGENCE & SOURCE REGISTER
+ 23: Evidence ID | Business signal |  |  |  |  |  |  | Evidence status | Source URL
+ 24: E01 | Universal USDU settlement MoU, Nov 2026; proposed collaboration |  |  |  |  |  |  | Public evidence | https://multibank.exchange/en/about/company-news/multibank-group-and-universal-sign-agreement-to-develop-usdu-settlement-capabi...
+ 25: E02 | Institutional exchange platform |  |  |  |  |  |  | Public evidence | https://exchange.multibank.com/en
+ 26: Interpretation boundary |  | External signals establish context, not procurement, outsourcing demand or available IT budget. Validate buyer, current program... |  |  |  |  |  | Working rule | Evidence checked November 2026
+ 28: 04  /  TWO COMMERCIAL OPPORTUNITIES — WORKING THESIS
+ 29: Opportunity ID |  | 05-O1  |  Client onboarding assurance |  |  |  | 05-O2  |  Settlement interface & exception assurance
+ 30: Business signal (prior plan) |  | Regulated institutional growth Exchange expansion and institutional programmes increase the importance of controlled onboarding. |  |  |  | Universal settlement MoU Nov 2026 announcement proposes a pilot for eligible professional clients, subject to approvals.
+ 31: Discovery question |  | Document and approval exceptions Where do entity documents, verification and manual review create rework? Is existing tooling s... |  |  |  | Settlement evidence Who owns transaction-to-ledger matching, reconciliation exceptions and interface regression tests?
+ 32: Proposed scope |  | One regulated entity and institutional onboarding flow; document completeness, exception queues and regression. |  |  |  | Two approved non-production settlement interfaces; replay, matching and exception controls; no blockchain build.
+ 33: Target business measures |  | O1 | Onboarding controls Measure document rework, exception resolution and completeness of approval evidence. |  |  |  | O2 | Interface assurance Measure reconciliation completeness, unmatched records and exception ageing.
+ 34: Initial buying route |  | Marc Aspinall; Jeremy Pearce; Courtney Fitzsimmons |  |  |  | James Longo; Brian Andreyko
+ 35: Account-specific engagement |  | Marc Aspinall Group CCO; seek Jeremy Pearce, Middle East COO, and Courtney Fitzsimmons, Group Compliance. |  |  |  | James Longo Exchange CTO; seek Brian Andreyko (Exchange CEO) and settlement operations owner for scope.
+ 36: Shared decision path |  | Shared path: Courtney Fitzsimmons (Group Compliance), Jeremy Pearce (Middle East COO) and the relevant entity’s technology owne... |  |  |  |  |  | Roles to confirm | Account plan / SAIF
+ 37: Commercial status |  | Hypothesis — no verified procurement requirement |  |  |  | Hypothesis — no verified procurement requirement
+ 39: 05  /  ACHALA STRENGTHS & NEAREST PUBLISHED DELIVERY EVIDENCE
+ 40: Opportunity | Official service |  | Closest published use case |  |  |  |  | Fit / limitation | Official URL
+ 41: 05-O1 | KYC automation / quality engineering |  | Achala AI-powered KYC system; published 60% faster onboarding in that case. |  |  |  |  | Transferable; validate domain fit | https://www.achalasolutions.com/
+ 42: 05-O2 | Quality engineering / data management |  | BMW SAP finance interface support and German automotive regression automation. |  |  |  |  | Transferable; validate domain fit | https://www.achalasolutions.com/automotivesolutions
+ 43: Official service catalogue |  | Software application development, product engineering, BI and analytics, data management and quality engineering are listed by ... |  |  |  |  |  | Published capability | https://www.achalasolutions.com/whoweare
+ 44: Boundary |  | The proposed customer-specific solution is not an assertion that Achala previously delivered it. Do not claim product certifica... |  |  |  |  |  | Working rule | Official website / technical validation
+ 46: 06  /  STAKEHOLDER DIRECTORY & BUYING CENTRE
+ 47: SAIF ID | Name | Recorded designation |  |  |  |  | Status | LinkedIn / professional source | Contact from SAIF
+ 48: ST-01 | Travis Wright | Chief Innovation Officer |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/teedubya
+ 49: ST-02 | Mohammed Al-Hakim | Vice Chairman |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/mohammed-al-hakim-4a3b248b
+ 50: ST-03 | Zak Taher | CEO |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/zak-taher
+ 51: ST-04 | Marc Aspinall | Group Chief Commercial Officer |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/marc-aspinall
+ 52: ST-05 | Yahya Taher | CEO |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/yahya-taher-b3209977
+ 53: ST-06 | Johny Giacaman | Chief Product & Growth Officer |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/johnygiacaman
+ 54: ST-07 | Salem Kattoura | Chief Operating Officer |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/salem-kattoura-32b6aa32
+ 55: ST-08 | MultiBank Latam | Group CEO |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/multibanklatam
+ 56: ST-09 | Salma Yaseen | Chief Executive |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/salma-yaseen-b94b402b0
+ 57: ST-10 | Anchal Rana | Managing Director |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/anchal-rana-08b00433a
+ 58: ST-11 | Salma Yaseen | Chief Executive |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/salma-yaseen-b94b402b0
+ 59: O1 priority engagement |  | Marc Aspinall; Jeremy Pearce; Courtney Fitzsimmons — Marc Aspinall Group CCO; seek Jeremy Pearce, Middle East COO, and Courtney... |  |  |  |  |  | Proposed buying role | Document B V4.0
+ 60: O2 priority engagement |  | James Longo; Brian Andreyko — James Longo Exchange CTO; seek Brian Andreyko (Exchange CEO) and settlement operations owner for ... |  |  |  |  |  | Proposed buying role | Document B V4.0
+ 61: Approval & sponsorship |  | Shared path: Courtney Fitzsimmons (Group Compliance), Jeremy Pearce (Middle East COO) and the relevant entity’s technology owne... |  |  |  |  |  | Validate authority | Document B V4.0
+ 63: 07  /  ACCOUNT PENETRATION, QUALIFICATION & COMMERCIAL CONVERSION
+ 64: Decision stage |  | 05-O1  |  Client onboarding assurance |  |  |  | 05-O2  |  Settlement interface & exception assurance
+ 65: Access & engage |  | Approach Marc on institutional onboarding for the UAE business; ask Jeremy Pearce to identify the operational owner. Involve co... |  |  |  | Engage James Longo via Marc or the institutional team; reference the announced settlement initiative. Explore introduction via ...
+ 66: Discover & qualify |  | Map one corporate onboarding flow and existing KYC provider; quantify document rework and handoffs. Confirm approved entity, bu... |  |  |  | Ask for one approved settlement reporting flow, status definitions and reconciliation ownership. Confirm pilot approvals, data ...
+ 67: Solution & prove |  | Mobilise workflow and QE specialists; use synthetic entity documents to demonstrate missing-field checks, human review and trac... |  |  |  | Bring integration engineer and QE lead; test synthetic status events, duplicate messages and ledger mismatches against agreed c...
+ 68: Negotiate & close |  | Offer a paid assessment and bounded implementation with compliance-approved acceptance criteria. Keep the incumbent screening p... |  |  |  | Quote a defined interface assurance package with milestone acceptance. If partner covers settlement integration, offer only a s...
+ 69: Proceed or pause |  | Pause without compliance sponsorship or a measurable gap. Do not propose replacing identity or screening systems. |  |  |  | Pause if approval, accountable entity or test environment is missing. Avoid speculative tokenisation or trading-engine scope.
+ 70: Next action / owner |  | Request initial discussion; sales owner to confirm access, sponsor and urgency. |  |  |  | Request initial discussion; sales owner to confirm gap and current incumbent scope.
+ 71: Current status |  | Not contacted / not qualified |  |  |  | Not contacted / not qualified
+ 73: 08  /  COMMERCIAL SIZING & DELIVERY EFFORT — USD
+ 74: Engagement ID | Work package | Resource mix | Hours low | Hours high | Rate low | Rate high | Value low | Value high | Sizing basis / scope
+ 75: 05-O1-E | Client onboarding assurance / Entry | QE analyst; workflow lead | 160 | 240 | 22 | 26 | 3520 | 6240 | Assessment, baseline and agreed demonstration; One regulated entity and institutional onboarding flow; document completeness, e...
+ 76: 05-O1-C | Client onboarding assurance / Core | Workflow engineer; QE; lead | 720 | 1150 | 22 | 26 | 15840 | 29900 | Bounded implementation and acceptance testing; One regulated entity and institutional onboarding flow; document completeness, e...
+ 77: 05-O2-E | Settlement interface & exception assurance / Entry | Integration lead; QE | 220 | 340 | 24 | 28 | 5280 | 9520 | Assessment, baseline and agreed demonstration; Two approved non-production settlement interfaces; replay, matching and exceptio...
+ 78: 05-O2-C | Settlement interface & exception assurance / Core | Integration engineers; QE; architect | 1350 | 2150 | 24 | 28 | 32400 | 60200 | Bounded implementation and acceptance testing; Two approved non-production settlement interfaces; replay, matching and exceptio...
+ 79: TOTAL |  |  |  |  |  |  | 57040 | 105860 | Both opportunities; separately billable scopes
+ 80: Entry fee credit / overlap |  |  |  |  |  |  | 0 | 0 | Editable adjustment if entry fees are credited toward implementation
+ 81: NET NON-OVERLAPPING POTENTIAL |  |  |  |  |  |  | 57040 | 105860 | Planning range, not forecast or qualified pipeline
+ 82: Pricing assumptions |  | Hourly rates are proposed blended offshore customer-facing billing rates. No approved Achala rate card or loaded cost has been ... |  |  |  |  |  | Planning input | Document A pricing framework; internal approval required
+ 83: Margin check |  | Do not quote until delivery validates hours, resource availability, fully loaded cost, utilisation, required margin, and any pa... |  |  |  |  |  | Pending internal data | Achala finance / delivery
+ 85: 09  /  REGIONAL REFERENCE-LED ACQUISITION
+ 86: Candidate peer |  | BHM Capital |  |  |  | ADSS
+ 87: Reusable delivery pattern |  | O1 | BHM Capital | UAE Package document-completeness checks and approval regression scenarios after successful delivery; qualif... |  |  |  | O2 | ADSS | UAE Reuse anonymised status-matching and interface test patterns for institutional API reporting after customer acc...
+ 88: Reference use |  | Only after successful delivery, measured acceptance and customer permission; qualify each peer independently. No account expans... |  |  |  |  |  | Conditional | Document B V4.0
+ 90: 10  /  WORKING ASSUMPTIONS & QUALITY REVIEW
+ 91: Scope |  | Two opportunity hypotheses, not confirmed demand. All deliverables limited to approved data, systems and scope. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 92: Customer access |  | Current designations and decision authority require confirmation. Original SAIF records may be stale. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 93: Commercial assumptions |  | Exact range = hours × blended hourly rate. Core work and entry work are separate only if not credited or overlapping. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 94: Capability |  | Only official Achala published credentials used. Cross-industry mapping is a sales hypothesis. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 95: Sales discipline |  | Proceed only with business sponsor, measurable gap, budget/approval route and suitable delivery scope. No calendar milestones i... |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 97: [SAIF ARCHIVE SECTION - 300 total rows; omitted]
+263: 12  /  COMMERCIAL DECISION REVIEW — PROPOSED REFINEMENT
+264: Added for management review after the initial submission. These are proposed commercial judgements, not a historical decision l...
+265: Opportunity |  | 05-O1  |  Client onboarding assurance |  |  |  | 05-O2  |  Settlement interface & exception assurance
+266: Evidence IDs |  | 05-E02 | 05-CAP1 |  |  |  | 05-E01 | 05-CAP2
+267: Selection rationale |  | Institutional onboarding is a plausible control-work entry; synthetic document testing avoids proposing automated approval. |  |  |  | The settlement MoU is a lead for interface assurance, not a confirmed production programme.
+268: Counter-hypothesis |  | Existing KYC tooling may already cover completeness and escalation. |  |  |  | The collaboration may not progress or the technology partner may own all testing and reconciliation.
+269: Alternative not prioritised |  | Replace identity screening or automate compliance decisions |  |  |  | Blockchain build, custody or trading engine
+270: First access & buyer logic |  | Ask commercial leadership to introduce the relevant regulated-entity compliance and operations owners. |  |  |  | Seek the exchange technology and settlement owners; confirm whether any approved residual test scope exists.
+271: Gate before paid pursuit |  | Require compliance sponsor, approved entity, measurable rework and human approval boundaries. |  |  |  | Require programme approval, accountable entity, approved non-production interfaces and a funded gap.
+272: Capability / limit |  | Achala AI-powered KYC system; published 60% faster onboarding in that case. | Transferable; validate domain fit |  |  |  | BMW SAP finance interface support and German automotive regression automation. | Transferable; validate domain fit
+273: Decision / current status |  | Conditional pursuit; not contacted or qualified |  |  |  | Conditional pursuit; not contacted or qualified
+274: Owner / validation |  | Onsite Sales Consultant: access and commercial qualification; offshore CGO: technical fit and delivery capacity. |  |  |  | Onsite Sales Consultant: access and commercial qualification; offshore CGO: technical fit and delivery capacity.
+276: 13  /  PURSUIT PRIORITY — COMPLETE AFTER VALIDATION
+277: Score 1 (weak) to 5 (strong) only where there is evidence. Leave unknowns blank. Weighted percentage appears only when every cr...
+278: Criterion | Weight | O1 score | O2 score | Evidence / assessment note
+279: Strength of buying trigger | 0.2
+280: Achala delivery evidence | 0.2
+281: Decision-maker accessibility | 0.15
+282: Incumbent entry feasibility | 0.15
+283: Purchasing-cycle fit | 0.1
+284: Commercial value | 0.1
+285: Delivery feasibility | 0.05
+286: Reference-led value | 0.05
+287: Weighted priority |  | Not assessed | Not assessed
+289: 14  /  COMMERCIAL APPROVAL — EDITABLE NET ACHALA SCENARIO (USD)
+290: Planning ranges remain unchanged. Enter discount, actual loaded delivery cost and incremental delivery contingency only after f...
+291: Scenario | Low | High | Basis
+292: Net opportunity potential | 57040 | 105860 | Links to net non-overlapping commercial range above
+293: Partner discount (%) | 0 | 0 | Editable; 0% is a direct-sale scenario, not an agreed partner term
+294: Net Achala value | 57040 | 105860 | Net range less partner discount
+295: Loaded delivery cost |  |  | Enter approved total direct delivery cost for each matched scenario
+296: Delivery contingency |  |  | Enter incremental delivery cost allowance; not additional revenue
+297: Gross contribution | Pending | Pending | Only calculated after both cost assumptions are entered
+298: Gross contribution % | Pending | Pending | Contribution / net Achala value
+299: Minimum approved margin |  |  | Optional finance-approved threshold
+300: Commercial approval | Pending | Pending | Pending until inputs and threshold supplied; actual approval by Achala
+
+########## SHEET: 06 Julphar ##########
+  1: 06  |  JULPHAR
+  2: ACHALA IT SOLUTIONS  /  STRATEGIC ACCOUNT WORKING THESIS  /  DOCUMENT B SUPPORT
+  3: UAE  •  Pharmaceuticals  •  New logo  •  Working hypotheses; not an active pipeline or customer commitment
+  4: ACCOUNT POTENTIAL — LOW |  |  | ACCOUNT POTENTIAL — HIGH |  |  | OPPORTUNITIES |  | QUALIFICATION
+  5: 49800 |  |  | 89240 |  |  | 2 |  | Not validated
+  6: Read in sequence: thesis → evidence → opportunities → stakeholders → execution → sizing → original research. New decision revie...
+  8: 01  /  ACCOUNT THESIS & ENTERPRISE INTELLIGENCE
+  9: Account acquisition thesis |  | I would enter Julphar through discrete work packages around the IBM-led SAP programme rather than compete for the core implemen... |  |  |  |  |  | Proposed approach | Document B V4.0
+ 10: Company context |  | The Julphar story is one of innovation and leadership. Since our journey began in 1980, our goal has remained the same – to bri... |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / A9
+ 11: Business & revenue model |  | Gulf Pharmaceutical Industries PJSC (Julphar) is a UAE-based pharmaceutical manufacturer that generates revenue by producing an... |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / A11
+ 12: Website / industry |  | www.julphar.net  |  Pharmaceuticals  |  Source employee count: 3K |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / row 7
+ 14: 02  /  STRATEGIC PRIORITIES & BUSINESS CHALLENGES
+ 15: SP-01 |  | Enterprise-wide digital transformation and modernization
+Julphar is executing a comprehensive SAP S/4HANA modernization program... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A15
+ 16: SP-02 |  | Strengthening core pharmaceutical business and commercial performance
+The company is focused on driving growth in its core phar... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A17
+ 17: SP-03 |  | Regional leadership and geographic expansion
+Julphar is prioritizing the reinforcement of its status as one of the largest phar... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A19
+ 18: BC-01 |  | Margin Pressure and Revenue Volatility
+Julphar’s Q1 2026 results show a year‑on‑year net revenue decline of about 3%, indicatin... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A22
+ 19: BC-02 |  | Regulatory, Reputational and Geopolitical Risk in Overseas Markets
+Julphar faces activist calls for sanctions in markets such a... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A24
+ 20: BC-03 |  | Operational Efficiency and Portfolio Optimization
+Management commentary around ‘continued execution of operational and commerci... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A26
+ 22: 03  /  EXTERNAL COMMERCIAL INTELLIGENCE & SOURCE REGISTER
+ 23: Evidence ID | Business signal |  |  |  |  |  |  | Evidence status | Source URL
+ 24: E01 | IBM and SAP announced S/4HANA modernisation, July 2026 |  |  |  |  |  |  | Public evidence | https://mea.newsroom.ibm.com/julphar-collaborates-with-ibm-and-sap
+ 25: E02 | Julphar programme announcement |  |  |  |  |  |  | Public evidence | https://www.julphar.net/en/press
+ 26: Interpretation boundary |  | External signals establish context, not procurement, outsourcing demand or available IT budget. Validate buyer, current program... |  |  |  |  |  | Working rule | Evidence checked November 2026
+ 28: 04  /  TWO COMMERCIAL OPPORTUNITIES — WORKING THESIS
+ 29: Opportunity ID |  | 06-O1  |  SAP finance interface assurance |  |  |  | 06-O2  |  Commercial margin & supply analytics
+ 30: Business signal (prior plan) |  | IBM / SAP modernisation July 2026 announcement: IBM leads S/4HANA migration across finance, supply chain, manufacturing and HR. |  |  |  | Growth and cost pressure WAM reports 9M revenue growth alongside higher logistics and material costs; efficiency remains import...
+ 31: Discovery question |  | Interface and cutover coverage Are selected finance interfaces and reconciliations fully covered by IBM’s test scope? |  |  |  | Reporting and margin visibility Can finance and commercial teams reconcile product/market margins and stock signals without man...
+ 32: Proposed scope |  | Up to 5 finance interfaces in IBM-approved test environment; regression evidence and reconciliation. |  |  |  | One market or product family; 2–3 approved commercial extracts; margin/cost reporting, no GxP systems.
+ 33: Target business measures |  | O1 | Finance assurance Measure interface test coverage, reconciliation differences and unresolved defects. |  |  |  | O2 | Commercial insight Measure reporting lag, data completeness and unresolved inventory or margin differences.
+ 34: Initial buying route |  | Khalid Malkawi; IT programme owner |  |  |  | Khaled Khalil; Malik Metahri
+ 35: Account-specific engagement |  | Khalid Malkawi CFO; request IT programme owner via Srinivasa N (SAIF lead; title to confirm) and IBM delivery team. |  |  |  | Khaled Khalil Chief Commercial Officer; involve Khalid Malkawi, CFO, and Malik Metahri, CTO, for data and operational context.
+ 36: Shared decision path |  | Shared path: CFO Khalid Malkawi and IT programme owner; coordinate with IBM and Malik Metahri for technical boundaries. Quality... |  |  |  |  |  | Roles to confirm | Account plan / SAIF
+ 37: Commercial status |  | Hypothesis — no verified procurement requirement |  |  |  | Hypothesis — no verified procurement requirement
+ 39: 05  /  ACHALA STRENGTHS & NEAREST PUBLISHED DELIVERY EVIDENCE
+ 40: Opportunity | Official service |  | Closest published use case |  |  |  |  | Fit / limitation | Official URL
+ 41: 06-O1 | SAP finance support / quality engineering |  | BMW SAP finance support since 2013, 100+ interfaces; no S/4HANA migration claim. |  |  |  |  | Transferable; validate domain fit | https://www.achalasolutions.com/automotivesolutions
+ 42: 06-O2 | BI / data management |  | KIMS operational and financial dashboard case. |  |  |  |  | Transferable; validate domain fit | https://www.achalasolutions.com/healthcaresolutions
+ 43: Official service catalogue |  | Software application development, product engineering, BI and analytics, data management and quality engineering are listed by ... |  |  |  |  |  | Published capability | https://www.achalasolutions.com/whoweare
+ 44: Boundary |  | The proposed customer-specific solution is not an assertion that Achala previously delivered it. Do not claim product certifica... |  |  |  |  |  | Working rule | Official website / technical validation
+ 46: 06  /  STAKEHOLDER DIRECTORY & BUYING CENTRE
+ 47: SAIF ID | Name | Recorded designation |  |  |  |  | Status | LinkedIn / professional source | Contact from SAIF
+ 48: ST-01 | Basel Ziyadeh | Chief Executive Officer |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/basel-ziyadeh-93629712
+ 49: ST-02 | Jürgen Lauterbach | CFO / Strategy / M&A / Corporate Development / Turnaround |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/juergenlauterbach
+ 50: ST-03 | Khalid Khalil | Chief Commercial Officer |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/khalid-khalil-a9a7396
+ 51: ST-04 | Khalid Malkawi | Chief Financial Officer |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/khalid-malkawi-7051242a
+ 52: ST-05 | Malik Metahri | PharmD, Chief Technical Officer |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/malik-metahri-4814824a
+ 53: ST-06 | Fadi Azzam | Partner and Managing Director |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/fadi-azzam-119131a6
+ 54: ST-07 | Aly Mousa | Vice President- Sales & Marketing. |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/aly-mousa-5b846316
+ 55: ST-08 | Layla Bonnie | Vice President of Sales |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/layla-bonnie-858050282
+ 56: ST-09 | Essam Mohamed | Chief Executive Officer |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/essam-mohamed-398717243
+ 57: ST-10 | rana aladawy | Chief Executive Officer |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/rana-aladawy-380718204
+ 58: ST-11 | Srinivasa N | Director of Information Technology |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/srinivasa-n-5953263
+ 59: ST-12 | Dr Mohammed Nuri Osman | FOUNDER CEO, FOUNDING PARTNER , BOARD CHAIRMAN & PRESIDENT |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/dr-mohammed-nuri-osman-06399878
+ 60: O1 priority engagement |  | Khalid Malkawi; IT programme owner — Khalid Malkawi CFO; request IT programme owner via Srinivasa N (SAIF lead; title to confir... |  |  |  |  |  | Proposed buying role | Document B V4.0
+ 61: O2 priority engagement |  | Khaled Khalil; Malik Metahri — Khaled Khalil Chief Commercial Officer; involve Khalid Malkawi, CFO, and Malik Metahri, CTO, for... |  |  |  |  |  | Proposed buying role | Document B V4.0
+ 62: Approval & sponsorship |  | Shared path: CFO Khalid Malkawi and IT programme owner; coordinate with IBM and Malik Metahri for technical boundaries. Quality... |  |  |  |  |  | Validate authority | Document B V4.0
+ 64: 07  /  ACCOUNT PENETRATION, QUALIFICATION & COMMERCIAL CONVERSION
+ 65: Decision stage |  | 06-O1  |  SAP finance interface assurance |  |  |  | 06-O2  |  Commercial margin & supply analytics
+ 66: Access & engage |  | Approach Khalid on finance readiness for the SAP programme; seek the IT programme owner. If direct access is limited, qualify a... |  |  |  | Approach Khaled with the reported growth and cost context; ask finance and supply-chain owners to nominate a reporting issue no...
+ 67: Discover & qualify |  | Map a bounded finance interface set and current test ownership. Ask about test gaps, source-to-target reconciliation, environme... |  |  |  | Map one product family’s authorised sales, returns, stock and cost data. Validate definitions, reporting effort, owners, system...
+ 68: Solution & prove |  | Mobilise SAP finance/interface specialist and QE lead. Demonstrate synthetic invoice/posting test cases and reconciliation chec... |  |  |  | Mobilise data engineer and BI specialist. Build sample reconciled margin and inventory exceptions; agree finance-approved defin...
+ 69: Negotiate & close |  | Offer milestone-based interface tests with defect and acceptance criteria. Avoid duplication of IBM scope; agree responsibiliti... |  |  |  | Quote a scoped data model and reports, aligned to the SAP architecture. If existing SAP reporting covers the need, sell only ve...
+ 70: Proceed or pause |  | Pause if IBM scope is complete, access is unavailable or quality approval is absent. Exclude regulated production validation un... |  |  |  | Pause if there is no data owner or demonstrable gap. Keep scope outside batch release, validated manufacturing and clinical dec...
+ 71: Next action / owner |  | Request initial discussion; sales owner to confirm access, sponsor and urgency. |  |  |  | Request initial discussion; sales owner to confirm gap and current incumbent scope.
+ 72: Current status |  | Not contacted / not qualified |  |  |  | Not contacted / not qualified
+ 74: 08  /  COMMERCIAL SIZING & DELIVERY EFFORT — USD
+ 75: Engagement ID | Work package | Resource mix | Hours low | Hours high | Rate low | Rate high | Value low | Value high | Sizing basis / scope
+ 76: 06-O1-E | SAP finance interface assurance / Entry | Finance interface lead; QE | 200 | 300 | 22 | 26 | 4400 | 7800 | Assessment, baseline and agreed demonstration; Up to 5 finance interfaces in IBM-approved test environment; regression evidence...
+ 77: 06-O1-C | SAP finance interface assurance / Core | Finance engineers; QE; lead | 1500 | 2200 | 22 | 26 | 33000 | 57200 | Bounded implementation and acceptance testing; Up to 5 finance interfaces in IBM-approved test environment; regression evidence...
+ 78: 06-O2-E | Commercial margin & supply analytics / Entry | BI analyst; data engineer | 100 | 160 | 20 | 24 | 2000 | 3840 | Assessment, baseline and agreed demonstration; One market or product family; 2–3 approved commercial extracts; margin/cost repo...
+ 79: 06-O2-C | Commercial margin & supply analytics / Core | Data engineer; BI; QE | 520 | 850 | 20 | 24 | 10400 | 20400 | Bounded implementation and acceptance testing; One market or product family; 2–3 approved commercial extracts; margin/cost repo...
+ 80: TOTAL |  |  |  |  |  |  | 49800 | 89240 | Both opportunities; separately billable scopes
+ 81: Entry fee credit / overlap |  |  |  |  |  |  | 0 | 0 | Editable adjustment if entry fees are credited toward implementation
+ 82: NET NON-OVERLAPPING POTENTIAL |  |  |  |  |  |  | 49800 | 89240 | Planning range, not forecast or qualified pipeline
+ 83: Pricing assumptions |  | Hourly rates are proposed blended offshore customer-facing billing rates. No approved Achala rate card or loaded cost has been ... |  |  |  |  |  | Planning input | Document A pricing framework; internal approval required
+ 84: Margin check |  | Do not quote until delivery validates hours, resource availability, fully loaded cost, utilisation, required margin, and any pa... |  |  |  |  |  | Pending internal data | Achala finance / delivery
+ 86: 09  /  REGIONAL REFERENCE-LED ACQUISITION
+ 87: Candidate peer |  | SPIMACO |  |  |  | Alpha Pharma
+ 88: Reusable delivery pattern |  | O1 | SPIMACO | Saudi Arabia SAP S/4HANA is already deployed. With accepted delivery, offer a discrete finance interface regress... |  |  |  | O2 | Alpha Pharma | Saudi Arabia Its SAP transformation provides a comparable context. Package anonymised commercial reporting ...
+ 89: Reference use |  | Only after successful delivery, measured acceptance and customer permission; qualify each peer independently. No account expans... |  |  |  |  |  | Conditional | Document B V4.0
+ 91: 10  /  WORKING ASSUMPTIONS & QUALITY REVIEW
+ 92: Scope |  | Two opportunity hypotheses, not confirmed demand. All deliverables limited to approved data, systems and scope. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 93: Customer access |  | Current designations and decision authority require confirmation. Original SAIF records may be stale. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 94: Commercial assumptions |  | Exact range = hours × blended hourly rate. Core work and entry work are separate only if not credited or overlapping. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 95: Capability |  | Only official Achala published credentials used. Cross-industry mapping is a sales hypothesis. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 96: Sales discipline |  | Proceed only with business sponsor, measurable gap, budget/approval route and suitable delivery scope. No calendar milestones i... |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 98: [SAIF ARCHIVE SECTION - 297 total rows; omitted]
+260: 12  /  COMMERCIAL DECISION REVIEW — PROPOSED REFINEMENT
+261: Added for management review after the initial submission. These are proposed commercial judgements, not a historical decision l...
+262: Opportunity |  | 06-O1  |  SAP finance interface assurance |  |  |  | 06-O2  |  Commercial margin & supply analytics
+263: Evidence IDs |  | 06-E01 + 06-E02 | 06-CAP1 |  |  |  | 06-E01 + 06-E02 | 06-CAP2
+264: Selection rationale |  | An announced IBM/SAP programme creates a reason to ask about finance-interface test coverage; Achala can complement, not lead, ... |  |  |  | A reporting work package outside regulated production may address a residual margin or cost visibility need.
+265: Counter-hypothesis |  | IBM may already own the entire relevant scope or prohibit external access. |  |  |  | SAP programme reporting may already satisfy product and market margin needs.
+266: Alternative not prioritised |  | Lead S/4HANA migration / GxP production validation |  |  |  | Manufacturing, batch release or clinical decision systems
+267: First access & buyer logic |  | Start with CFO and IT programme owner; include IBM delivery team where required. |  |  |  | Ask finance/commercial owners which reporting gaps remain outside programme scope.
+268: Gate before paid pursuit |  | Require approved finance interfaces, IBM scope boundary, test access and quality approval. |  |  |  | Require approved extracts, accountable data owner, demonstrable gap and non-GxP boundary.
+269: Capability / limit |  | BMW SAP finance support since 2013, 100+ interfaces; no S/4HANA migration claim. | Transferable; validate domain fit |  |  |  | KIMS operational and financial dashboard case. | Transferable; validate domain fit
+270: Decision / current status |  | Conditional pursuit; not contacted or qualified |  |  |  | Conditional pursuit; not contacted or qualified
+271: Owner / validation |  | Onsite Sales Consultant: access and commercial qualification; offshore CGO: technical fit and delivery capacity. |  |  |  | Onsite Sales Consultant: access and commercial qualification; offshore CGO: technical fit and delivery capacity.
+273: 13  /  PURSUIT PRIORITY — COMPLETE AFTER VALIDATION
+274: Score 1 (weak) to 5 (strong) only where there is evidence. Leave unknowns blank. Weighted percentage appears only when every cr...
+275: Criterion | Weight | O1 score | O2 score | Evidence / assessment note
+276: Strength of buying trigger | 0.2
+277: Achala delivery evidence | 0.2
+278: Decision-maker accessibility | 0.15
+279: Incumbent entry feasibility | 0.15
+280: Purchasing-cycle fit | 0.1
+281: Commercial value | 0.1
+282: Delivery feasibility | 0.05
+283: Reference-led value | 0.05
+284: Weighted priority |  | Not assessed | Not assessed
+286: 14  /  COMMERCIAL APPROVAL — EDITABLE NET ACHALA SCENARIO (USD)
+287: Planning ranges remain unchanged. Enter discount, actual loaded delivery cost and incremental delivery contingency only after f...
+288: Scenario | Low | High | Basis
+289: Net opportunity potential | 49800 | 89240 | Links to net non-overlapping commercial range above
+290: Partner discount (%) | 0 | 0 | Editable; 0% is a direct-sale scenario, not an agreed partner term
+291: Net Achala value | 49800 | 89240 | Net range less partner discount
+292: Loaded delivery cost |  |  | Enter approved total direct delivery cost for each matched scenario
+293: Delivery contingency |  |  | Enter incremental delivery cost allowance; not additional revenue
+294: Gross contribution | Pending | Pending | Only calculated after both cost assumptions are entered
+295: Gross contribution % | Pending | Pending | Contribution / net Achala value
+296: Minimum approved margin |  |  | Optional finance-approved threshold
+297: Commercial approval | Pending | Pending | Pending until inputs and threshold supplied; actual approval by Achala
+
+########## SHEET: 07 LeasePlan Emirates ##########
+  1: 07  |  LEASEPLAN EMIRATES
+  2: ACHALA IT SOLUTIONS  /  STRATEGIC ACCOUNT WORKING THESIS  /  DOCUMENT B SUPPORT
+  3: UAE  •  Fleet leasing  •  New logo  •  Working hypotheses; not an active pipeline or customer commitment
+  4: ACCOUNT POTENTIAL — LOW |  |  | ACCOUNT POTENTIAL — HIGH |  |  | OPPORTUNITIES |  | QUALIFICATION
+  5: 37120 |  |  | 68280 |  |  | 2 |  | Not validated
+  6: Read in sequence: thesis → evidence → opportunities → stakeholders → execution → sizing → original research. New decision revie...
+  8: 01  /  ACCOUNT THESIS & ENTERPRISE INTELLIGENCE
+  9: Account acquisition thesis |  | I would approach the UAE business as a locally owned fleet operator, not as an Ayvens global IT account. The new shareholder st... |  |  |  |  |  | Proposed approach | Document B V4.0
+ 10: Company context |  | Bringing what’s next in mobility to our customers around the world — any car, anytime, anywhere.
+
+
+ |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / A9
+ 11: Business & revenue model |  | LeasePlan Corporation N.V (including its UAE entity LeasePlan Emirates and now part of the Ayvens/ALD Automotive group) makes m... |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / A11
+ 12: Website / industry |  | leaseplanemirates.ae  |  Fleet leasing  |  Source employee count: 3K |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / row 7
+ 14: 02  /  STRATEGIC PRIORITIES & BUSINESS CHALLENGES
+ 15: SP-01 |  | Integration into Ayvens and global mobility brand building
+Align strategy, operations, and branding as LeasePlan is folded into... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A15
+ 16: SP-02 |  | Expansion of UAE mobility platform and fleet management services
+Grow LeasePlan Emirates as a leading mobility company in the U... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A17
+ 17: SP-03 |  | Digitalization, AI-driven efficiency, and EV-focused fleet transition
+Drive efficiency across core processes (commerce, finance... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A19
+ 18: BC-01 |  | Integration into Ayvens and global mobility brand building
+Align strategy, operations, and branding as LeasePlan is folded into... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A22
+ 19: BC-02 |  | Adapting Fleet and Residual Values to Electrification and Used EV Growth
+LeasePlan/Ayvens is pushing into multi‑cycle leasing a... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A24
+ 20: BC-03 |  | Scaling Operations and Service Quality in the UAE Mobility Market
+LeasePlan Emirates operates around 7,000 vehicles and is expa... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A26
+ 22: 03  /  EXTERNAL COMMERCIAL INTELLIGENCE & SOURCE REGISTER
+ 23: Evidence ID | Business signal |  |  |  |  |  |  | Evidence status | Source URL
+ 24: E01 | BlueFive acquired Ayvens’ 49% stake; Solutions+ holds 51% |  |  |  |  |  |  | Public evidence | https://leaseplanemirates.ae/about-us/
+ 25: E02 | BlueFive portfolio reports ~7,000 vehicles |  |  |  |  |  |  | Public evidence | https://bluefivecapital.com/en/portfolio
+ 26: Interpretation boundary |  | External signals establish context, not procurement, outsourcing demand or available IT budget. Validate buyer, current program... |  |  |  |  |  | Working rule | Evidence checked November 2026
+ 28: 04  /  TWO COMMERCIAL OPPORTUNITIES — WORKING THESIS
+ 29: Opportunity ID |  | 07-O1  |  Fleet service cost visibility |  |  |  | 07-O2  |  Vehicle data interface assurance
+ 30: Business signal (prior plan) |  | Ownership change & fleet scale BlueFive acquired Ayvens’ 49% stake; local fleet services include maintenance, insurance and rep... |  |  |  | Connected fleet service Fleet management includes driver support and reporting; the local entity remains Ayvens’ UAE alliance p...
+ 31: Discovery question |  | Cost and utilisation Can local teams reconcile workshop costs and vehicle availability without repeated spreadsheet work? |  |  |  | Vehicle record consistency Are mileage, maintenance events and status updates consistent between the existing systems?
+ 32: Proposed scope |  | One fleet segment; service, maintenance and vehicle cost exports; 3–5 dashboards. |  |  |  | Two vehicle/service-event feeds; data completeness and repeatable non-production regression.
+ 33: Target business measures |  | O1 | Service-cost visibility Measure matched records, reporting effort and cost exceptions per vehicle. |  |  |  | O2 | Reliable fleet data Measure missing/duplicate events, mismatch rates and test coverage.
+ 34: Initial buying route |  | Local finance/operations owner; request introduction through Solutions+ |  |  |  | Local technology owner; former group leads only for referral
+ 35: Account-specific engagement |  | Local fleet operations / finance Seek an introduction through Solutions+ MD Nasir Al Nabhani; confirm the UAE budget owner. |  |  |  | Local IT / fleet service owner Use Vivvek Bajaj or Michael Castro as possible referrals after role verification; confirm local ...
+ 36: Shared decision path |  | Local fleet and finance owners must approve scope. Nasir Al Nabhani (Solutions+ MD) is a possible introduction route; Vivvek Ba... |  |  |  |  |  | Roles to confirm | Account plan / SAIF
+ 37: Commercial status |  | Hypothesis — no verified procurement requirement |  |  |  | Hypothesis — no verified procurement requirement
+ 39: 05  /  ACHALA STRENGTHS & NEAREST PUBLISHED DELIVERY EVIDENCE
+ 40: Opportunity | Official service |  | Closest published use case |  |  |  |  | Fit / limitation | Official URL
+ 41: 07-O1 | BI / data management |  | KIMS BI financial and operational reporting. |  |  |  |  | Transferable; validate domain fit | https://www.achalasolutions.com/healthcaresolutions
+ 42: 07-O2 | Telematics engineering / QE |  | German vehicle-to-backend TSSB and connected-platform tests. |  |  |  |  | Transferable; validate domain fit | https://www.achalasolutions.com/automotivesolutions
+ 43: Official service catalogue |  | Software application development, product engineering, BI and analytics, data management and quality engineering are listed by ... |  |  |  |  |  | Published capability | https://www.achalasolutions.com/whoweare
+ 44: Boundary |  | The proposed customer-specific solution is not an assertion that Achala previously delivered it. Do not claim product certifica... |  |  |  |  |  | Working rule | Official website / technical validation
+ 46: 06  /  STAKEHOLDER DIRECTORY & BUYING CENTRE
+ 47: SAIF ID | Name | Recorded designation |  |  |  |  | Status | LinkedIn / professional source | Contact from SAIF
+ 48: ST-01 | Vivvek Bajaj | CIO | Mentor | Digital Strategy | Business Enabler | Change Management | Digital Transformation | Solution Architecture | Gover... |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/bajaj-vivvek
+ 49: ST-02 | Michael Castro | Digital & IT Director |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/michael-castro-2b65872
+ 50: ST-03 | Sergey Sukhotin | Experienced IT Director |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/sergeysukhotin
+ 51: ST-04 | Joe Federer | CIO |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/joe-federer-72614b1
+ 52: ST-05 | Tim Toole | IT Applications Architect/Director |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/tim-toole-8b55673
+ 53: ST-06 | Son Nguyen | Sr. Director |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/son-nguyen-55532b1
+ 54: ST-07 | Victoria Seals | Director |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/victoria-seals-93171b27
+ 55: ST-08 | Piyush Upadhyay | Head of Cyber Security |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/piyush-upadhyay-30888b22
+ 56: O1 priority engagement |  | Local finance/operations owner; request introduction through Solutions+ — Local fleet operations / finance Seek an introduction... |  |  |  |  |  | Proposed buying role | Document B V4.0
+ 57: O2 priority engagement |  | Local technology owner; former group leads only for referral — Local IT / fleet service owner Use Vivvek Bajaj or Michael Castr... |  |  |  |  |  | Proposed buying role | Document B V4.0
+ 58: Approval & sponsorship |  | Local fleet and finance owners must approve scope. Nasir Al Nabhani (Solutions+ MD) is a possible introduction route; Vivvek Ba... |  |  |  |  |  | Validate authority | Document B V4.0
+ 59: Ownership correction |  | Local finance/operations and IT owners must be identified. Former Ayvens/global contacts are referral leads only. |  |  |  |  |  | Verified ownership; buyers unknown | https://leaseplanemirates.ae/about-us/
+ 61: 07  /  ACCOUNT PENETRATION, QUALIFICATION & COMMERCIAL CONVERSION
+ 62: Decision stage |  | 07-O1  |  Fleet service cost visibility |  |  |  | 07-O2  |  Vehicle data interface assurance
+ 63: Access & engage |  | Request a fleet operating review through Solutions+ or the UAE office; lead with maintenance spend visibility, not group transf... |  |  |  | Ask the local IT owner for a known vehicle-data issue; use the Ayvens alliance only if it can identify the local system owner.
+ 64: Discover & qualify |  | Select one fleet cohort and two or three authorised exports; confirm repair cost definitions, data owner, reporting baseline an... |  |  |  | Confirm actual feed formats, rights, event volume and incumbent responsibility. Scope one feed for the assessment and up to thr...
+ 65: Solution & prove |  | Bring a data engineer and BI lead. Demonstrate reconciled synthetic cost records, vehicle availability and exception drill-down. |  |  |  | Show a synthetic mileage/event test harness and missing or duplicate event checks; agree data and environment access.
+ 66: Negotiate & close |  | Quote a fixed-scope data model and agreed dashboard set; accept on reconciled totals and approved definitions. Separate any new... |  |  |  | Price by approved interface count and test acceptance; obtain local IT and fleet sign-off. Exclude hardware, licences and globa...
+ 67: Proceed or pause |  | Pause if the existing fleet reporting meets the need or data access is unavailable; do not assume savings. |  |  |  | Stop if the telematics vendor owns and resolves all issues, or if integration permissions cannot be obtained.
+ 68: Next action / owner |  | Request initial discussion; sales owner to confirm access, sponsor and urgency. |  |  |  | Request initial discussion; sales owner to confirm gap and current incumbent scope.
+ 69: Current status |  | Not contacted / not qualified |  |  |  | Not contacted / not qualified
+ 71: 08  /  COMMERCIAL SIZING & DELIVERY EFFORT — USD
+ 72: Engagement ID | Work package | Resource mix | Hours low | Hours high | Rate low | Rate high | Value low | Value high | Sizing basis / scope
+ 73: 07-O1-E | Fleet service cost visibility / Entry | BI analyst; lead | 100 | 160 | 20 | 24 | 2000 | 3840 | Assessment, baseline and agreed demonstration; One fleet segment; service, maintenance and vehicle cost exports; 3–5 dashboards.
+ 74: 07-O1-C | Fleet service cost visibility / Core | Data engineer; BI; QE | 480 | 800 | 20 | 24 | 9600 | 19200 | Bounded implementation and acceptance testing; One fleet segment; service, maintenance and vehicle cost exports; 3–5 dashboards.
+ 75: 07-O2-E | Vehicle data interface assurance / Entry | Integration specialist; QE | 160 | 240 | 22 | 26 | 3520 | 6240 | Assessment, baseline and agreed demonstration; Two vehicle/service-event feeds; data completeness and repeatable non-production...
+ 76: 07-O2-C | Vehicle data interface assurance / Core | Integration engineer; automation QE; lead | 1000 | 1500 | 22 | 26 | 22000 | 39000 | Bounded implementation and acceptance testing; Two vehicle/service-event feeds; data completeness and repeatable non-production...
+ 77: TOTAL |  |  |  |  |  |  | 37120 | 68280 | Both opportunities; separately billable scopes
+ 78: Entry fee credit / overlap |  |  |  |  |  |  | 0 | 0 | Editable adjustment if entry fees are credited toward implementation
+ 79: NET NON-OVERLAPPING POTENTIAL |  |  |  |  |  |  | 37120 | 68280 | Planning range, not forecast or qualified pipeline
+ 80: Pricing assumptions |  | Hourly rates are proposed blended offshore customer-facing billing rates. No approved Achala rate card or loaded cost has been ... |  |  |  |  |  | Planning input | Document A pricing framework; internal approval required
+ 81: Margin check |  | Do not quote until delivery validates hours, resource availability, fully loaded cost, utilisation, required margin, and any pa... |  |  |  |  |  | Pending internal data | Achala finance / delivery
+ 83: 09  /  REGIONAL REFERENCE-LED ACQUISITION
+ 84: Candidate peer |  | Massar Solutions |  |  |  | Al-Futtaim Vehicle Rentals
+ 85: Reusable delivery pattern |  | O1 | Massar Solutions | UAE Use a permissioned, anonymised vehicle-cost and availability reporting pattern for another fleet op... |  |  |  | O2 | Al-Futtaim Vehicle Rentals | UAE Replicate the interface test pack and vehicle-event quality checks for a qualified fleet ...
+ 86: Reference use |  | Only after successful delivery, measured acceptance and customer permission; qualify each peer independently. No account expans... |  |  |  |  |  | Conditional | Document B V4.0
+ 88: 10  /  WORKING ASSUMPTIONS & QUALITY REVIEW
+ 89: Scope |  | Two opportunity hypotheses, not confirmed demand. All deliverables limited to approved data, systems and scope. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 90: Customer access |  | Current designations and decision authority require confirmation. Original SAIF records may be stale. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 91: Commercial assumptions |  | Exact range = hours × blended hourly rate. Core work and entry work are separate only if not credited or overlapping. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 92: Capability |  | Only official Achala published credentials used. Cross-industry mapping is a sales hypothesis. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 93: Sales discipline |  | Proceed only with business sponsor, measurable gap, budget/approval route and suitable delivery scope. No calendar milestones i... |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 95: [SAIF ARCHIVE SECTION - 294 total rows; omitted]
+257: 12  /  COMMERCIAL DECISION REVIEW — PROPOSED REFINEMENT
+258: Added for management review after the initial submission. These are proposed commercial judgements, not a historical decision l...
+259: Opportunity |  | 07-O1  |  Fleet service cost visibility |  |  |  | 07-O2  |  Vehicle data interface assurance
+260: Evidence IDs |  | 07-E01 + 07-E02 | 07-CAP1 |  |  |  | 07-E01 + 07-E02 | 07-CAP2
+261: Selection rationale |  | Ownership transition and recorded fleet scale justify a discovery conversation on local cost and utilisation reporting; not evi... |  |  |  | A fleet of this scale makes vehicle/service-event consistency a plausible bounded integration assurance discussion.
+262: Counter-hypothesis |  | Current fleet reporting may already serve finance and operations. |  |  |  | Current telematics vendor may already resolve all event defects.
+263: Alternative not prioritised |  | Replace fleet-management platform |  |  |  | Replace telematics or fleet applications
+264: First access & buyer logic |  | Seek local finance/operations owner through a permitted Solutions+ referral. |  |  |  | Ask local technology owner about current interface responsibilities; former group contacts are referral-only.
+265: Gate before paid pursuit |  | Require one fleet segment, authorised exports, measurable reporting effort and funded owner. |  |  |  | Require two approved feeds, reproducible data gaps, interface permissions and technical sponsor.
+266: Capability / limit |  | KIMS BI financial and operational reporting. | Transferable; validate domain fit |  |  |  | German vehicle-to-backend TSSB and connected-platform tests. | Transferable; validate domain fit
+267: Decision / current status |  | Conditional pursuit; not contacted or qualified |  |  |  | Conditional pursuit; not contacted or qualified
+268: Owner / validation |  | Onsite Sales Consultant: access and commercial qualification; offshore CGO: technical fit and delivery capacity. |  |  |  | Onsite Sales Consultant: access and commercial qualification; offshore CGO: technical fit and delivery capacity.
+270: 13  /  PURSUIT PRIORITY — COMPLETE AFTER VALIDATION
+271: Score 1 (weak) to 5 (strong) only where there is evidence. Leave unknowns blank. Weighted percentage appears only when every cr...
+272: Criterion | Weight | O1 score | O2 score | Evidence / assessment note
+273: Strength of buying trigger | 0.2
+274: Achala delivery evidence | 0.2
+275: Decision-maker accessibility | 0.15
+276: Incumbent entry feasibility | 0.15
+277: Purchasing-cycle fit | 0.1
+278: Commercial value | 0.1
+279: Delivery feasibility | 0.05
+280: Reference-led value | 0.05
+281: Weighted priority |  | Not assessed | Not assessed
+283: 14  /  COMMERCIAL APPROVAL — EDITABLE NET ACHALA SCENARIO (USD)
+284: Planning ranges remain unchanged. Enter discount, actual loaded delivery cost and incremental delivery contingency only after f...
+285: Scenario | Low | High | Basis
+286: Net opportunity potential | 37120 | 68280 | Links to net non-overlapping commercial range above
+287: Partner discount (%) | 0 | 0 | Editable; 0% is a direct-sale scenario, not an agreed partner term
+288: Net Achala value | 37120 | 68280 | Net range less partner discount
+289: Loaded delivery cost |  |  | Enter approved total direct delivery cost for each matched scenario
+290: Delivery contingency |  |  | Enter incremental delivery cost allowance; not additional revenue
+291: Gross contribution | Pending | Pending | Only calculated after both cost assumptions are entered
+292: Gross contribution % | Pending | Pending | Contribution / net Achala value
+293: Minimum approved margin |  |  | Optional finance-approved threshold
+294: Commercial approval | Pending | Pending | Pending until inputs and threshold supplied; actual approval by Achala
+
+########## SHEET: 08 Mashreq Corporate ##########
+  1: 08  |  MASHREQ CORPORATE & INVESTMENT BANKING
+  2: ACHALA IT SOLUTIONS  /  STRATEGIC ACCOUNT WORKING THESIS  /  DOCUMENT B SUPPORT
+  3: UAE  •  Corporate banking  •  New logo  •  Working hypotheses; not an active pipeline or customer commitment
+  4: ACCOUNT POTENTIAL — LOW |  |  | ACCOUNT POTENTIAL — HIGH |  |  | OPPORTUNITIES |  | QUALIFICATION
+  5: 97680 |  |  | 174320 |  |  | 2 |  | Not validated
+  6: Read in sequence: thesis → evidence → opportunities → stakeholders → execution → sizing → original research. New decision revie...
+  8: 01  /  ACCOUNT THESIS & ENTERPRISE INTELLIGENCE
+  9: Account acquisition thesis |  | I would enter through Global Transaction Banking, where Mashreq already has mature corporate channels and a broad partner ecosy... |  |  |  |  |  | Proposed approach | Document B V4.0
+ 10: Company context |  | Corporate and Investment Banking Group At Mashreq, our aim is to innovate and distinguish our relationship banking approach, le... |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / A9
+ 11: Business & revenue model |  | Mashreqbank PSC is a leading UAE bank that makes money through interest income on retail and corporate lending, fees from trans... |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / A11
+ 12: Website / industry |  | www.mashreq.com  |  Corporate banking  |  Source employee count: 736 |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / row 7
+ 14: 02  /  STRATEGIC PRIORITIES & BUSINESS CHALLENGES
+ 15: SP-01 |  | Accelerate digital transformation and borderless banking
+Mashreq is prioritizing the expansion of its award‑winning digital pla... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A15
+ 16: SP-02 |  | Grow transaction banking and international corporate business
+The bank is focused on driving growth in transaction banking liab... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A17
+ 17: SP-03 |  | Leverage advanced analytics and generative AI for risk, efficiency, and customer trust
+Mashreq is deploying generative AI and a... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A19
+ 18: BC-01 |  | Operating in a volatile regional geopolitical and macroeconomic environment
+Mashreq’s management highlights that it is deliveri... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A22
+ 19: BC-02 |  | Intense competitive pressure in UAE banking and transaction services
+Mashreq operates in a highly competitive landscape where l... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A24
+ 20: BC-03 |  | Sustaining digital leadership and technology investment while managing complexity
+Mashreq’s annual report emphasizes its identi... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A26
+ 22: 03  /  EXTERNAL COMMERCIAL INTELLIGENCE & SOURCE REGISTER
+ 23: Evidence ID | Business signal |  |  |  |  |  |  | Evidence status | Source URL
+ 24: E01 | Corporate API marketplace launched May 2025 |  |  |  |  |  |  | Public evidence | https://www.mashreq.com/uae/news/2025/may/mashreq-unveils-api-marketplace/
+ 25: E02 | ISO 20022 updates for corporate H2H/API clients |  |  |  |  |  |  | Public evidence | https://www.uae.mashreqcmsapi.com/en/uae/neo/transparency/swift-iso20022/
+ 26: E03 | Traydstream expanded partnership |  |  |  |  |  |  | Public evidence | https://traydstream.com/news/traydstream-and-mashreq-expand-partnership-to-transform-trade-finance
+ 27: Interpretation boundary |  | External signals establish context, not procurement, outsourcing demand or available IT budget. Validate buyer, current program... |  |  |  |  |  | Working rule | Evidence checked November 2026
+ 29: 04  /  TWO COMMERCIAL OPPORTUNITIES — WORKING THESIS
+ 30: Opportunity ID |  | 08-O1  |  Corporate payment interface assurance |  |  |  | 08-O2  |  Trade-document exception workflow
+ 31: Business signal (prior plan) |  | Corporate API adoption Mashreq’s API marketplace and corporate H2H services support embedded payment and reporting workflows; I... |  |  |  | Trade technology investment Traydstream extended its partnership at Sibos 2026; CODIX documents its open-account trade relation...
+ 32: Discovery question |  | Interoperability at scale Which API or file-based flows still need regression and exception coverage following corporate messag... |  |  |  | Residual manual exceptions Do document handoffs or review queues outside partner scope still require duplicate checks, re-keyin...
+ 33: Proposed scope |  | Assess two API/H2H flows; core 6–10 authorised interfaces, regression and reconciliation evidence. |  |  |  | One document class at entry; core up to 3 document types and 2 handoffs outside incumbent scope.
+ 34: Target business measures |  | O1 | Payment interface reliability Measure regression coverage, failed-message handling and matched settlement reports. |  |  |  | O2 | Exception handling Measure extraction accuracy, review effort and traceability; retain human approval.
+ 35: Initial buying route |  | Devendra Kumar; Vivek Batra |  |  |  | Vivek Batra; trade operations owner
+ 36: Account-specific engagement |  | Devendra Kumar / Vivek Batra Channel product lead and GTB sponsor; seek Suresh Thota for architecture, Darshan MS for security ... |  |  |  | Vivek Batra / trade operations Ask GTB sponsor to nominate trade operations and product owners; use Lavanya Roopesh (SAIF) only...
+ 37: Shared decision path |  | Vivek Batra (Global Head, GTB) connects both opportunities. Devendra Kumar (channel products) is a business route; Suresh Thota... |  |  |  |  |  | Roles to confirm | Account plan / SAIF
+ 38: Commercial status |  | Hypothesis — no verified procurement requirement |  |  |  | Hypothesis — no verified procurement requirement
+ 40: 05  /  ACHALA STRENGTHS & NEAREST PUBLISHED DELIVERY EVIDENCE
+ 41: Opportunity | Official service |  | Closest published use case |  |  |  |  | Fit / limitation | Official URL
+ 42: 08-O1 | Quality engineering / finance systems |  | BMW SAP finance 100+ interfaces; connected-platform regression. |  |  |  |  | Transferable; validate domain fit | https://www.achalasolutions.com/automotivesolutions
+ 43: 08-O2 | OCR / software engineering |  | Indian-bank OCR loan disbursement; transferable document handling, not trade-specific. |  |  |  |  | Transferable; validate domain fit | https://www.achalasolutions.com/
+ 44: Official service catalogue |  | Software application development, product engineering, BI and analytics, data management and quality engineering are listed by ... |  |  |  |  |  | Published capability | https://www.achalasolutions.com/whoweare
+ 45: Boundary |  | The proposed customer-specific solution is not an assertion that Achala previously delivered it. Do not claim product certifica... |  |  |  |  |  | Working rule | Official website / technical validation
+ 47: 06  /  STAKEHOLDER DIRECTORY & BUYING CENTRE
+ 48: SAIF ID | Name | Recorded designation |  |  |  |  | Status | LinkedIn / professional source | Contact from SAIF
+ 49: ST-01 | Pranav Kulkarni | VP |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/pranav-kulkarni-2928b38
+ 50: ST-02 | Lavanya Roopesh | AVP |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/lavanya-roopesh-2b918523
+ 51: ST-03 | Darshan MS | Deputy CISO-Cyber Security |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/darshan-ms-59978b17
+ 52: ST-04 | Suresh Thota | Lead Enterprise Architect |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/suresh-thota-711060b
+ 53: ST-05 | Muhammad Ahsan | Enterprise Infrastructure Architect |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/muhammad-ahsan-091a5540
+ 54: ST-06 | Rana Khalifa | AVP Manager Security Architecture |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/rana-khalifa-21295733
+ 55: ST-07 | Fadi Kamel | Information Security Expert |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/fadi-kamel-51a058233
+ 56: O1 priority engagement |  | Devendra Kumar; Vivek Batra — Devendra Kumar / Vivek Batra Channel product lead and GTB sponsor; seek Suresh Thota for architec... |  |  |  |  |  | Proposed buying role | Document B V4.0
+ 57: O2 priority engagement |  | Vivek Batra; trade operations owner — Vivek Batra / trade operations Ask GTB sponsor to nominate trade operations and product o... |  |  |  |  |  | Proposed buying role | Document B V4.0
+ 58: Approval & sponsorship |  | Vivek Batra (Global Head, GTB) connects both opportunities. Devendra Kumar (channel products) is a business route; Suresh Thota... |  |  |  |  |  | Validate authority | Document B V4.0
+ 60: 07  /  ACCOUNT PENETRATION, QUALIFICATION & COMMERCIAL CONVERSION
+ 61: Decision stage |  | 08-O1  |  Corporate payment interface assurance |  |  |  | 08-O2  |  Trade-document exception workflow
+ 62: Access & engage |  | Use the API marketplace and messaging changes to request a channel-products discussion with Devendra; seek Vivek’s sponsorship ... |  |  |  | Approach Vivek through the trade-technology conversation; ask the Traydstream or CODIX account team about complementary work if...
+ 63: Discover & qualify |  | Ask for 2 representative flows and the current regression baseline. Identify gaps across 6–10 interfaces, release ownership, ba... |  |  |  | Map one document class and handoff; quantify review effort, exception categories and ownership. Confirm existing vendor boundar...
+ 64: Solution & prove |  | Bring QE architect and integration engineers. Demonstrate synthetic payment-file variations, API error handling and reconciled ... |  |  |  | Mobilise workflow, OCR and integration specialists; demonstrate synthetic document field extraction with a human-review queue a...
+ 65: Negotiate & close |  | Offer a milestone-based package by interface and scenario count. Seek vendor onboarding or approved incumbent subcontract; agre... |  |  |  | Sell a capped implementation by document types and interfaces. Obtain trade operations, IT and security acceptance before scope...
+ 66: Proceed or pause |  | No bank production access without approval; do not sell payment rail, SWIFT certification or blockchain implementation. Pause i... |  |  |  | Do not propose automated trade-compliance decisions or replacement of existing platforms. Pause without a verified residual gap...
+ 67: Next action / owner |  | Request initial discussion; sales owner to confirm access, sponsor and urgency. |  |  |  | Request initial discussion; sales owner to confirm gap and current incumbent scope.
+ 68: Current status |  | Not contacted / not qualified |  |  |  | Not contacted / not qualified
+ 70: 08  /  COMMERCIAL SIZING & DELIVERY EFFORT — USD
+ 71: Engagement ID | Work package | Resource mix | Hours low | Hours high | Rate low | Rate high | Value low | Value high | Sizing basis / scope
+ 72: 08-O1-E | Corporate payment interface assurance / Entry | Architect; QE lead | 240 | 360 | 24 | 28 | 5760 | 10080 | Assessment, baseline and agreed demonstration; Assess two API/H2H flows; core 6–10 authorised interfaces, regression and reconc...
+ 73: 08-O1-C | Corporate payment interface assurance / Core | Integration engineers; automation QE; lead | 2400 | 3600 | 24 | 28 | 57600 | 100800 | Bounded implementation and acceptance testing; Assess two API/H2H flows; core 6–10 authorised interfaces, regression and reconc...
+ 74: 08-O2-E | Trade-document exception workflow / Entry | Workflow engineer; lead | 160 | 240 | 22 | 26 | 3520 | 6240 | Assessment, baseline and agreed demonstration; One document class at entry; core up to 3 document types and 2 handoffs outside ...
+ 75: 08-O2-C | Trade-document exception workflow / Core | Workflow engineers; integration; QE | 1400 | 2200 | 22 | 26 | 30800 | 57200 | Bounded implementation and acceptance testing; One document class at entry; core up to 3 document types and 2 handoffs outside ...
+ 76: TOTAL |  |  |  |  |  |  | 97680 | 174320 | Both opportunities; separately billable scopes
+ 77: Entry fee credit / overlap |  |  |  |  |  |  | 0 | 0 | Editable adjustment if entry fees are credited toward implementation
+ 78: NET NON-OVERLAPPING POTENTIAL |  |  |  |  |  |  | 97680 | 174320 | Planning range, not forecast or qualified pipeline
+ 79: Pricing assumptions |  | Hourly rates are proposed blended offshore customer-facing billing rates. No approved Achala rate card or loaded cost has been ... |  |  |  |  |  | Planning input | Document A pricing framework; internal approval required
+ 80: Margin check |  | Do not quote until delivery validates hours, resource availability, fully loaded cost, utilisation, required margin, and any pa... |  |  |  |  |  | Pending internal data | Achala finance / delivery
+ 82: 09  /  REGIONAL REFERENCE-LED ACQUISITION
+ 83: Candidate peer |  | Emirates NBD |  |  |  | Commercial Bank of Dubai
+ 84: Reusable delivery pattern |  | O1 | Emirates NBD | UAE Package a reusable corporate API/H2H regression harness and scenario catalogue for a separate bank’s ch... |  |  |  | O2 | Commercial Bank of Dubai | UAE Reuse a generic document exception workflow and approved demonstration for a trade operatio...
+ 85: Reference use |  | Only after successful delivery, measured acceptance and customer permission; qualify each peer independently. No account expans... |  |  |  |  |  | Conditional | Document B V4.0
+ 87: 10  /  WORKING ASSUMPTIONS & QUALITY REVIEW
+ 88: Scope |  | Two opportunity hypotheses, not confirmed demand. All deliverables limited to approved data, systems and scope. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 89: Customer access |  | Current designations and decision authority require confirmation. Original SAIF records may be stale. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 90: Commercial assumptions |  | Exact range = hours × blended hourly rate. Core work and entry work are separate only if not credited or overlapping. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 91: Capability |  | Only official Achala published credentials used. Cross-industry mapping is a sales hypothesis. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 92: Sales discipline |  | Proceed only with business sponsor, measurable gap, budget/approval route and suitable delivery scope. No calendar milestones i... |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 94: [SAIF ARCHIVE SECTION - 296 total rows; omitted]
+259: 12  /  COMMERCIAL DECISION REVIEW — PROPOSED REFINEMENT
+260: Added for management review after the initial submission. These are proposed commercial judgements, not a historical decision l...
+261: Opportunity |  | 08-O1  |  Corporate payment interface assurance |  |  |  | 08-O2  |  Trade-document exception workflow
+262: Evidence IDs |  | 08-E01 + 08-E02 | 08-CAP1 |  |  |  | 08-E03 | 08-CAP2
+263: Selection rationale |  | API marketplace and messaging changes provide a concrete reason to discuss residual regression coverage, not payment-rail redev... |  |  |  | Expanded Traydstream partnership creates an opportunity to ask which document handoffs remain outside incumbent scope.
+264: Counter-hypothesis |  | Existing bank and supplier tests may already cover API/H2H exception paths. |  |  |  | Traydstream may already cover the proposed workflow; integration work may be unnecessary.
+265: Alternative not prioritised |  | Core banking / SWIFT certification / payment rail build |  |  |  | Replace trade platform or automate compliance decisions
+266: First access & buyer logic |  | Seek corporate technology and transaction banking owners; identify a specific interface release. |  |  |  | Engage transaction banking and trade operations; ask which exceptions remain outside partner ownership.
+267: Gate before paid pursuit |  | Require approved non-production flows, acceptance criteria, sponsor and residual test scope. |  |  |  | Require a funded residual document workflow, permitted data, manual review controls and buyer approval.
+268: Capability / limit |  | BMW SAP finance 100+ interfaces; connected-platform regression. | Transferable; validate domain fit |  |  |  | Indian-bank OCR loan disbursement; transferable document handling, not trade-specific. | Transferable; validate domain fit
+269: Decision / current status |  | Conditional pursuit; not contacted or qualified |  |  |  | Conditional pursuit; not contacted or qualified
+270: Owner / validation |  | Onsite Sales Consultant: access and commercial qualification; offshore CGO: technical fit and delivery capacity. |  |  |  | Onsite Sales Consultant: access and commercial qualification; offshore CGO: technical fit and delivery capacity.
+272: 13  /  PURSUIT PRIORITY — COMPLETE AFTER VALIDATION
+273: Score 1 (weak) to 5 (strong) only where there is evidence. Leave unknowns blank. Weighted percentage appears only when every cr...
+274: Criterion | Weight | O1 score | O2 score | Evidence / assessment note
+275: Strength of buying trigger | 0.2
+276: Achala delivery evidence | 0.2
+277: Decision-maker accessibility | 0.15
+278: Incumbent entry feasibility | 0.15
+279: Purchasing-cycle fit | 0.1
+280: Commercial value | 0.1
+281: Delivery feasibility | 0.05
+282: Reference-led value | 0.05
+283: Weighted priority |  | Not assessed | Not assessed
+285: 14  /  COMMERCIAL APPROVAL — EDITABLE NET ACHALA SCENARIO (USD)
+286: Planning ranges remain unchanged. Enter discount, actual loaded delivery cost and incremental delivery contingency only after f...
+287: Scenario | Low | High | Basis
+288: Net opportunity potential | 97680 | 174320 | Links to net non-overlapping commercial range above
+289: Partner discount (%) | 0 | 0 | Editable; 0% is a direct-sale scenario, not an agreed partner term
+290: Net Achala value | 97680 | 174320 | Net range less partner discount
+291: Loaded delivery cost |  |  | Enter approved total direct delivery cost for each matched scenario
+292: Delivery contingency |  |  | Enter incremental delivery cost allowance; not additional revenue
+293: Gross contribution | Pending | Pending | Only calculated after both cost assumptions are entered
+294: Gross contribution % | Pending | Pending | Contribution / net Achala value
+295: Minimum approved margin |  |  | Optional finance-approved threshold
+296: Commercial approval | Pending | Pending | Pending until inputs and threshold supplied; actual approval by Achala
+
+########## SHEET: 09 Telford Offshore ##########
+  1: 09  |  TELFORD OFFSHORE
+  2: ACHALA IT SOLUTIONS  /  STRATEGIC ACCOUNT WORKING THESIS  /  DOCUMENT B SUPPORT
+  3: UAE  •  Offshore energy services  •  New logo  •  Working hypotheses; not an active pipeline or customer commitment
+  4: ACCOUNT POTENTIAL — LOW |  |  | ACCOUNT POTENTIAL — HIGH |  |  | OPPORTUNITIES |  | QUALIFICATION
+  5: 25000 |  |  | 47340 |  |  | 2 |  | Not validated
+  6: Read in sequence: thesis → evidence → opportunities → stakeholders → execution → sizing → original research. New decision revie...
+  8: 01  /  ACCOUNT THESIS & ENTERPRISE INTELLIGENCE
+  9: Account acquisition thesis |  | I would seek a narrow shore-side reporting engagement with the finance or commercial team first. Telford’s asset-intensive char... |  |  |  |  |  | Proposed approach | Document B V4.0
+ 10: Company context |  | Telford Offshore is the world’s largest owner and operator of DP3 multi-purpose support vessels for the oil and gas industry. T... |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / A9
+ 11: Business & revenue model |  | Telford Offshore Holdings is a Dubai-headquartered offshore services company that makes money by chartering and operating its f... |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / A11
+ 12: Website / industry |  | www.telfordoffshore.com  |  Offshore energy services  |  Source employee count: 476 |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / row 7
+ 14: 02  /  STRATEGIC PRIORITIES & BUSINESS CHALLENGES
+ 15: SP-01 |  | Expand and optimize DP3 multi‑purpose support vessel fleet
+Grow and modernize its fleet of DP3 pipelay, accommodation, and offs... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A15
+ 16: SP-02 |  | Drive profitable growth and returns for bondholders
+Increase revenue and improve margins from offshore contracting activities t... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A17
+ 17: SP-03 |  | Provide integrated offshore solutions across drilling, production, and marine services
+Strengthen its role as a full‑service of... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A19
+ 18: BC-01 |  | Capital structure pressure and bondholder expectations
+Telford Offshore, as a highly capital-intensive owner of DP3 multi‑purpo... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A22
+ 19: BC-02 |  | Exposure to offshore energy market cyclicality
+Demand for offshore support vessels is closely tied to offshore oil, gas, and in... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A24
+ 20: BC-03 |  | Need to adapt fleet to new technology and sustainability requirements
+Industry trends toward battery‑hybrid, dual‑fuel propulsi... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A26
+ 22: 03  /  EXTERNAL COMMERCIAL INTELLIGENCE & SOURCE REGISTER
+ 23: Evidence ID | Business signal |  |  |  |  |  |  | Evidence status | Source URL
+ 24: E01 | Q2 revenue $52M, H1 $93M; vessel utilisation varies |  |  |  |  |  |  | Public evidence | https://www.rivieramm.com/news-content-hub/telford-offshore-says-strategy-delivering-satisfactory-returns-89473
+ 25: E02 | Olav Andreas Sissener appointed CFO 1 March 2026 |  |  |  |  |  |  | Public evidence | https://telfordoffshore.com/news-events/telford-offshore-changes-to-executive-management-team/
+ 26: E03 | Q3 transitional utilisation and revised guidance |  |  |  |  |  |  | Public evidence | https://www.rivieramm.com/news-content-hub/telford-offshore-revises-full-year-editda-guidance-90362
+ 27: Interpretation boundary |  | External signals establish context, not procurement, outsourcing demand or available IT budget. Validate buyer, current program... |  |  |  |  |  | Working rule | Evidence checked November 2026
+ 29: 04  /  TWO COMMERCIAL OPPORTUNITIES — WORKING THESIS
+ 30: Opportunity ID |  | 09-O1  |  Charter & utilisation reporting |  |  |  | 09-O2  |  Commercial document workflow
+ 31: Business signal (prior plan) |  | Contract portfolio & financial discipline More than $100M in new contracts/extensions announced Dec 2025; Q2 2026 revenue rose ... |  |  |  | Fleet and contract workload New charter awards and extensions increase commercial coordination; Telford reports scheduled maint...
+ 32: Discovery question |  | Charter performance Can finance reconcile hire days, contract terms and project costs with one approved reporting model? |  |  |  | Administrative bottlenecks Do contract variations, supplier invoices or supporting documents require repeat checking or manual ...
+ 33: Proposed scope |  | One selected fleet; charter-day, off-hire and cost extracts; one finance reporting model. |  |  |  | One shore-side review process; two document types; extraction and human approval.
+ 34: Target business measures |  | O1 | Charter performance view Measure reconciliation variance and manual reporting effort. |  |  |  | O2 | Faster document review Measure review time, exceptions and approval traceability.
+ 35: Initial buying route |  | Olav Andreas Sissener; Ben Isles |  |  |  | Ben Isles; Mark Harvey
+ 36: Account-specific engagement |  | Olav Andreas Sissener / Ben Isles CFO and CCO; involve Mark Harvey for off-hire and utilisation definitions. |  |  |  | Ben Isles / Mark Harvey Commercial and operations owners; CFO to validate financial controls. Confirm shore-side IT owner.
+ 37: Shared decision path |  | Robert Duncan (CEO) is the escalation sponsor. Mark Harvey (COO) and Ben Isles (CCO) validate operational definitions; Olav And... |  |  |  |  |  | Roles to confirm | Account plan / SAIF
+ 38: Commercial status |  | Hypothesis — no verified procurement requirement |  |  |  | Hypothesis — no verified procurement requirement
+ 40: 05  /  ACHALA STRENGTHS & NEAREST PUBLISHED DELIVERY EVIDENCE
+ 41: Opportunity | Official service |  | Closest published use case |  |  |  |  | Fit / limitation | Official URL
+ 42: 09-O1 | BI / data management |  | KIMS operational and financial analytics. |  |  |  |  | Transferable; validate domain fit | https://www.achalasolutions.com/healthcaresolutions
+ 43: 09-O2 | OCR / workflow automation |  | Indian-bank OCR document analysis; transferable administrative workflow. |  |  |  |  | Transferable; validate domain fit | https://www.achalasolutions.com/
+ 44: Official service catalogue |  | Software application development, product engineering, BI and analytics, data management and quality engineering are listed by ... |  |  |  |  |  | Published capability | https://www.achalasolutions.com/whoweare
+ 45: Boundary |  | The proposed customer-specific solution is not an assertion that Achala previously delivered it. Do not claim product certifica... |  |  |  |  |  | Working rule | Official website / technical validation
+ 47: 06  /  STAKEHOLDER DIRECTORY & BUYING CENTRE
+ 48: SAIF ID | Name | Recorded designation |  |  |  |  | Status | LinkedIn / professional source | Contact from SAIF
+ 49: ST-01 | Robert Duncan | Chief Executive Officer |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/robert-duncan-a773779
+ 50: ST-02 | Mark Harvey | Chief Operations Officer |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/mark-harvey-561056b
+ 51: ST-03 | Ben Isles | Chief Commercial Officer |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/ben-isles-3202261b
+ 52: ST-04 | Steve Assiter | Chief Financial Officer |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/steve-assiter-8b079116
+ 53: ST-05 | Seyran Dadashov | Chief Officer SDPO |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/seyran-dadashov-28a4ab1b6
+ 54: ST-06 | Rafal Pietrzakowski | Chief Officer SDPO, DP3 ACCOMMODATION, DRILLSHIP, TWIC, Safe Gulf, HLO, HERTL, B1 OCS |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/rafalpietrzakowski
+ 55: ST-07 | Roman Gorb | Chief Officer / SDPO |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/roman-gorb-312b8188
+ 56: ST-08 | Dawid Baginski | Chief Officer / SDPO |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/dawid-baginski-a114bb42
+ 57: ST-09 | Wojciech Baginski | Master Mariner/Chief Officer SDPO |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/wojciech-baginski-54a00282
+ 58: ST-10 | AMIT TAWAR | CHIEF OFFICER |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/amit-tawar-018b9240
+ 59: O1 priority engagement |  | Olav Andreas Sissener; Ben Isles — Olav Andreas Sissener / Ben Isles CFO and CCO; involve Mark Harvey for off-hire and utilisat... |  |  |  |  |  | Proposed buying role | Document B V4.0
+ 60: O2 priority engagement |  | Ben Isles; Mark Harvey — Ben Isles / Mark Harvey Commercial and operations owners; CFO to validate financial controls. Confirm ... |  |  |  |  |  | Proposed buying role | Document B V4.0
+ 61: Approval & sponsorship |  | Robert Duncan (CEO) is the escalation sponsor. Mark Harvey (COO) and Ben Isles (CCO) validate operational definitions; Olav And... |  |  |  |  |  | Validate authority | Document B V4.0
+ 62: Leadership correction |  | Olav Andreas Sissener appointed CFO effective 1 March 2026; retain prior source names in archive only. |  |  |  |  |  | Verified announcement | https://telfordoffshore.com/news-events/telford-offshore-changes-to-executive-management-team/
+ 64: 07  /  ACCOUNT PENETRATION, QUALIFICATION & COMMERCIAL CONVERSION
+ 65: Decision stage |  | 09-O1  |  Charter & utilisation reporting |  |  |  | 09-O2  |  Commercial document workflow
+ 66: Access & engage |  | Approach Olav and Ben with a narrow charter reporting question. Ask whether project profitability or utilisation reporting is a... |  |  |  | Ask Ben and Mark about one recurring contract or invoice handoff; use the shore-side finance route if commercial access is limi...
+ 67: Discover & qualify |  | Select one fleet/reporting cohort and approved contract and financial extracts. Agree hire-day and cost definitions and current... |  |  |  | Review an approved sample of one document type, current routing and exceptions. Confirm document ownership and that the require...
+ 68: Solution & prove |  | Bring BI lead; demonstrate a sample reconciled charter-day and cost dashboard using synthetic data. |  |  |  | Demonstrate synthetic field extraction, manual review and an approval audit trail. Bring workflow engineer and QE support.
+ 69: Negotiate & close |  | Quote a capped reporting model and agreed dashboard count; secure finance acceptance of reconciled figures and commercial sign-... |  |  |  | Quote by document type and approved interface; agree extraction thresholds and human review rules; secure PO after owner accept...
+ 70: Proceed or pause |  | Pause if the ERP/reporting tool already covers the gap; exclude forecasting guarantees and direct access to vessel systems. |  |  |  | Do not touch vessel control, dynamic positioning, safety, maintenance certification or class approvals. Pause if no owner or ju...
+ 71: Next action / owner |  | Request initial discussion; sales owner to confirm access, sponsor and urgency. |  |  |  | Request initial discussion; sales owner to confirm gap and current incumbent scope.
+ 72: Current status |  | Not contacted / not qualified |  |  |  | Not contacted / not qualified
+ 74: 08  /  COMMERCIAL SIZING & DELIVERY EFFORT — USD
+ 75: Engagement ID | Work package | Resource mix | Hours low | Hours high | Rate low | Rate high | Value low | Value high | Sizing basis / scope
+ 76: 09-O1-E | Charter & utilisation reporting / Entry | BI analyst; finance review | 80 | 120 | 20 | 24 | 1600 | 2880 | Assessment, baseline and agreed demonstration; One selected fleet; charter-day, off-hire and cost extracts; one finance reporti...
+ 77: 09-O1-C | Charter & utilisation reporting / Core | Data engineer; BI; QE | 400 | 650 | 20 | 24 | 8000 | 15600 | Bounded implementation and acceptance testing; One selected fleet; charter-day, off-hire and cost extracts; one finance reporti...
+ 78: 09-O2-E | Commercial document workflow / Entry | Workflow engineer; lead | 100 | 160 | 22 | 26 | 2200 | 4160 | Assessment, baseline and agreed demonstration; One shore-side review process; two document types; extraction and human approval.
+ 79: 09-O2-C | Commercial document workflow / Core | Workflow engineer; QE; analyst | 600 | 950 | 22 | 26 | 13200 | 24700 | Bounded implementation and acceptance testing; One shore-side review process; two document types; extraction and human approval.
+ 80: TOTAL |  |  |  |  |  |  | 25000 | 47340 | Both opportunities; separately billable scopes
+ 81: Entry fee credit / overlap |  |  |  |  |  |  | 0 | 0 | Editable adjustment if entry fees are credited toward implementation
+ 82: NET NON-OVERLAPPING POTENTIAL |  |  |  |  |  |  | 25000 | 47340 | Planning range, not forecast or qualified pipeline
+ 83: Pricing assumptions |  | Hourly rates are proposed blended offshore customer-facing billing rates. No approved Achala rate card or loaded cost has been ... |  |  |  |  |  | Planning input | Document A pricing framework; internal approval required
+ 84: Margin check |  | Do not quote until delivery validates hours, resource availability, fully loaded cost, utilisation, required margin, and any pa... |  |  |  |  |  | Pending internal data | Achala finance / delivery
+ 86: 09  /  REGIONAL REFERENCE-LED ACQUISITION
+ 87: Candidate peer |  | Gulf Marine Services |  |  |  | ZMI Holdings
+ 88: Reusable delivery pattern |  | O1 | Gulf Marine Services | UAE Reuse a charter-day and project reporting template for a separately qualified offshore services... |  |  |  | O2 | ZMI Holdings | UAE Reuse an anonymised contract/invoice intake workflow for a comparable offshore operator, subject to per...
+ 89: Reference use |  | Only after successful delivery, measured acceptance and customer permission; qualify each peer independently. No account expans... |  |  |  |  |  | Conditional | Document B V4.0
+ 91: 10  /  WORKING ASSUMPTIONS & QUALITY REVIEW
+ 92: Scope |  | Two opportunity hypotheses, not confirmed demand. All deliverables limited to approved data, systems and scope. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 93: Customer access |  | Current designations and decision authority require confirmation. Original SAIF records may be stale. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 94: Commercial assumptions |  | Exact range = hours × blended hourly rate. Core work and entry work are separate only if not credited or overlapping. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 95: Capability |  | Only official Achala published credentials used. Cross-industry mapping is a sales hypothesis. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 96: Sales discipline |  | Proceed only with business sponsor, measurable gap, budget/approval route and suitable delivery scope. No calendar milestones i... |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 98: [SAIF ARCHIVE SECTION - 296 total rows; omitted]
+259: 12  /  COMMERCIAL DECISION REVIEW — PROPOSED REFINEMENT
+260: Added for management review after the initial submission. These are proposed commercial judgements, not a historical decision l...
+261: Opportunity |  | 09-O1  |  Charter & utilisation reporting |  |  |  | 09-O2  |  Commercial document workflow
+262: Evidence IDs |  | 09-E01 + 09-E02 + 09-E03 | 09-CAP1 |  |  |  | 09-E02 + 09-E03 | 09-CAP2
+263: Selection rationale |  | Utilisation changes and finance leadership provide a reason to discuss charter-day and project-cost visibility; shore-side repo... |  |  |  | Operational transition is a context for checking administrative document bottlenecks, not evidence that such a backlog exists.
+264: Counter-hypothesis |  | Current ERP/BI reporting may already reconcile hire days and costs. |  |  |  | Existing shore-side workflow may already meet the need.
+265: Alternative not prioritised |  | Vessel control or guaranteed forecasting |  |  |  | Safety systems, dynamic positioning or maintenance certification
+266: First access & buyer logic |  | Start with CFO and commercial finance to establish one approved reporting baseline. |  |  |  | Ask commercial/operations leadership for one shore-side process owner and sample document types.
+267: Gate before paid pursuit |  | Require one fleet scope, authorised finance extracts, agreed charter rules and a demonstrable manual gap. |  |  |  | Require measurable rework, authorised non-sensitive documents and human approval; exclude vessel systems.
+268: Capability / limit |  | KIMS operational and financial analytics. | Transferable; validate domain fit |  |  |  | Indian-bank OCR document analysis; transferable administrative workflow. | Transferable; validate domain fit
+269: Decision / current status |  | Conditional pursuit; not contacted or qualified |  |  |  | Conditional pursuit; not contacted or qualified
+270: Owner / validation |  | Onsite Sales Consultant: access and commercial qualification; offshore CGO: technical fit and delivery capacity. |  |  |  | Onsite Sales Consultant: access and commercial qualification; offshore CGO: technical fit and delivery capacity.
+272: 13  /  PURSUIT PRIORITY — COMPLETE AFTER VALIDATION
+273: Score 1 (weak) to 5 (strong) only where there is evidence. Leave unknowns blank. Weighted percentage appears only when every cr...
+274: Criterion | Weight | O1 score | O2 score | Evidence / assessment note
+275: Strength of buying trigger | 0.2
+276: Achala delivery evidence | 0.2
+277: Decision-maker accessibility | 0.15
+278: Incumbent entry feasibility | 0.15
+279: Purchasing-cycle fit | 0.1
+280: Commercial value | 0.1
+281: Delivery feasibility | 0.05
+282: Reference-led value | 0.05
+283: Weighted priority |  | Not assessed | Not assessed
+285: 14  /  COMMERCIAL APPROVAL — EDITABLE NET ACHALA SCENARIO (USD)
+286: Planning ranges remain unchanged. Enter discount, actual loaded delivery cost and incremental delivery contingency only after f...
+287: Scenario | Low | High | Basis
+288: Net opportunity potential | 25000 | 47340 | Links to net non-overlapping commercial range above
+289: Partner discount (%) | 0 | 0 | Editable; 0% is a direct-sale scenario, not an agreed partner term
+290: Net Achala value | 25000 | 47340 | Net range less partner discount
+291: Loaded delivery cost |  |  | Enter approved total direct delivery cost for each matched scenario
+292: Delivery contingency |  |  | Enter incremental delivery cost allowance; not additional revenue
+293: Gross contribution | Pending | Pending | Only calculated after both cost assumptions are entered
+294: Gross contribution % | Pending | Pending | Contribution / net Achala value
+295: Minimum approved margin |  |  | Optional finance-approved threshold
+296: Commercial approval | Pending | Pending | Pending until inputs and threshold supplied; actual approval by Achala
+
+########## SHEET: 10 Banke International ##########
+  1: 10  |  BANKE INTERNATIONAL PROPERTIES
+  2: ACHALA IT SOLUTIONS  /  STRATEGIC ACCOUNT WORKING THESIS  /  DOCUMENT B SUPPORT
+  3: UAE  •  Real estate brokerage  •  New logo  •  Working hypotheses; not an active pipeline or customer commitment
+  4: ACCOUNT POTENTIAL — LOW |  |  | ACCOUNT POTENTIAL — HIGH |  |  | OPPORTUNITIES |  | QUALIFICATION
+  5: 12640 |  |  | 25720 |  |  | 2 |  | Not validated
+  6: Read in sequence: thesis → evidence → opportunities → stakeholders → execution → sizing → original research. New decision revie...
+  8: 01  /  ACCOUNT THESIS & ENTERPRISE INTELLIGENCE
+  9: Account acquisition thesis |  | I would approach Banke with small, commercially measurable improvements to its existing brokerage and portal operations, not a ... |  |  |  |  |  | Proposed approach | Document B V4.0
+ 10: Company context |  | A full-service real estate brokerage firm, Banke International Properties specializes in the sale, lease, and management of res... |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / A9
+ 11: Business & revenue model |  | Banke International Properties is a Dubai-headquartered real estate advisory and distribution firm that earns revenue through b... |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / A11
+ 12: Website / industry |  | www.banke.ae  |  Real estate brokerage  |  Source employee count: 504 |  |  |  |  |  | Original SAIF | SAIF_Masterfinal.xlsx / row 7
+ 14: 02  /  STRATEGIC PRIORITIES & BUSINESS CHALLENGES
+ 15: SP-01 |  | Expand as a preferred global real estate advisory platform
+Banke International Properties is focused on building a scalable, hi... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A15
+ 16: SP-02 |  | Grow and manage large-scale developer inventory alliances
+The company is prioritizing structured alliances with developers to m... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A17
+ 17: SP-03 |  | Enhance market intelligence and investor education in UAE real estate
+Banke International Properties is investing in thought le... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A19
+ 18: BC-01 |  | Managing rapid cross-market expansion and partnership execution
+Banke International Properties is aggressively expanding its po... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A22
+ 19: BC-02 |  | Sustaining differentiated demand generation in crowded real estate markets
+Operating as a channel partner and advisory firm in ... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A24
+ 20: BC-03 |  | Attracting, retaining, and scaling high-performing agent workforce
+The firm’s model relies heavily on real estate agents earnin... |  |  |  |  |  | SAIF research; validate | SAIF_Masterfinal.xlsx / A26
+ 22: 03  /  EXTERNAL COMMERCIAL INTELLIGENCE & SOURCE REGISTER
+ 23: Evidence ID | Business signal |  |  |  |  |  |  | Evidence status | Source URL
+ 24: E01 | Banke Capital secured Samana Business Hub master agency, May 2026; separate affiliate |  |  |  |  |  |  | Public evidence | https://gulfnews.com/amp/story/business%2Fcorporate-news%2Fbanke-capital-and-samana-developers-join-hands-for-samana-business-h...
+ 25: Interpretation boundary |  | External signals establish context, not procurement, outsourcing demand or available IT budget. Validate buyer, current program... |  |  |  |  |  | Working rule | Evidence checked November 2026
+ 27: 04  /  TWO COMMERCIAL OPPORTUNITIES — WORKING THESIS
+ 28: Opportunity ID |  | 10-O1  |  Lead-to-agent response visibility |  |  |  | 10-O2  |  Developer inventory reporting
+ 29: Business signal (prior plan) |  | Brokerage distribution growth Existing Banke Portal and a multi-market brokerage network support investor enquiries; Banke Capi... |  |  |  | Developer distribution mandate Gulf News reports Banke Capital’s exclusive Samana Business Hub agency mandate; Banke’s portal i...
+ 30: Discovery question |  | Lead follow-through Can marketing and sales teams identify unassigned or ageing enquiries and measure response by channel? |  |  |  | Inventory consistency Is project availability, reservation and sales status consistently reflected across authorised broker and...
+ 31: Proposed scope |  | One Dubai team and one authorised lead export; lead ageing and response dashboard. |  |  |  | One authorised project; up to two feeds; inventory-status checks and exception reporting.
+ 32: Target business measures |  | O1 | Lead response visibility Measure assignment completeness, response time and unresolved leads. |  |  |  | O2 | Inventory status control Measure status differences, stale records and manual reconciliation time.
+ 33: Initial buying route |  | Natasha Chandnani; Aditi Jhunjhunwala |  |  |  | Porush Jhunjhunwala; Aditi Jhunjhunwala
+ 34: Account-specific engagement |  | Natasha Chandnani / Aditi Marketing lead from SAIF and confirmed Operations Head; ask Porush to nominate the Dubai sales owner. |  |  |  | Porush / Aditi Jhunjhunwala Founder and Operations Head; request the Banke Capital project owner if that affiliate owns the dat...
+ 35: Shared decision path |  | Porush Jhunjhunwala (Founder & CEO) provides executive access; Aditi Jhunjhunwala (Operations) validates workflow and budget. N... |  |  |  |  |  | Roles to confirm | Account plan / SAIF
+ 36: Commercial status |  | Hypothesis — no verified procurement requirement |  |  |  | Hypothesis — no verified procurement requirement
+ 38: 05  /  ACHALA STRENGTHS & NEAREST PUBLISHED DELIVERY EVIDENCE
+ 39: Opportunity | Official service |  | Closest published use case |  |  |  |  | Fit / limitation | Official URL
+ 40: 10-O1 | BI / data management |  | KIMS operational dashboards; transferable reporting. |  |  |  |  | Transferable; validate domain fit | https://www.achalasolutions.com/healthcaresolutions
+ 41: 10-O2 | Software product engineering / BI |  | KIMS operational analytics plus published software product engineering capability; no property SaaS credential assumed. |  |  |  |  | Transferable; validate domain fit | https://www.achalasolutions.com/healthcaresolutions
+ 42: Official service catalogue |  | Software application development, product engineering, BI and analytics, data management and quality engineering are listed by ... |  |  |  |  |  | Published capability | https://www.achalasolutions.com/whoweare
+ 43: Capability correction |  | Removed unverified real estate SaaS case; use KIMS BI evidence and Achala’s published product engineering services only. |  |  |  |  |  | Surgical QA change | https://www.achalasolutions.com/whoweare
+ 44: Boundary |  | The proposed customer-specific solution is not an assertion that Achala previously delivered it. Do not claim product certifica... |  |  |  |  |  | Working rule | Official website / technical validation
+ 46: 06  /  STAKEHOLDER DIRECTORY & BUYING CENTRE
+ 47: SAIF ID | Name | Recorded designation |  |  |  |  | Status | LinkedIn / professional source | Contact from SAIF
+ 48: ST-01 | Porush Jhunjhunwala | Founder & CEO |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/porush-jhunjhunwala
+ 49: ST-02 | Natasha Chandnani | Head of Marketing | Brand, Communication Strategy, Digital Transformation & Growth Marketing |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/natashachandnaniuae
+ 50: ST-03 | Aditi Jhunjhunwala | Head of Operations at Banke International Properties LLC | HR and Talent Acquisition |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/aditi-jhunjhunwala-45b91125
+ 51: ST-04 | Owen Moores | Sales Director |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/owen-moores
+ 52: ST-05 | Shoeb Hafeez | Head of Commercial Real estate| Specialist Commercial Realtor |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/shoeb-hafeez-5b534b99
+ 53: ST-06 | Michael Thomas Evers | UK Property Market Leader | Sales & Investment Director | Growth Strategist |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/michael-thomas-evers-a98b01210
+ 54: ST-07 | kaushal pareek | Territory Head at Banke International Properties with expertise in real estate. |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/kaushal-pareek-88aba81bb
+ 55: ST-08 | Payal Sethi Monteiro | Real Estate & Property Management Specialist |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/payal-sethi-monteiro-b2923611
+ 56: ST-09 | Aditi Jhunjhunwala | HEAD OF OPERATIONS |  |  |  |  | Reconfirm role | https://www.linkedin.com/in/aditi-jhunjhunwala-3b7824314
+ 57: O1 priority engagement |  | Natasha Chandnani; Aditi Jhunjhunwala — Natasha Chandnani / Aditi Marketing lead from SAIF and confirmed Operations Head; ask P... |  |  |  |  |  | Proposed buying role | Document B V4.0
+ 58: O2 priority engagement |  | Porush Jhunjhunwala; Aditi Jhunjhunwala — Porush / Aditi Jhunjhunwala Founder and Operations Head; request the Banke Capital pr... |  |  |  |  |  | Proposed buying role | Document B V4.0
+ 59: Approval & sponsorship |  | Porush Jhunjhunwala (Founder & CEO) provides executive access; Aditi Jhunjhunwala (Operations) validates workflow and budget. N... |  |  |  |  |  | Validate authority | Document B V4.0
+ 61: 07  /  ACCOUNT PENETRATION, QUALIFICATION & COMMERCIAL CONVERSION
+ 62: Decision stage |  | 10-O1  |  Lead-to-agent response visibility |  |  |  | 10-O2  |  Developer inventory reporting
+ 63: Access & engage |  | Request a short meeting with Aditi and Natasha; focus on one team’s enquiry follow-through and operational visibility. |  |  |  | Use the developer-distribution context to engage Porush and Aditi; confirm whether Banke International or Banke Capital owns th...
+ 64: Discover & qualify |  | Ask for an anonymised export and agreed definition of assigned, contacted and qualified leads. Verify existing CRM reports and ... |  |  |  | Map one project and two authorised exports; validate status definitions, sharing permissions and refresh needs. No scraping or ...
+ 65: Solution & prove |  | Show a sample dashboard from synthetic leads; measure ageing and channel response. Bring a BI developer only after data access ... |  |  |  | Demonstrate a synthetic unit-level status comparison and exception report; agree sample acceptance with the project owner.
+ 66: Negotiate & close |  | Offer a small fixed-price dashboard sprint with a capped data source and report count; seek founder or delegated approval. |  |  |  | Quote by project, feed count and refresh frequency. Secure a PO from the actual buyer with a capped scope and data owner sign-off.
+ 67: Proceed or pause |  | If native CRM reports already meet the need, do not sell duplicate analytics; stop if there is no data owner or clear benefit. |  |  |  | Pause if the portal already synchronises inventory or developer data cannot be shared. Exclude CRM migration, payment handling ...
+ 68: Next action / owner |  | Request initial discussion; sales owner to confirm access, sponsor and urgency. |  |  |  | Request initial discussion; sales owner to confirm gap and current incumbent scope.
+ 69: Current status |  | Not contacted / not qualified |  |  |  | Not contacted / not qualified
+ 71: 08  /  COMMERCIAL SIZING & DELIVERY EFFORT — USD
+ 72: Engagement ID | Work package | Resource mix | Hours low | Hours high | Rate low | Rate high | Value low | Value high | Sizing basis / scope
+ 73: 10-O1-E | Lead-to-agent response visibility / Entry | BI analyst; lead review | 40 | 60 | 18 | 22 | 720 | 1320 | Assessment, baseline and agreed demonstration; One Dubai team and one authorised lead export; lead ageing and response dashboard.
+ 74: 10-O1-C | Lead-to-agent response visibility / Core | BI developer; fractional data/QE | 240 | 400 | 18 | 22 | 4320 | 8800 | Bounded implementation and acceptance testing; One Dubai team and one authorised lead export; lead ageing and response dashboard.
+ 75: 10-O2-E | Developer inventory reporting / Entry | Data analyst; integration lead | 60 | 100 | 20 | 24 | 1200 | 2400 | Assessment, baseline and agreed demonstration; One authorised project; up to two feeds; inventory-status checks and exception r...
+ 76: 10-O2-C | Developer inventory reporting / Core | Data engineer; BI; QE | 320 | 550 | 20 | 24 | 6400 | 13200 | Bounded implementation and acceptance testing; One authorised project; up to two feeds; inventory-status checks and exception r...
+ 77: TOTAL |  |  |  |  |  |  | 12640 | 25720 | Both opportunities; separately billable scopes
+ 78: Entry fee credit / overlap |  |  |  |  |  |  | 0 | 0 | Editable adjustment if entry fees are credited toward implementation
+ 79: NET NON-OVERLAPPING POTENTIAL |  |  |  |  |  |  | 12640 | 25720 | Planning range, not forecast or qualified pipeline
+ 80: Pricing assumptions |  | Hourly rates are proposed blended offshore customer-facing billing rates. No approved Achala rate card or loaded cost has been ... |  |  |  |  |  | Planning input | Document A pricing framework; internal approval required
+ 81: Margin check |  | Do not quote until delivery validates hours, resource availability, fully loaded cost, utilisation, required margin, and any pa... |  |  |  |  |  | Pending internal data | Achala finance / delivery
+ 83: 09  /  REGIONAL REFERENCE-LED ACQUISITION
+ 84: Candidate peer |  | Betterhomes |  |  |  | fäm Properties
+ 85: Reusable delivery pattern |  | O1 | Betterhomes | UAE Package a lead-response dashboard pattern and measurement checklist for a new brokerage prospect. |  |  |  | O2 | fäm Properties | UAE Reuse a permissioned, generic developer-inventory reporting pattern for a separately qualified broker...
+ 86: Reference use |  | Only after successful delivery, measured acceptance and customer permission; qualify each peer independently. No account expans... |  |  |  |  |  | Conditional | Document B V4.0
+ 88: 10  /  WORKING ASSUMPTIONS & QUALITY REVIEW
+ 89: Scope |  | Two opportunity hypotheses, not confirmed demand. All deliverables limited to approved data, systems and scope. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 90: Customer access |  | Current designations and decision authority require confirmation. Original SAIF records may be stale. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 91: Commercial assumptions |  | Exact range = hours × blended hourly rate. Core work and entry work are separate only if not credited or overlapping. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 92: Capability |  | Only official Achala published credentials used. Cross-industry mapping is a sales hypothesis. |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 93: Sales discipline |  | Proceed only with business sponsor, measurable gap, budget/approval route and suitable delivery scope. No calendar milestones i... |  |  |  |  |  | Check at discovery | Quality pass / V4.0
+ 95: [SAIF ARCHIVE SECTION - 300 total rows; omitted]
+263: 12  /  COMMERCIAL DECISION REVIEW — PROPOSED REFINEMENT
+264: Added for management review after the initial submission. These are proposed commercial judgements, not a historical decision l...
+265: Opportunity |  | 10-O1  |  Lead-to-agent response visibility |  |  |  | 10-O2  |  Developer inventory reporting
+266: Evidence IDs |  | 10-E01 | 10-CAP1 |  |  |  | 10-E01 | 10-CAP2
+267: Selection rationale |  | The master-agency announcement concerns a separate affiliate; it suggests asking about lead handling but does not establish dem... |  |  |  | Developer-broker coordination provides a reason to test inventory-status consistency, only if the relevant entity owns the work...
+268: Counter-hypothesis |  | Native CRM reporting may already handle lead ageing; affiliate data may be unavailable. |  |  |  | Developer portal or CRM may already synchronise availability; no sharing permission may exist.
+269: Alternative not prioritised |  | CRM replacement / enterprise transformation |  |  |  | CRM migration, payments or marketing execution
+270: First access & buyer logic |  | Ask local marketing and sales owners to confirm entity, CRM scope and a single team. |  |  |  | Seek leadership introduction to project/inventory owner; confirm the contracting entity.
+271: Gate before paid pursuit |  | Require authorised lead export, clear response baseline, data owner and a funded benefit. |  |  |  | Require one authorised project, approved feeds, evidence of mismatches and permission to access data.
+272: Capability / limit |  | KIMS operational dashboards; transferable reporting. | Transferable; validate domain fit |  |  |  | KIMS operational analytics plus published software product engineering capability; no property SaaS credential assumed. | Trans...
+273: Decision / current status |  | Conditional pursuit; not contacted or qualified |  |  |  | Conditional pursuit; not contacted or qualified
+274: Owner / validation |  | Onsite Sales Consultant: access and commercial qualification; offshore CGO: technical fit and delivery capacity. |  |  |  | Onsite Sales Consultant: access and commercial qualification; offshore CGO: technical fit and delivery capacity.
+276: 13  /  PURSUIT PRIORITY — COMPLETE AFTER VALIDATION
+277: Score 1 (weak) to 5 (strong) only where there is evidence. Leave unknowns blank. Weighted percentage appears only when every cr...
+278: Criterion | Weight | O1 score | O2 score | Evidence / assessment note
+279: Strength of buying trigger | 0.2
+280: Achala delivery evidence | 0.2
+281: Decision-maker accessibility | 0.15
+282: Incumbent entry feasibility | 0.15
+283: Purchasing-cycle fit | 0.1
+284: Commercial value | 0.1
+285: Delivery feasibility | 0.05
+286: Reference-led value | 0.05
+287: Weighted priority |  | Not assessed | Not assessed
+289: 14  /  COMMERCIAL APPROVAL — EDITABLE NET ACHALA SCENARIO (USD)
+290: Planning ranges remain unchanged. Enter discount, actual loaded delivery cost and incremental delivery contingency only after f...
+291: Scenario | Low | High | Basis
+292: Net opportunity potential | 12640 | 25720 | Links to net non-overlapping commercial range above
+293: Partner discount (%) | 0 | 0 | Editable; 0% is a direct-sale scenario, not an agreed partner term
+294: Net Achala value | 12640 | 25720 | Net range less partner discount
+295: Loaded delivery cost |  |  | Enter approved total direct delivery cost for each matched scenario
+296: Delivery contingency |  |  | Enter incremental delivery cost allowance; not additional revenue
+297: Gross contribution | Pending | Pending | Only calculated after both cost assumptions are entered
+298: Gross contribution % | Pending | Pending | Contribution / net Achala value
+299: Minimum approved margin |  |  | Optional finance-approved threshold
+300: Commercial approval | Pending | Pending | Pending until inputs and threshold supplied; actual approval by Achala
