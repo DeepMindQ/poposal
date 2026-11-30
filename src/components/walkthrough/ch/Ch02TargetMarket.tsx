@@ -2,8 +2,10 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import { Bar, BarChart, CartesianGrid, Cell, XAxis, YAxis } from "recharts";
 import { Building2, Users, ArrowUpCircle, ArrowDownCircle, Globe2 } from "lucide-react";
 import { Reveal, Item, ChapterHeader, StatTile, Section, SourceChip, IntegrityChip } from "../primitives";
+import { ChartFrame, ACHART, axisTick, tip } from "../charts";
 import { UNIVERSE, ACCOUNTS } from "@/data/commercial";
 import { aed } from "@/lib/format";
 
@@ -11,6 +13,29 @@ const TIER_COLS = [
   { key: "t1" as const, label: "Tier 1", width: "w-[16%]" },
   { key: "t2" as const, label: "Tier 2", width: "w-[16%]" },
   { key: "t3" as const, label: "Tier 3", width: "w-[16%]" },
+];
+
+/** Short axis labels for the interactive composition chart. */
+const CHART_ROWS = UNIVERSE.industries.map((row) => ({
+  label: row.name
+    .replace("BFSI / insurance", "BFSI")
+    .replace("Manufacturing / industrial", "Manufacturing")
+    .replace("Retail / distribution / food", "Retail & food")
+    .replace("Logistics / supply chain", "Logistics")
+    .replace("Healthcare / pharma", "Healthcare")
+    .replace("Automotive / mobility", "Automotive")
+    .replace("Energy / oilfield services", "Energy")
+    .replace("Real estate / property", "Real estate"),
+  t1: row.t1,
+  t2: row.t2,
+  t3: row.t3,
+}));
+
+/** Stacked series, declared bottom-up: Tier 3 base, Tier 2 middle, Tier 1 on top. */
+const TIER_SERIES = [
+  { key: "t3" as const, name: "Tier 3 — segmented", full: ACHART.soft, muted: "#d8d8de" },
+  { key: "t2" as const, name: "Tier 2 — targeted", full: ACHART.mid, muted: "#c3c3ca" },
+  { key: "t1" as const, name: "Tier 1 — deep focus", full: ACHART.accent, muted: "#eba3a3" },
 ];
 
 export default function Ch02() {
@@ -40,10 +65,45 @@ export default function Ch02() {
 
       <Section
         title="Industry × tier matrix"
-        caption="Select an industry group to inspect its tier allocation and the account record kept for each company"
+        caption="Interactive — click a bar below or a table row to inspect an industry's tier allocation and the account record kept for each company"
         right={<IntegrityChip label="Qualitative context — no invented statistics" tone="neutral" />}
       >
-        <Item className="overflow-hidden rounded-xl border border-zinc-200 bg-white">
+        <ChartFrame
+          title="The 813-company universe by industry group"
+          caption="Click any bar to judge that industry — the selected group stays highlighted, the table row follows"
+          height={220}
+          footnote={
+            <span>
+              Segments stack Tier 3 (base) → Tier 1 (top, accent). Tier 1 carries the deepest engagement standard — five
+              stakeholder roles per account; Tier 3 activates only on validated demand. Allocations are proposed quotas,
+              not a verified directory (Doc A §3.1 Table 7).
+            </span>
+          }
+        >
+          <BarChart
+            data={CHART_ROWS}
+            margin={{ left: 6, right: 12, top: 8, bottom: 0 }}
+            onClick={(e: unknown) => {
+              const label = (e as { activeLabel?: string | number } | null)?.activeLabel;
+              const idx = CHART_ROWS.findIndex((r) => r.label === label);
+              if (idx >= 0) setSelected(idx);
+            }}
+          >
+            <CartesianGrid stroke={ACHART.grid} vertical={false} />
+            <XAxis dataKey="label" tick={axisTick} tickLine={false} axisLine={{ stroke: ACHART.faint }} interval={0} />
+            <YAxis tick={axisTick} tickLine={false} axisLine={false} width={36} />
+            {tip("Industry", (v) => `${v} companies`)}
+            {TIER_SERIES.map((s) => (
+              <Bar key={s.key} dataKey={s.key} name={s.name} stackId="u" barSize={38} cursor="pointer">
+                {CHART_ROWS.map((r, i) => (
+                  <Cell key={r.label} fill={i === selected ? s.full : s.muted} />
+                ))}
+              </Bar>
+            ))}
+          </BarChart>
+        </ChartFrame>
+
+        <Item className="mt-4 overflow-hidden rounded-xl border border-zinc-200 bg-white">
           <div className="achala-scroll overflow-x-auto">
             <table className="w-full min-w-[680px] text-sm">
               <thead>
