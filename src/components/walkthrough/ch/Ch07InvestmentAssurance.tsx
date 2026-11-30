@@ -307,6 +307,34 @@ export default function Ch07() {
       <AssuranceCalculator />
 
       <Ch07Judgment />
+
+      {/* Bridge into Book II — the financial simulator */}
+      <Section
+        title="Where this chapter hands over — Book II"
+        caption="The mandate economics are settled above; the CEO's reinvestment and recovery questions continue in the Financial Simulator"
+        right={<IntegrityChip label="Book II · Financial simulator — five modules" tone="neutral" />}
+      >
+        <Item className="overflow-hidden rounded-xl border border-zinc-950 bg-zinc-950">
+          <div className="grid grid-cols-1 gap-0 divide-y divide-zinc-800 md:grid-cols-5 md:divide-y-0 md:divide-x">
+            {[
+              { id: "F1", name: "Programme funding & cash ledger", detail: "Signed vs invoiced vs collected — the single-account waterfall" },
+              { id: "F2", name: "Timing scenarios", detail: "Delayed signings, delayed collections, no early business — eight cases" },
+              { id: "F3", name: "Break-even milestones", detail: "Achievement, economic, cash-flow and self-funding — separately dated" },
+              { id: "F4", name: "Settlement frameworks", detail: "Commission and refund — Options A, B and C, both parties" },
+              { id: "F5", name: "Achievement grid", detail: "No business through overachievement — the full financial picture" },
+            ].map((m) => (
+              <div key={m.id} className="p-5">
+                <p className="font-mono text-[10px] font-bold uppercase tracking-widest text-achala">{m.id}</p>
+                <p className="mt-1.5 text-xs font-semibold text-white">{m.name}</p>
+                <p className="mt-1 text-[11px] leading-relaxed text-zinc-400">{m.detail}</p>
+              </div>
+            ))}
+          </div>
+          <div className="border-t border-zinc-800 px-5 py-3">
+            <p className="text-[10px] text-zinc-500">Continue with the right arrow key → Book II · Financial simulator — same verified data model, one AED engine.</p>
+          </div>
+        </Item>
+      </Section>
     </Reveal>
   );
 }

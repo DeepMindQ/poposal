@@ -3,7 +3,7 @@
 import { jsPDF } from "jspdf";
 import autoTable from "jspdf-autotable";
 import { useDiscussion, KIND_LABELS, type EntryKind } from "./discussion-store";
-import { EXPORT_REFERENCE_FIGURES } from "@/data/commercial";
+import { EXPORT_REFERENCE_FIGURES, BOOK2_REFERENCE_FIGURES } from "@/data/commercial";
 
 const RED: [number, number, number] = [211, 0, 0];
 const INK: [number, number, number] = [10, 10, 10];
@@ -137,6 +137,18 @@ export async function exportMeetingSummaryPdf(): Promise<PdfBuildResult> {
     columnStyles: { 2: { cellWidth: 120, textColor: GREY } },
   });
 
+  // Book II — financial simulator reference (ICP, timing, settlement)
+  if (lastY(doc) > H - 320) doc.addPage();
+  autoTable(doc, {
+    startY: Math.max(lastY(doc) + 28, 90),
+    head: [["Book II — financial simulator reference", "Value", "Source"]],
+    body: BOOK2_REFERENCE_FIGURES.map((f) => [f.label, f.value, f.source]),
+    margin: { left: M, right: M },
+    styles: { font: "helvetica", fontSize: 9, textColor: INK, cellPadding: 5, lineWidth: 0.5, lineColor: LINE },
+    headStyles: { fillColor: INK, textColor: [255, 255, 255], fontStyle: "bold" },
+    columnStyles: { 2: { cellWidth: 120, textColor: GREY } },
+  });
+
   // ---------- footers ----------
   const pages = doc.getNumberOfPages();
   for (let p = 1; p <= pages; p++) {
@@ -186,6 +198,12 @@ export async function exportMeetingSummaryMarkdown(): Promise<string> {
   lines.push("| Reference | Value | Source |");
   lines.push("|---|---|---|");
   EXPORT_REFERENCE_FIGURES.forEach((f) => lines.push(`| ${f.label} | ${f.value} | ${f.source} |`));
+  lines.push("");
+  lines.push("## Book II — financial simulator reference");
+  lines.push("");
+  lines.push("| Reference | Value | Source |");
+  lines.push("|---|---|---|");
+  BOOK2_REFERENCE_FIGURES.forEach((f) => lines.push(`| ${f.label} | ${f.value} | ${f.source} |`));
   lines.push("");
   lines.push("_Private & Confidential — prepared for Achala IT Solutions management review._");
   return lines.join("\n");

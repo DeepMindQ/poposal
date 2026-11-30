@@ -8,6 +8,7 @@ import { Reveal, Item, ChapterHeader, StatTile, Section, SourceChip, IntegrityCh
 import { ChartFrame, ACHART, axisTick, tip } from "../charts";
 import { UNIVERSE, ACCOUNTS } from "@/data/commercial";
 import { aed } from "@/lib/format";
+import IcpCalculator from "./IcpCalculator";
 
 const TIER_COLS = [
   { key: "t1" as const, label: "Tier 1", width: "w-[16%]" },
@@ -62,6 +63,8 @@ export default function Ch02() {
           <StatTile value={`${UNIVERSE.partners.prospective} + ${UNIVERSE.partners.strategicPlans}`} label="Partners + strategic plans" sub="75 prospective delivery partners under progressive verification; 50 priority account plans" source={UNIVERSE.partners.source} />
         </div>
       </Section>
+
+      <IcpCalculator />
 
       <Section
         title="Industry × tier matrix"

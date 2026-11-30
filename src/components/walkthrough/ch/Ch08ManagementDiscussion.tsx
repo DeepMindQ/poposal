@@ -22,7 +22,7 @@ import { Button } from "@/components/ui/button";
 import { Reveal, Item, ChapterHeader, Section, SourceChip, IntegrityChip } from "../primitives";
 import { useDiscussion, KIND_LABELS, type EntryKind } from "@/lib/discussion-store";
 import { exportMeetingSummaryPdf, exportMeetingSummaryMarkdown, downloadMarkdown } from "@/lib/export-pdf";
-import { DECISIONS_TO_CONFIRM, UNRESOLVED_MATTERS, NEXT_STEPS, EXPORT_REFERENCE_FIGURES } from "@/data/commercial";
+import { DECISIONS_TO_CONFIRM, UNRESOLVED_MATTERS, NEXT_STEPS, EXPORT_REFERENCE_FIGURES, BOOK2_DECISIONS, BOOK2_UNRESOLVED, BOOK2_REFERENCE_FIGURES } from "@/data/commercial";
 
 const KIND_ICONS: Record<EntryKind, typeof Gavel> = {
   decision: Gavel,
@@ -38,10 +38,11 @@ export default function Ch08() {
         num="08"
         kicker="Chapter 08 · The conversation"
         title="Structured management discussion — decisions, unresolved matters, owners and next steps"
-        lead="This chapter facilitates the CEO-level conversation. Capture what is agreed as it happens; the meeting summary exports in one click as a formatted PDF or Markdown file, stored locally in this browser."
+        lead="This chapter closes both books. Book I set the commercial strategy; Book II set the financial simulator — ICP gates, reinvestment policy, settlement approach and timing assumptions. Capture what is agreed as it happens; the meeting summary exports in one click."
       />
 
       <DecisionFramework />
+      <Book2DecisionFramework />
       <DiscussionCapture />
       <ExportPanel />
       <ReferenceFigures />
@@ -67,6 +68,39 @@ function DecisionFramework() {
                 size="sm"
                 variant="outline"
                 className="h-8 gap-1.5 rounded-full border-zinc-200 text-xs hover:border-achala hover:text-achala"
+                onClick={() => {
+                  add("decision", d.title);
+                  toast.success("Decision recorded", { description: d.title });
+                }}
+              >
+                <Plus className="h-3.5 w-3.5" /> Record as agreed
+              </Button>
+            </div>
+          </Item>
+        ))}
+      </div>
+    </Section>
+  );
+}
+
+/* ---------------- Book II decisions to confirm ---------------- */
+
+function Book2DecisionFramework() {
+  const add = useDiscussion((s) => s.add);
+  return (
+    <Section title="Book II decisions sought today" caption="From the financial simulator — record each as agreed when the room lands on it">
+      <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+        {BOOK2_DECISIONS.map((d) => (
+          <Item key={d.title} whileHover={{ y: -3 }} className="flex flex-col rounded-xl border border-achala/25 bg-[#fdf5f5] p-5 transition-shadow hover:shadow-lg">
+            <p className="flex items-start gap-2.5 text-sm font-semibold leading-snug text-zinc-950">
+              <Gavel className="mt-0.5 h-4 w-4 shrink-0 text-achala" /> {d.title}
+            </p>
+            <p className="mt-2 text-xs leading-relaxed text-zinc-600">{d.detail}</p>
+            <div className="mt-auto pt-4">
+              <Button
+                size="sm"
+                variant="outline"
+                className="h-8 gap-1.5 rounded-full border-achala/30 text-xs text-achala hover:bg-[#fdf2f2]"
                 onClick={() => {
                   add("decision", d.title);
                   toast.success("Decision recorded", { description: d.title });
@@ -267,6 +301,13 @@ function ReferenceFigures() {
                   <td className="px-5 py-3 font-mono text-[10px] text-zinc-400">{f.source}</td>
                 </tr>
               ))}
+              {BOOK2_REFERENCE_FIGURES.map((f) => (
+                <tr key={f.label} className="border-b border-zinc-100 bg-[#fdf5f5]/40 last:border-b-0 hover:bg-[#fdf5f5]/70">
+                  <td className="px-5 py-3 text-xs font-medium text-zinc-900">{f.label}</td>
+                  <td className="px-5 py-3 font-mono text-xs text-zinc-800">{f.value}</td>
+                  <td className="px-5 py-3 font-mono text-[10px] text-zinc-400">{f.source}</td>
+                </tr>
+              ))}
             </tbody>
           </table>
         </div>
@@ -283,6 +324,21 @@ function ReferenceFigures() {
                 toast.success("Unresolved matter captured");
               }}
               className="flex items-start gap-2 rounded-lg border border-zinc-100 bg-zinc-50 px-3 py-2.5 text-left transition-colors hover:border-achala/40 hover:bg-[#fdf5f5]"
+            >
+              <CircleHelp className="mt-0.5 h-3.5 w-3.5 shrink-0 text-achala" />
+              <span className="text-[11px] leading-relaxed text-zinc-700">
+                {u.title} <span className="block font-mono text-[10px] text-zinc-400">owner: {u.owner}</span>
+              </span>
+            </button>
+          ))}
+          {BOOK2_UNRESOLVED.map((u) => (
+            <button
+              key={u.title}
+              onClick={() => {
+                useDiscussion.getState().add("unresolved", u.title, u.owner);
+                toast.success("Unresolved matter captured");
+              }}
+              className="flex items-start gap-2 rounded-lg border border-achala/20 bg-[#fdf5f5] px-3 py-2.5 text-left transition-colors hover:border-achala/40 hover:bg-[#fdf2f2]"
             >
               <CircleHelp className="mt-0.5 h-3.5 w-3.5 shrink-0 text-achala" />
               <span className="text-[11px] leading-relaxed text-zinc-700">

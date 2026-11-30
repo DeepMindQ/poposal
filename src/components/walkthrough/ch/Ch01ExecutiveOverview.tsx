@@ -1,8 +1,8 @@
 "use client";
 
-import { Check, X, Landmark, Handshake, TrendingUp, ShieldCheck, CalendarDays } from "lucide-react";
+import { Check, X, Landmark, Handshake, TrendingUp, ShieldCheck, CalendarDays, IndianRupee, ArrowLeftRight } from "lucide-react";
 import { Reveal, Item, ChapterHeader, StatTile, Section, SourceChip, IntegrityChip, KV } from "../primitives";
-import { OBJECTIVE } from "@/data/commercial";
+import { OBJECTIVE, INR_RECONCILIATION, FEB_MILESTONE } from "@/data/commercial";
 import { aed } from "@/lib/format";
 
 export default function Ch01() {
@@ -141,6 +141,37 @@ export default function Ch01() {
               ))}
             </ul>
           } />
+        </Item>
+      </Section>
+
+      <Section
+        title="CEO discussion figures — reconciled, not replaced"
+        caption="The INR examples from the leadership conversation mapped against the documented AED schedule"
+        right={<IntegrityChip label="Discussion context — the AED schedule governs every calculator" tone="amber" />}
+      >
+        <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
+          <Item whileHover={{ y: -3 }} className="rounded-xl border border-zinc-200 bg-white p-5 transition-shadow hover:shadow-lg">
+            <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-zinc-900">
+              <IndianRupee className="h-4 w-4 text-achala" /> INR ~45 lakh total
+            </p>
+            <p className="mt-3 text-xs leading-relaxed text-zinc-600">{INR_RECONCILIATION.note}</p>
+          </Item>
+          <Item whileHover={{ y: -3 }} className="rounded-xl border border-zinc-200 bg-white p-5 transition-shadow hover:shadow-lg">
+            <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-zinc-900">
+              <ArrowLeftRight className="h-4 w-4 text-achala" /> INR 8 lakh / month example
+            </p>
+            <p className="mt-3 text-xs leading-relaxed text-zinc-600">{INR_RECONCILIATION.monthly}</p>
+          </Item>
+          <Item whileHover={{ y: -3 }} className="rounded-xl border border-achala/25 bg-[#fdf5f5] p-5 transition-shadow hover:shadow-lg">
+            <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-achala">
+              <CalendarDays className="h-4 w-4" /> The February milestone — {aed(FEB_MILESTONE.aed)}
+            </p>
+            <p className="mt-3 text-xs leading-relaxed text-zinc-600">{FEB_MILESTONE.note}</p>
+          </Item>
+        </div>
+        <Item className="mt-3 flex flex-wrap items-center gap-2">
+          <IntegrityChip label={INR_RECONCILIATION.integrity} tone="neutral" />
+          <SourceChip source={{ doc: "A", location: "§10.4 Table 47 — the authoritative money schedule" }} />
         </Item>
       </Section>
     </Reveal>

@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { Flag, CalendarClock, Users2, ShieldAlert, Repeat2, MapPin } from "lucide-react";
 import { Reveal, Item, ChapterHeader, Section, SourceChip, IntegrityChip } from "../primitives";
 import { PHASES, RESPONSIBILITIES, RISKS, RISK_ESCALATION, OPERATING_RHYTHM } from "@/data/commercial";
+import Ch06OwnershipJourney from "./Ch06OwnershipJourney";
 
 export default function Ch06() {
   return (
@@ -120,6 +121,8 @@ export default function Ch06() {
           </motion.div>
         </Item>
       </Section>
+
+      <Ch06OwnershipJourney />
     </Reveal>
   );
 }
