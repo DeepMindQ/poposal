@@ -14,24 +14,17 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Z.ai Code Scaffold - AI-Powered Development",
-  description: "Modern Next.js scaffold optimized for AI-powered development with Z.ai. Built with TypeScript, Tailwind CSS, and shadcn/ui.",
-  keywords: ["Z.ai", "Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "AI development", "React"],
-  authors: [{ name: "Z.ai Team" }],
-  icons: {
-    icon: "https://z-cdn.chatglm.cn/z-ai/static/logo.svg",
-  },
+  title: "Achala UAE — Executive Proposal Walkthrough",
+  description:
+    "UAE GTM, Sales & Revenue Generation — 180-day onsite sales consulting programme. Executive proposal walkthrough prepared for Achala IT Solutions management review. Private & Confidential.",
+  keywords: ["Achala", "UAE GTM", "executive proposal", "sales consulting", "management discussion"],
+  authors: [{ name: "Ravi Shanker Pisupati" }],
+  icons: { icon: "/achala-logo.png" },
   openGraph: {
-    title: "Z.ai Code Scaffold",
-    description: "AI-powered development with modern React stack",
-    url: "https://chat.z.ai",
-    siteName: "Z.ai",
+    title: "Achala UAE — Executive Proposal Walkthrough",
+    description: "180-day onsite sales consulting programme — for management review",
+    siteName: "Achala IT Solutions",
     type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Z.ai Code Scaffold",
-    description: "AI-powered development with modern React stack",
   },
 };
 
