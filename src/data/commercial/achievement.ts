@@ -103,6 +103,5 @@ export const ACHIEVEMENT_GRID: AchievementRow[] = ACHIEVEMENT_LEVELS.map((l) => 
 
 export const ACHIEVEMENT_NOTES = {
   basis: `Each level scales the verified nine-win route mix by the achievement ratio and runs the same single-account ledger under the default timing assumptions. Signing shape is verified (Doc A §4.1/§9.2); collections, margins and advances remain the labeled modeled set. Objective AED ${SETTLEMENT_BASE.targetAed.toLocaleString("en-US")} (USD ${ASSURANCE.targetUsd.toLocaleString("en-US")} × ${FX_USD_AED}).`,
-  equity: "Underperformance rows get equal treatment: commission vs refund interplay, fresh-capital exposure and recovery timing at every level, including no business at all.",
   source: { doc: "A", location: "Table 3; §4.1; §9.2; §10.5; timing assumptions modeled" } as SourceRef,
 };

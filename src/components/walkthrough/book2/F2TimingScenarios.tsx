@@ -10,11 +10,11 @@
 import { useMemo, useState } from "react";
 import { Line, LineChart, CartesianGrid, Legend, ReferenceLine, Tooltip, XAxis, YAxis } from "recharts";
 import { Info, Clock4 } from "lucide-react";
-import { Reveal, Item, Section, SourceChip, IntegrityChip, AnimatedNumber } from "../primitives";
+import { Reveal, Item, Section, SourceChip, AnimatedNumber } from "../primitives";
 import { ChartFrame, ACHART, axisTick, aedTick, TipBox } from "../charts";
 import { ModuleHeader, TimingControls, MonthChip, monthLabel } from "./chrome";
 import { useCashStore } from "@/lib/cash-store";
-import { computeLedger, runScenario, SCENARIOS, PROGRAMME_SCHEDULED_TOTAL, MONTH_LABELS, LEDGER_NOTES } from "@/data/commercial";
+import { computeLedger, runScenario, SCENARIOS, PROGRAMME_SCHEDULED_TOTAL, MONTH_LABELS, DISPLAY_MONTHS, LEDGER_NOTES } from "@/data/commercial";
 import { aed, aedShort, aedNum, pct } from "@/lib/format";
 
 export default function F2TimingScenarios() {
@@ -32,7 +32,7 @@ export default function F2TimingScenarios() {
   const first6 = L.rows.slice(0, 7);
 
   /** Cumulative fresh-capital curves for every scenario: the comparison chart. */
-  const curveData = MONTH_LABELS.slice(0, 16).map((_, m) => {
+  const curveData = MONTH_LABELS.slice(0, DISPLAY_MONTHS).map((_, m) => {
     const point: Record<string, number | string> = { month: monthLabel(m) };
     for (const r of runs) {
       const row = r.ledger.rows[Math.min(m, r.ledger.rows.length - 1)];
@@ -53,7 +53,6 @@ export default function F2TimingScenarios() {
       <Section
         title="Select a commercial timing scenario"
         caption="Eight selectable cases: one month of signing slip, collections slipping beyond terms, no early business, or better-than-expected advances"
-        right={<IntegrityChip label="Scenarios re-run the single-account ledger" tone="neutral" />}
       >
         <Item className="overflow-hidden rounded-xl border border-zinc-200 bg-white">
           <div className="grid grid-cols-1 divide-y divide-zinc-100 sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4">

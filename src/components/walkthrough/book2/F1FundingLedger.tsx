@@ -18,6 +18,7 @@ import {
   computeLedger,
   DEFAULT_DEALS,
   DEFAULT_DEALS_NOTE,
+  DISPLAY_MONTHS,
   LEDGER_NOTES,
   PROGRAMME_NEEDS,
   PROGRAMME_SCHEDULED_TOTAL,
@@ -35,7 +36,7 @@ export default function F1FundingLedger() {
   const m = ledger.milestones;
 
   const programmeRows = ledger.rows.filter((r) => r.inProgramme);
-  const chartData = ledger.rows.slice(0, 14).map((r) => ({
+  const chartData = ledger.rows.slice(0, DISPLAY_MONTHS).map((r) => ({
     month: r.month,
     collections: Math.round(r.collections),
     obligations: Math.round(r.delivery + r.partner + r.commission),
@@ -70,7 +71,6 @@ export default function F1FundingLedger() {
       <Section
         title="Monthly ledger: the fourteen concepts"
         caption="December–June programme window: what is needed, what is signed, invoiced, collected, spent, reinvested and injected"
-        right={<IntegrityChip label="Single-account waterfall, no double counting" tone="neutral" />}
       >
         <Item className="overflow-hidden rounded-xl border border-zinc-200 bg-white">
           <div className="achala-scroll overflow-x-auto">
@@ -128,7 +128,7 @@ export default function F1FundingLedger() {
         right={<SourceChip source={LEDGER_NOTES.source} />}
       >
         <ChartFrame
-          title="Monthly cash structure, Dec 26 through Mar 28"
+          title="Monthly cash structure, Dec 26 through Jul 27"
           caption="Collections (ink) vs delivery+partner+commission obligations (light) vs fresh capital injected (accent)"
           height={280}
           footnote={DEFAULT_DEALS_NOTE}

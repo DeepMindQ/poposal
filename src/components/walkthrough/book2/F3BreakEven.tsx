@@ -27,6 +27,7 @@ import {
   computeLedger,
   DEFAULT_DEALS,
   PROGRAMME_SCHEDULED_TOTAL,
+  DISPLAY_MONTHS,
   LEDGER_NOTES,
   MANDATE_END_MONTH,
 } from "@/data/commercial";
@@ -84,7 +85,7 @@ export default function F3BreakEven() {
     cumulativeFresh: Math.round(r.cumulativeFresh),
     balance: Math.round(r.balance),
   }));
-  const cut = chartData.slice(0, 16);
+  const cut = chartData.slice(0, DISPLAY_MONTHS);
 
   const milestoneMonths = [
     // achievement: the last documented signing month, since all signings land inside the window
@@ -106,7 +107,6 @@ export default function F3BreakEven() {
       <Section
         title="The four milestones at the current assumptions"
         caption="Each milestone card names its own basis and its position relative to the consulting window; hover to highlight its crossing on the chart below"
-        right={<IntegrityChip label="Milestone bases are distinct by design" tone="neutral" />}
       >
         <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
           {MILESTONES.map((ms, i) => {
@@ -159,7 +159,7 @@ export default function F3BreakEven() {
         right={<SourceChip source={LEDGER_NOTES.source} />}
       >
         <ChartFrame
-          title="Cumulative measures, Dec 26 through Mar 28"
+          title="Cumulative measures, Dec 26 through Jul 27"
           caption="Net operating cash (cash basis) and accrual contribution (economic basis) versus the 178,048 investment; cumulative fresh capital shown for context"
           height={310}
           footnote={m.recoveryNote}
@@ -175,10 +175,10 @@ export default function F3BreakEven() {
             <Line dataKey="cumulativeInvestment" name="Programme investment (paid)" type="linear" stroke={ACHART.accent} strokeWidth={2} dot={false} />
             <Line dataKey="cumulativeFresh" name="Cumulative fresh capital" type="monotone" stroke={ACHART.soft} strokeWidth={1.5} strokeDasharray="5 4" dot={false} />
             <ReferenceLine x={monthLabel(MANDATE_END_MONTH)} stroke={ACHART.accent} strokeDasharray="6 4" label={{ value: "consulting ends · 2 Jul 27", position: "insideBottom", fontSize: 9, fill: ACHART.accent }} />
-            {m.economicBreakEvenMonth !== null && m.economicBreakEvenMonth < 16 ? (
+            {m.economicBreakEvenMonth !== null && m.economicBreakEvenMonth < DISPLAY_MONTHS ? (
               <ReferenceLine x={monthLabel(m.economicBreakEvenMonth)} stroke={ACHART.mid} strokeDasharray="3 3" label={{ value: "economic BE", position: "insideTopRight", fontSize: 9, fill: ACHART.mid }} />
             ) : null}
-            {m.cashFlowBreakEvenMonth !== null && m.cashFlowBreakEvenMonth < 16 ? (
+            {m.cashFlowBreakEvenMonth !== null && m.cashFlowBreakEvenMonth < DISPLAY_MONTHS ? (
               <ReferenceLine x={monthLabel(m.cashFlowBreakEvenMonth)} stroke={ACHART.accent} strokeDasharray="3 3" label={{ value: "cash-flow BE", position: "top", fontSize: 9, fill: ACHART.accent }} />
             ) : null}
           </LineChart>

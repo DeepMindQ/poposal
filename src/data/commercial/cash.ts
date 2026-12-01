@@ -43,6 +43,16 @@ export const MONTH_LABELS = [
 ];
 export const PROGRAMME_MONTHS = 7; // Dec–Jun; Jul onward is close-out / collections tail
 
+/**
+ * Presentation window: every chart and monthly table on screen stops at the
+ * close-out month (Jul 27, index 7). The engagement runs to 2 July 2027 and
+ * nothing is charted beyond it. Collections that land after close-out stay in
+ * the totals as the post-window recovery tail and are reported as figures,
+ * never drawn as extra months.
+ */
+export const DISPLAY_END_MONTH = 7;
+export const DISPLAY_MONTHS = DISPLAY_END_MONTH + 1;
+
 /* ---------------- default deal set (verified route mix, Table 11 / §9.2) ---------------- */
 
 export interface DealSpec {

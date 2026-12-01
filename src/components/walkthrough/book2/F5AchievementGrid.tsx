@@ -5,14 +5,13 @@
  * Nine levels (0 → 125%), each running the full ledger + settlement stack:
  * value, collections, contribution, reinvestment, fresh capital, commission,
  * refund, settlement, earnings, expenditure and all four milestones.
- * Underperformance is a first-class row, and that is the point.
  */
 
 import { useMemo, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Bar, BarChart, CartesianGrid, Cell, Legend, Tooltip, XAxis, YAxis } from "recharts";
 import { Grid3x3, TrendingUp } from "lucide-react";
-import { Reveal, Item, Section, SourceChip, IntegrityChip, AnimatedNumber } from "../primitives";
+import { Reveal, Item, Section, SourceChip, AnimatedNumber } from "../primitives";
 import { ChartFrame, ACHART, axisTick, aedTick, TipBox } from "../charts";
 import { ModuleHeader, TimingControls, MonthChip, monthLabel } from "./chrome";
 import { useCashStore } from "@/lib/cash-store";
@@ -41,13 +40,12 @@ export default function F5AchievementGrid() {
         num="F5"
         kicker="Outcome scenarios"
         title="Achievement scenario grid, from no business to overachievement"
-        lead="Every level, no business through overachievement, runs through the same ledger and settlement engine: collections, contribution, reinvestment, fresh capital, commission against refund, settlement, both parties' positions and the four break-even milestones. Underperformance is a row like any other, and it gets the same treatment. Click any row to expand the full picture."
+        lead="Click any row to expand the full picture."
       />
 
       <Section
         title="The grid: nine levels, one engine"
         caption="Every row runs the single-account ledger at that signing level under the current timing assumptions"
-        right={<IntegrityChip label={ACHIEVEMENT_NOTES.equity} tone="neutral" />}
       >
         <Item className="overflow-hidden rounded-xl border border-zinc-200 bg-white">
           <div className="achala-scroll overflow-x-auto">
@@ -102,7 +100,6 @@ export default function F5AchievementGrid() {
       <Section
         title={`Expanded picture: ${row.level === 0 ? "no business" : `${row.level}% achievement`}`}
         caption="The full financial statement for the selected level"
-        right={<IntegrityChip label="Same engine, same assumptions, one variable" tone="neutral" />}
       >
         <AnimatePresence mode="wait">
           <motion.div key={row.level} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} transition={{ duration: 0.28 }}>
