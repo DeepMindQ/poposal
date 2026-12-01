@@ -61,3 +61,4 @@ server.log
 
 # static export artifacts
 /out/
+export-dist/
