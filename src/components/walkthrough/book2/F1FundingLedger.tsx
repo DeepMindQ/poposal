@@ -4,7 +4,7 @@
  * Book II · F1 — Programme funding & cash ledger.
  * The 14-concept monthly statement on the verified Table 47 calendar, with the
  * single-account waterfall visible month by month. Signed ≠ invoiced ≠
- * collected ≠ contribution ≠ reinvestable — the CEO's core distinction.
+ * collected ≠ contribution ≠ reinvestable — five states of the same dirham.
  */
 
 import { useMemo } from "react";
@@ -61,7 +61,7 @@ export default function F1FundingLedger() {
       >
         <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
           <StatTile accent animate rawValue={t.signedNetAed} value={aed(t.signedNetAed)} label="Eligible signed value" sub={`Gross customer contracts ${aedShort(t.signedGrossAed)} · net qualifying basis (Table 4) · ${usdSource(500000)} objective`} source={{ doc: "A", location: "§4.1; §9.2" }} />
-          <StatTile animate rawValue={t.collectionsAed} value={aedShort(t.collectionsAed)} label="Customer collections (modeled)" sub={`Invoiced ${aedShort(t.invoicesAed)} across the horizon · ${aedShort(Math.max(0, t.signedGrossAed - t.collectionsAed))} still to collect`} />
+          <StatTile animate rawValue={t.collectionsAed} value={aedShort(t.collectionsAed)} label="Customer collections (modeled)" sub={`Invoiced ${aedShort(t.invoicesAed)} across the window plus tail · ${aedShort(Math.max(0, t.signedGrossAed - t.collectionsAed))} still to collect`} />
           <StatTile animate rawValue={PROGRAMME_SCHEDULED_TOTAL} value={aed(PROGRAMME_SCHEDULED_TOTAL)} label="Scheduled programme investment" sub={`December ${aedNum(41860)} · January ${aedNum(12698)} · February–June ${aedNum(24698)} × 5 · ceiling ${aedNum(PROGRAMME_CEILING)}`} source={{ doc: "A", location: "§10.4 Table 47" }} />
           <StatTile accent animate rawValue={t.freshAed} value={aedShort(t.freshAed)} label="Total fresh capital (modeled)" sub={`Programme ${aedShort(Math.min(t.freshAed, PROGRAMME_SCHEDULED_TOTAL - t.reinvestedAed))} + delivery timing bridging — collections lag deliveries`} />
         </div>
@@ -100,7 +100,7 @@ export default function F1FundingLedger() {
                   </tr>
                 ))}
                 <tr className="border-t border-zinc-200 bg-zinc-50 font-semibold">
-                  <td className="px-4 py-3 text-xs text-zinc-900">Totals (full horizon)</td>
+                  <td className="px-4 py-3 text-xs text-zinc-900">Totals (window + tail)</td>
                   <td className="px-4 py-3 font-mono text-xs text-zinc-950">{aedNum(PROGRAMME_SCHEDULED_TOTAL)}</td>
                   <td className="px-4 py-3 font-mono text-xs text-zinc-950">{aedNum(Math.round(t.invoicesAed))}</td>
                   <td className="px-4 py-3 font-mono text-xs text-zinc-950">{aedNum(Math.round(t.collectionsAed))}</td>
@@ -124,7 +124,7 @@ export default function F1FundingLedger() {
 
       <Section
         title="Collections vs obligations vs fresh capital"
-        caption="The timing gap the CEO's reinvestment question turns on — every month the bars tell the same story: obligations run ahead of collections"
+        caption="Obligations run ahead of collections in every programme month — the timing gap that decides self-funding"
         right={<SourceChip source={LEDGER_NOTES.source} />}
       >
         <ChartFrame
@@ -146,7 +146,7 @@ export default function F1FundingLedger() {
                 <Cell key={d.month} fill={d.fresh === 0 && i > 6 ? ACHART.faint : "url(#gradAccent)"} />
               ))}
             </Bar>
-            <ReferenceLine x={monthLabel(6)} stroke={ACHART.mid} strokeDasharray="4 4" label={{ value: "mandate ends", position: "top", fontSize: 9, fill: ACHART.mid }} />
+            <ReferenceLine x={monthLabel(6)} stroke={ACHART.mid} strokeDasharray="4 4" label={{ value: "consulting ends · 2 Jul 27", position: "top", fontSize: 9, fill: ACHART.mid }} />
           </BarChart>
         </ChartFrame>
 
@@ -158,7 +158,7 @@ export default function F1FundingLedger() {
             February&apos;s milestone ({usdSource(25000)}, {aed(91812.5)}) is <span className="font-semibold">signed</span> in February, invoiced from March, and first collected around {monthLabel(5)}–{monthLabel(6)} — {aedShort(9181)} to {aedShort(18363)} per month at these terms. It therefore cannot fund March&apos;s programme month: under net-45 plus a 30-day delay, the first collections arrive after more than two full programme months have been paid. By June, cumulative fresh capital reaches {aedShort(junRow.cumulativeFresh)} — of which {aedShort(Math.max(0, PROGRAMME_SCHEDULED_TOTAL - t.reinvestedAed))} is programme money and the balance is delivery bridging that recovers later.
           </p>
           <p className="mt-2 text-[11px] leading-relaxed text-zinc-500">
-            Economic break-even lands {m.economicBreakEvenMonth !== null ? monthLabel(m.economicBreakEvenMonth) : "beyond the horizon"} · cash-flow break-even {m.cashFlowBreakEvenMonth !== null ? monthLabel(m.cashFlowBreakEvenMonth) : "beyond the horizon"} · operational self-funding {m.selfFundingMonth !== null ? monthLabel(m.selfFundingMonth) : "not achieved within the mandate"} — the four milestones are never conflated. Module F3 treats them in full.
+            Economic break-even lands {m.economicBreakEvenMonth !== null ? monthLabel(m.economicBreakEvenMonth) : "not in window"} · cash-flow break-even {m.cashFlowBreakEvenMonth !== null ? monthLabel(m.cashFlowBreakEvenMonth) : "not in window"} · operational self-funding {m.selfFundingMonth !== null ? monthLabel(m.selfFundingMonth) : "not in window"} — each dated against the 2 Jul 2027 close-out, never conflated. Module F3 treats them in full.
           </p>
         </Item>
       </Section>

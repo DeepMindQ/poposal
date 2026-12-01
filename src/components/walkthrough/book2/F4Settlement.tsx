@@ -77,7 +77,7 @@ export default function F4Settlement() {
         num="F4"
         kicker="Book II · Financial simulator — module 04"
         title="Commission & refund reconciliation — three settlement frameworks"
-        lead="The CEO's question, answered structurally: should the 2.85% commission and the voluntary performance refund settle independently, or as one conversation? Option A is the submitted proposal and stays the default reference position; Options B and C exist to be negotiated, not imposed."
+        lead="Answered structurally: should the 2.85% commission and the voluntary performance refund settle independently, or as one conversation? Option A is the submitted proposal and stays the default reference position; Options B and C exist to be negotiated, not imposed."
       />
 
       <Section
@@ -94,7 +94,7 @@ export default function F4Settlement() {
                   <span className="font-mono text-xs text-zinc-500">{usdSource(achievedUsd)}</span>
                 </div>
                 <Slider value={[Math.min(achievedUsd, 625000)]} min={0} max={625000} step={25000} onValueChange={(v) => setAchievedUsd(v[0])} className="mt-3 [&_[data-slot=slider-range]]:bg-achala [&_[data-slot=slider-thumb]]:border-achala" aria-label="Eligible signed business" />
-                <p className="mt-1.5 text-[10px] leading-relaxed text-zinc-400">The CEO&apos;s worked example sits at USD 200,000 — 40% achievement, 60% shortfall.</p>
+                <p className="mt-1.5 text-[10px] leading-relaxed text-zinc-400">The worked example sits at USD 200,000 — 40% achievement, 60% shortfall.</p>
               </div>
               <div>
                 <div className="flex items-baseline justify-between">
@@ -240,7 +240,7 @@ export default function F4Settlement() {
         </Item>
       </Section>
 
-      <Section title="Why these three frameworks exist" caption="The CEO's observation in one screen — commission earned while a refund is due">
+      <Section title="Why these three frameworks exist" caption="Commission earned while a refund is due — the interaction, in one screen">
         <Item className="grid grid-cols-1 gap-4 rounded-xl border border-zinc-200 bg-white p-6 lg:grid-cols-3">
           <div className="lg:border-r lg:border-zinc-100 lg:pr-4">
             <p className="flex items-center gap-2 text-xs font-semibold text-zinc-900"><Handshake className="h-4 w-4 text-achala" /> The observation</p>

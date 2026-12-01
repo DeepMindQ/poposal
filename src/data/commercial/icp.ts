@@ -173,7 +173,7 @@ export function computeAddressable(state: IcpState): AddressableResult {
     verdict,
     verdictNote,
     steps: [
-      { label: "Registered businesses (discussion ref)", low: UAE_DEMOGRAPHY.registeredBusinesses, high: UAE_DEMOGRAPHY.registeredBusinesses, note: "CEO conversation — subject to independent verification" },
+      { label: "Registered businesses (discussion ref)", low: UAE_DEMOGRAPHY.registeredBusinesses, high: UAE_DEMOGRAPHY.registeredBusinesses, note: "Discussion reference — subject to independent verification" },
       { label: `Enterprise gate: ${gate.label} employees`, low: Math.round(sizeLow), high: Math.round(sizeHigh), note: "Modeled band" },
       { label: "Non-IT end-customer organisations", low: Math.round(nonItLow), high: Math.round(nonItHigh), note: "Modeled 92–95% non-IT share; IT/SI routed to partner track" },
       { label: `Geography: ${state.emirates}/7 emirates`, low: Math.round(geoLow), high: Math.round(geoHigh), note: "Proportional modeled approximation" },
@@ -252,7 +252,7 @@ export const ICP_ATTRIBUTE_FAMILIES: { family: string; caption: string; controls
 
 export const ICP_NOTES = {
   funnel:
-    "Top-down modeled funnel against the CEO discussion figure of ~1.4M registered businesses. Every stage is a labeled band, not a verified count — the reference documents contain no company-level intersection data.",
+    "Top-down modeled funnel against the discussion reference of ~1.4M registered businesses. Every stage is a labeled band, not a verified count — the reference documents contain no company-level intersection data.",
   allocation:
     "The 813-company coverage (Doc A §3.1) is a proposed execution allocation, not a verified market population. ICP gates never scale it — the concentration indicator below is the honest bridge between the two.",
   partnerTrack:

@@ -70,7 +70,7 @@ export default function WalkthroughApp() {
   const toggleFullscreen = useCallback(() => {
     if (typeof document === "undefined") return;
     if (!document.fullscreenElement) {
-      document.documentElement.requestFullscreen?.().catch(() => toast.error("Fullscreen is not available here."));
+      document.documentElement.requestFullscreen?.().catch(() => {});
     } else {
       document.exitFullscreen?.();
     }

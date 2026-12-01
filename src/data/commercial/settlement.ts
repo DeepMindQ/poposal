@@ -237,7 +237,7 @@ export const OPTION_COMPARISON: Record<"A" | "B" | "C", {
     incentives: "Selling continues even at low achievement (commission protects effort); the refund bounds the fee downside for Achala.",
     accountability: "The 70% fee-at-risk refund is the accountability instrument; commission carries no achievement condition by design.",
     advantages: "Exactly as submitted — zero renegotiation cost; both mechanisms already documented; predictable settlement date.",
-    disadvantages: "At low achievement Achala pays commission while recovering only a fraction via refund — the CEO's exact observation; two mechanisms interact opaquely at settlement.",
+    disadvantages: "At low achievement Achala pays commission while recovering only a fraction via refund — two mechanisms interact opaquely at settlement.",
     contractual: "The submitted proposal as it stands — the default reference position.",
   },
   B: {
@@ -270,9 +270,9 @@ export const SETTLEMENT_NOTES = {
   default: "Option A — the submitted proposal — is the default reference position. Options B and C are management-discussion frameworks: nothing changes without mutual written agreement.",
   doubleRecovery: "No option permits double recovery, duplicate deduction or automatic forfeiture of earned commission — enforced in the calculation logic, not just the copy.",
   example: {
-    label: "CEO discussion example",
+    label: "Worked example",
     achievedUsd: 200000,
-    note: "USD 200,000 signed against the USD 500,000 objective: 40% achievement, 60% shortfall, commission USD 5,700 (AED 20,933.25), refund AED 25,200 under the full-term base formula — the exact case the CEO raised.",
+    note: "USD 200,000 signed against the USD 500,000 objective: 40% achievement, 60% shortfall, commission USD 5,700 (AED 20,933.25), refund AED 25,200 under the full-term base formula.",
   },
   source: { doc: "A", location: "§10.5 Tables 48–49; §11.3; §12.1" } as SourceRef,
 };

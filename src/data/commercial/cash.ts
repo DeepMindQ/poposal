@@ -20,10 +20,21 @@ import { ASSURANCE } from "./assurance";
 
 /* ---------------- verified programme funding calendar ---------------- */
 
+/**
+ * The engagement, stated precisely:
+ *   · month 0 (Dec 2026)  — mobilisation: incorporation, insurance, advance, travel
+ *   · months 1–6 (Jan–Jun 2027) — THE SIX MONTHS OF CONSULTING (4 Jan – 2 Jul 2027)
+ *   · month 7 onward      — post-engagement collections tail; no consulting, no programme spend
+ * Table 47 funds exactly the seven calendar months above: AED 178,048.
+ */
 /** Dec 2026 … Jun 2027 scheduled programme need (Table 47). July onward: 0. */
 export const PROGRAMME_NEEDS: number[] = [41860, 12698, 24698, 24698, 24698, 24698, 24698];
 export const PROGRAMME_SCHEDULED_TOTAL = FUNDING_TOTAL.scheduled; // 178,048
 export const PROGRAMME_CEILING = FUNDING_TOTAL.ceiling; // 179,672
+/** Consulting months inside the mandate: January–June 2027. */
+export const CONSULTING_MONTHS = 6;
+/** Ledger index of the final consulting month (Jun 27); close-out 2 Jul 2027. */
+export const MANDATE_END_MONTH = 6;
 
 export const MONTH_LABELS = [
   "Dec 26", "Jan 27", "Feb 27", "Mar 27", "Apr 27", "May 27", "Jun 27", "Jul 27",
@@ -241,6 +252,21 @@ export interface LedgerResult {
     unrecoveredProgrammeAed: number;
     remainingFinancialCommitmentsAed: number;
     recoveryNote: string;
+    /** Window-scoped measures — evaluated at the 2 Jul 2027 close-out. */
+    windowMeasures: {
+      /** First month any customer cash arrives. */
+      firstCollectionMonth: number | null;
+      /** Cumulative net operating cash at the window end (Jun 27). */
+      netOperatingCashAed: number;
+      /** Cumulative fresh capital injected at the window end (Jun 27). */
+      freshAed: number;
+      /** Programme investment not yet recovered at close-out. */
+      unrecoveredProgrammeAed: number;
+      /** Customer collections that land strictly after the window. */
+      postWindowCollectionsAed: number;
+      /** Portion of the objective signed inside the six consulting months. */
+      signedInWindowPct: number;
+    };
   };
 }
 
@@ -369,6 +395,22 @@ export function computeLedger(deals: DealSpec[], config: CashConfig): LedgerResu
     Math.max(0, totals.signedGrossAed - totals.collectionsAed) + Math.max(0, totals.commissionAccruedAed - totals.commissionCashAed)
   );
 
+  /* ---- window-scoped measures: the six consulting months are the mandate;
+   *      everything after Jun 27 is the collections tail, not consulting. ---- */
+  const winRow = rows[MANDATE_END_MONTH];
+  const firstCollectionMonth = rows.find((r) => r.collections > 0)?.m ?? null;
+  const postWindowCollectionsAed = r2(rows.filter((r) => r.m > MANDATE_END_MONTH).reduce((a, r) => a + r.collections, 0));
+  const windowMeasures = {
+    firstCollectionMonth,
+    netOperatingCashAed: winRow ? winRow.cumulativeNetOperatingCash : 0,
+    freshAed: winRow ? winRow.cumulativeFresh : 0,
+    // Recovery inside the window floors net operating cash at zero — a negative
+    // operating balance means nothing is recovered yet, never "more than invested".
+    unrecoveredProgrammeAed: r2(Math.max(0, PROGRAMME_SCHEDULED_TOTAL - Math.max(0, winRow ? winRow.cumulativeNetOperatingCash : 0))),
+    postWindowCollectionsAed,
+    signedInWindowPct: achievementPct,
+  };
+
   return {
     config: cfg, deals, rows, dealFlows: flows, totals,
     milestones: {
@@ -379,8 +421,9 @@ export function computeLedger(deals: DealSpec[], config: CashConfig): LedgerResu
       peakCashExposureAed,
       unrecoveredProgrammeAed,
       remainingFinancialCommitmentsAed,
+      windowMeasures,
       recoveryNote:
-        "Recovery is a derived measure: min(cumulative programme investment, cumulative net operating cash). It is never a simultaneous cash draw alongside reinvestment — the single-account waterfall guarantees the separation.",
+        "Recovery is a derived measure: min(cumulative programme investment, cumulative net operating cash) — never a simultaneous cash draw alongside reinvestment; the single-account waterfall guarantees the separation. Milestones dated after Jun 27 recover through the collections tail, after consulting has ended.",
     },
   };
 }
@@ -413,7 +456,7 @@ export const SCENARIOS: ScenarioSpec[] = [
   {
     id: "signing-plus-1",
     name: "Contract signing delayed one month",
-    description: "Every closure slips one month — the CEO's exact question: February business arrives in March.",
+    description: "Every closure slips one month — February business arrives in March.",
     shiftMonths: 1,
   },
   {

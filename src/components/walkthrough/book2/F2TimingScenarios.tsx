@@ -2,7 +2,7 @@
 
 /**
  * Book II · F2 — Collections, reinvestment & timing scenarios.
- * The CEO's eight timing cases: what each does to month-wise investment,
+ * Eight timing cases: what each does to month-wise investment,
  * collections, reinvestment eligibility, fresh capital, exposure, recovery and
  * self-funding — without confusing signed business with available cash.
  */
@@ -52,7 +52,7 @@ export default function F2TimingScenarios() {
 
       <Section
         title="Select a commercial timing scenario"
-        caption="The CEO's cases — one month of signing slip, collections slipping beyond terms, no early business, or better-than-expected advances"
+        caption="Eight selectable cases — one month of signing slip, collections slipping beyond terms, no early business, or better-than-expected advances"
         right={<IntegrityChip label="Scenarios re-run the single-account ledger" tone="neutral" />}
       >
         <Item className="overflow-hidden rounded-xl border border-zinc-200 bg-white">
@@ -118,7 +118,7 @@ export default function F2TimingScenarios() {
               <tbody>
                 {first6.map((r) => (
                   <tr key={r.month} className="border-b border-zinc-100 text-xs hover:bg-zinc-50/60">
-                    <td className="px-4 py-3 font-semibold text-zinc-900">{r.month}{r.month === "Jun 27" ? " · mandate ends" : ""}</td>
+                    <td className="px-4 py-3 font-semibold text-zinc-900">{r.month}{r.month === "Jun 27" ? " · consulting ends" : ""}</td>
                     <td className="px-4 py-3 font-mono text-zinc-700">{aedNum(r.need)}</td>
                     <td className="px-4 py-3 font-mono text-zinc-500">{r.invoices > 0 ? aedNum(Math.round(r.invoices)) : "—"}</td>
                     <td className="px-4 py-3 font-mono text-zinc-700">{r.collections > 0 ? aedNum(Math.round(r.collections)) : "—"}</td>
@@ -148,7 +148,7 @@ export default function F2TimingScenarios() {
           <p className="mt-3 text-sm leading-relaxed text-zinc-700">
             {active === "signing-plus-1" ? (
               <>
-                The exact case the CEO raised: February&apos;s business arriving in March. Signing slips a month, so invoicing, collections, reinvestment and recovery all shift with it — while the programme calendar does not. By June, cumulative fresh capital is {aedShort(junRow.cumulativeFresh)} against {aedShort(PROGRAMME_SCHEDULED_TOTAL)} of programme spend alone; the delivery bridging beyond it recovers only after the mandate.
+                February&apos;s business arriving in March: signing slips a month, so invoicing, collections, reinvestment and recovery all shift with it — while the programme calendar does not. By the 2 July close-out, cumulative fresh capital is {aedShort(junRow.cumulativeFresh)} against {aedShort(PROGRAMME_SCHEDULED_TOTAL)} of programme spend alone; the delivery bridging beyond it recovers through the post-window collections tail.
               </>
             ) : active === "no-early-business" ? (
               <>
@@ -160,7 +160,7 @@ export default function F2TimingScenarios() {
               </>
             ) : (
               <>
-                Under this timing, cumulative fresh capital peaks at {aedShort(L.milestones.peakCashExposureAed)}; collections reach {aedShort(L.totals.collectionsAed)} across the horizon and {aedShort(L.totals.reinvestedAed)} of programme spending is funded internally. Recovery of the programme investment is a derived measure — {L.milestones.recoveryNote}
+                Under this timing, cumulative fresh capital peaks at {aedShort(L.milestones.peakCashExposureAed)}; collections reach {aedShort(L.totals.collectionsAed)} across the window plus tail and {aedShort(L.totals.reinvestedAed)} of programme spending is funded internally. Recovery of the programme investment is a derived measure — {L.milestones.recoveryNote}
               </>
             )}
           </p>
@@ -197,7 +197,7 @@ export default function F2TimingScenarios() {
               />
             ))}
             <ReferenceLine y={PROGRAMME_SCHEDULED_TOTAL} stroke={ACHART.mid} strokeDasharray="4 4" label={{ value: "programme investment 178,048", position: "insideTopRight", fontSize: 9, fill: ACHART.mid }} />
-            <ReferenceLine x={monthLabel(6)} stroke={ACHART.faint} label={{ value: "mandate ends", position: "top", fontSize: 9, fill: ACHART.soft }} />
+            <ReferenceLine x={monthLabel(6)} stroke={ACHART.faint} label={{ value: "consulting ends · 2 Jul 27", position: "top", fontSize: 9, fill: ACHART.soft }} />
           </LineChart>
         </ChartFrame>
       </Section>

@@ -109,7 +109,7 @@ export default function Ch04() {
             <RouteIcon className="h-3.5 w-3.5 shrink-0 text-achala" />
             <p className="text-[10px] leading-relaxed text-zinc-500">
               A closure only happens after gate 08 — a signed PO/SOW or a verified disqualification. Everything before
-              that is preparation the CEO can inspect in the dossiers below.
+              that is preparation, inspectable in the dossiers below.
             </p>
           </div>
         </Item>

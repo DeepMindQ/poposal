@@ -64,7 +64,7 @@ export default function Ch07() {
         num="07"
         kicker="Chapter 07 · Investment & personal accountability"
         title="AED 178,048 scheduled funding — with the consultant's own fees at risk"
-        lead="The investment framework separates establishment, recurring operations and consulting resources. Every figure below is AED as published in the proposal; the payment calendar governs actual cash flow — and the judgment tools at the end of this chapter let the CEO test achievement, recovery and deal economics directly in the meeting."
+        lead="The investment framework separates establishment, recurring operations and consulting resources. Every figure below is AED as published in the proposal; the payment calendar governs actual cash flow — and the judgment tools at the end of this chapter test achievement, recovery and deal economics directly in the meeting."
       />
 
       <Section title="The investment stack" caption="One-time establishment, recurring operations, technology and reserves">
@@ -311,7 +311,7 @@ export default function Ch07() {
       {/* Bridge into Book II — the financial simulator */}
       <Section
         title="Where this chapter hands over — Book II"
-        caption="The mandate economics are settled above; the CEO's reinvestment and recovery questions continue in the Financial Simulator"
+        caption="The mandate economics are settled above; reinvestment and recovery continue in the Financial Simulator"
         right={<IntegrityChip label="Book II · Financial simulator — five modules" tone="neutral" />}
       >
         <Item className="overflow-hidden rounded-xl border border-zinc-950 bg-zinc-950">

@@ -115,7 +115,7 @@ export default function F5AchievementGrid() {
               <Item className="rounded-xl border border-zinc-200 bg-white p-4">
                 <p className="text-[10px] uppercase tracking-wider text-zinc-400">Modeled collections</p>
                 <p className="mt-1 font-mono text-lg font-semibold text-zinc-950"><AnimatedNumber value={row.collectionsAed} format={(v) => aedShort(v)} /></p>
-                <p className="mt-0.5 text-[10px] text-zinc-400">across the horizon, current timing</p>
+                <p className="mt-0.5 text-[10px] text-zinc-400">across the window plus collections tail, current timing</p>
               </Item>
               <Item className="rounded-xl border border-zinc-200 bg-white p-4">
                 <p className="text-[10px] uppercase tracking-wider text-zinc-400">Project contribution</p>
