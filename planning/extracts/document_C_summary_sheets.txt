@@ -1,0 +1,102 @@
+
+########## SHEET: 00 Account Portfolio ##########
+  1: ACHALA | ACCOUNT PURSUIT PORTFOLIO
+  2: Management review • 10 representative UAE accounts • USD • research hypotheses, not qualified pipeline
+  4: Account worksheet | Net low | Net high | Hypotheses | Qualification | Decision review | Evidence IDs — O1 | Evidence IDs — O2
+  5: 01 Sukoon Insurance | 43800 | 86280 | 2 | Not validated | Row 307 | 01-E01 | 01-CAP1 | 01-E02 | 01-CAP2
+  6: 02 Sharjah Islamic Bank | 38000 | 73400 | 2 | Not validated | Row 260 | 02-E01 | 02-CAP1 | 02-E02 + 02-E03 | 02-CAP2
+  7: 03 AD Ports Group | 75620 | 133960 | 2 | Not validated | Row 263 | 03-E02 | 03-CAP1 | 03-E01 | 03-CAP2
+  8: 04 Kitopi | 22600 | 44400 | 2 | Not validated | Row 264 | 04-E01 + 04-E02 | 04-CAP1 | 04-E01 + 04-E02 | 04-CAP2
+  9: 05 MultiBank Group | 57040 | 105860 | 2 | Not validated | Row 263 | 05-E02 | 05-CAP1 | 05-E01 | 05-CAP2
+ 10: 06 Julphar | 49800 | 89240 | 2 | Not validated | Row 260 | 06-E01 + 06-E02 | 06-CAP1 | 06-E01 + 06-E02 | 06-CAP2
+ 11: 07 LeasePlan Emirates | 37120 | 68280 | 2 | Not validated | Row 257 | 07-E01 + 07-E02 | 07-CAP1 | 07-E01 + 07-E02 | 07-CAP2
+ 12: 08 Mashreq Corporate | 97680 | 174320 | 2 | Not validated | Row 259 | 08-E01 + 08-E02 | 08-CAP1 | 08-E03 | 08-CAP2
+ 13: 09 Telford Offshore | 25000 | 47340 | 2 | Not validated | Row 259 | 09-E01 + 09-E02 + 09-E03 | 09-CAP1 | 09-E02 + 09-E03 | 09-CAP2
+ 14: 10 Banke International | 12640 | 25720 | 2 | Not validated | Row 263 | 10-E01 | 10-CAP1 | 10-E01 | 10-CAP2
+ 15: PORTFOLIO TOTAL | 459300 | 848800 | 20 | Not pipeline
+ 17: Read the existing account thesis first; the new decision review, scoring and commercial approval scenario are located at the row shown in column F.
+ 19: Management checkpoints
+ 20: Qualified pipeline |  | Not established from this workbook
+ 21: Customer meetings / buying authority |  | Not established; all contacts and roles require reconfirmation
+ 22: Contracted business |  | Not established
+ 23: Delivery cost and margin |  | Pending finance / delivery input
+ 24: Source verification |  | Recorded source references retained; not independently reverified in this revision
+
+########## SHEET: 01 Commercial Methodology ##########
+  1: RESEARCH TO COMMERCIAL DECISION
+  2: Review method • proposed refinements following initial submission • no claim of a historical decision log
+  4: Step | Evidence required | Decision to make | Control | Account worksheet section | Accountable role
+  5: 01 Research | Original SAIF, official announcements and recorded public sources | Identify observable business signals | Retain filename, cell and URL; confirm recency | Sections 01–03, 11 | SDR / Sales Consultant
+  6: 02 Interpret | Observed signal and potential business effect | Define what might create a serviceable gap | Distinguish fact from inference; state counter-hypothesis | Sections 04, 12 | Sales Consultant
+  7: 03 Establish fit | Achala published service / nearest case | Choose relevant bounded scope | Do not imply specialist credentials or available capacity | Sections 05, 12 | Offshore CGO / delivery
+  8: 04 Select / reject | Alternative offerings, incumbent ownership, access constraints | Prioritise conditional entry; reject or defer broad scope | Document why and what would reverse the decision | Section 12 | Sales Consultant
+  9: 05 Access / qualify | Current role, owner, sponsor, authority, requirements, budget | Decide whether to invest in discovery | No implied relationship or validated demand | Sections 06–07, 12 | Sales Consultant / SDR
+ 10: 06 Assess priority | Evidence-supported 1–5 scores | Compare qualified opportunities | Leave unknowns blank; score is not conversion probability | Section 13 | Sales Consultant / CGO
+ 11: 07 Approve economics | Scope, effort, rate, overlap, discount, delivery cost | Bid / no bid and approved margin | No margin if cost or threshold is missing | Sections 08, 14 | CGO / finance
+ 12: 08 Pursue or pause | Signed commitment or verified disqualification | Obtain PO/SOW or stop | Recognise signed net value only; no double counting | Section 07 | Sales Consultant / CGO
+ 14: Evidence classification and limits
+ 15: Recorded public signal |  | The original workbook records a public reference; publication and interpretation require verification before use.
+ 16: Recorded Achala capability |  | Existing service/case reference, not proof of domain-specific delivery or available staff.
+ 17: Baseline SAIF |  | Raw historical research; preserve attribution and reconfirm roles and facts.
+ 18: Commercial inference |  | Reasoned interpretation of a signal; counter-hypothesis recorded.
+ 19: Opportunity hypothesis |  | Potential bounded engagement, not customer demand or pipeline.
+ 20: Internal validation pending |  | Delivery, security, margin or authority not confirmed.
+ 21: Customer validated |  | Only use after direct documented confirmation; none established in this revision.
+ 22: AI-assisted preparation |  | AI assisted research synthesis, structuring and drafting. Commercial judgements remain proposals to be challenged and validated; no invented historical activity.
+
+########## SHEET: 02 Evidence Register ##########
+  1: EVIDENCE REGISTER | REFERENCE INDEX
+  2: Recorded sources from the supplied thesis; no new external verification claimed. Evidence IDs also appear in the revised playbook.
+  4: Evidence ID | Account | Classification | Recorded signal / case | Original URL / file | Original thesis location | Verification boundary
+  5: 01-E01 | 01 Sukoon Insurance | Recorded public signal | AI/OCR first-notice-of-loss launched | https://www.meinsurancereview.com/News/View-NewsLetter-Article?Type=MiddleEast&id=96677 | 01 Sukoon Insurance!A24:J24 | Carried forward; not independently rechecked in this revision
+  6: 01-E02 | 01 Sukoon Insurance | Recorded public signal | Mashreq embedded SME insurance | https://fintechnews.ae/32355/insurtech/mashreq-sukoon-sme-embedded-insurance/ | 01 Sukoon Insurance!A25:J25 | Carried forward; not independently rechecked in this revision
+  7: 01-CAP1 | 01 Sukoon Insurance | Recorded Achala capability | German automotive automated tests; reported 50% lower manual effort. | https://www.achalasolutions.com/automotivesolutions | 01 Sukoon Insurance!A41:J41 | Transferable experience; confirm technical and staffing fit
+  8: 01-CAP2 | 01 Sukoon Insurance | Recorded Achala capability | Indian bank loan OCR and workflow engineering; adjacent experience only. | https://www.achalasolutions.com/ | 01 Sukoon Insurance!A42:J42 | Transferable experience; confirm technical and staffing fit
+  9: 01-BASE | 01 Sukoon Insurance | Baseline SAIF | SAIF_Masterfinal.xlsx / A9 | SAIF_Masterfinal.xlsx | 01 Sukoon Insurance!C10:J11; original archive | Preserved; source date and current role require validation
+ 10: 02-E01 | 02 Sharjah Islamic Bank | Recorded public signal | Network International merchant payments partnership | https://www.network.ae/en/about-us/press-and-media/news/sharjah-islamic-bank-partners-with-network-international-to-offer-integrated-payment-solutions | 02 Sharjah Islamic Bank!A24:J24 | Carried forward; not independently rechecked in this revision
+ 11: 02-E02 | 02 Sharjah Islamic Bank | Recorded public signal | Trade finance job posting identifies manual process automation | https://www.sib.ae/en/Job-detail?id=53979293-d527-4594-94f7-44e7dc161220 | 02 Sharjah Islamic Bank!A25:J25 | Carried forward; not independently rechecked in this revision
+ 12: 02-E03 | 02 Sharjah Islamic Bank | Recorded public signal | haifin membership | https://www.wam.ae/en/article/b38cg1n-sharjah-islamic-bank-joins-haifin-platform-combat | 02 Sharjah Islamic Bank!A26:J26 | Carried forward; not independently rechecked in this revision
+ 13: 02-CAP1 | 02 Sharjah Islamic Bank | Recorded Achala capability | BMW SAP finance support across 100+ interfaces; transferable finance-data engineering. | https://www.achalasolutions.com/automotivesolutions | 02 Sharjah Islamic Bank!A42:J42 | Transferable experience; confirm technical and staffing fit
+ 14: 02-CAP2 | 02 Sharjah Islamic Bank | Recorded Achala capability | Indian bank loan OCR case; 40–60% reduction in manual effort in that case. | https://www.achalasolutions.com/ | 02 Sharjah Islamic Bank!A43:J43 | Transferable experience; confirm technical and staffing fit
+ 15: 02-BASE | 02 Sharjah Islamic Bank | Baseline SAIF | SAIF_Masterfinal.xlsx / A9 | SAIF_Masterfinal.xlsx | 02 Sharjah Islamic Bank!C10:J11; original archive | Preserved; source date and current role require validation
+ 16: 03-E01 | 03 AD Ports Group | Recorded public signal | Noatum doubles trucking fleet to over 850 and combines with rail | https://www.adportsgroup.com/news-and-media/2026/10/28/noatum-logistics-accelerates-gcc-growth-by-doubling-its-trucking-fleet-to-over-850-units/ | 03 AD Ports Group!A24:J24 | Carried forward; not independently rechecked in this revision
+ 17: 03-E02 | 03 AD Ports Group | Recorded public signal | Noatum integrated into operating clusters | https://www.noatumports.com/news-media/ad-ports-group-completes-restructuring-of-noatum-group-assets/ | 03 AD Ports Group!A25:J25 | Carried forward; not independently rechecked in this revision
+ 18: 03-CAP1 | 03 AD Ports Group | Recorded Achala capability | BMW SAP finance interface support; KIMS operational/financial dashboards. | https://www.achalasolutions.com/automotivesolutions | 03 AD Ports Group!A41:J41 | Transferable experience; confirm technical and staffing fit
+ 19: 03-CAP2 | 03 AD Ports Group | Recorded Achala capability | German Teleservice Switchboard vehicle-to-backend engineering and telematics testing. | https://www.achalasolutions.com/automotivesolutions | 03 AD Ports Group!A42:J42 | Transferable experience; confirm technical and staffing fit
+ 20: 03-BASE | 03 AD Ports Group | Baseline SAIF | SAIF_Masterfinal.xlsx / A9 | SAIF_Masterfinal.xlsx | 03 AD Ports Group!C10:J11; original archive | Preserved; source date and current role require validation
+ 21: 04-E01 | 04 Kitopi | Recorded public signal | EvolutionX led $50M growth capital round, Jan 2026 | https://evolutionx.com.sg/news/evolutionx-makes-first-investment-in-gcc-leads-50m-growth-capital-raised-by-fb-tech-leader-kitopi/ | 04 Kitopi!A24:J24 | Carried forward; not independently rechecked in this revision
+ 22: 04-E02 | 04 Kitopi | Recorded public signal | Funding supports loyalty and franchise growth | https://www.wamda.com/en/2026/02/kitopi-raises-50-million-growth-capital-led-evolutionx | 04 Kitopi!A25:J25 | Carried forward; not independently rechecked in this revision
+ 23: 04-CAP1 | 04 Kitopi | Recorded Achala capability | German automotive connected-platform automation; transferable testing approach. | https://www.achalasolutions.com/automotivesolutions | 04 Kitopi!A41:J41 | Transferable experience; confirm technical and staffing fit
+ 24: 04-CAP2 | 04 Kitopi | Recorded Achala capability | KIMS hospital BI case with 150+ dashboards; transferable reporting design. | https://www.achalasolutions.com/healthcaresolutions | 04 Kitopi!A42:J42 | Transferable experience; confirm technical and staffing fit
+ 25: 04-BASE | 04 Kitopi | Baseline SAIF | SAIF_Masterfinal.xlsx / A9 | SAIF_Masterfinal.xlsx | 04 Kitopi!C10:J11; original archive | Preserved; source date and current role require validation
+ 26: 05-E01 | 05 MultiBank Group | Recorded public signal | Universal USDU settlement MoU, Nov 2026; proposed collaboration | https://multibank.exchange/en/about/company-news/multibank-group-and-universal-sign-agreement-to-develop-usdu-settlement-capabilities-for-institutional-clients | 05 MultiBank Group!A24:J24 | Carried forward; not independently rechecked in this revision
+ 27: 05-E02 | 05 MultiBank Group | Recorded public signal | Institutional exchange platform | https://exchange.multibank.com/en | 05 MultiBank Group!A25:J25 | Carried forward; not independently rechecked in this revision
+ 28: 05-CAP1 | 05 MultiBank Group | Recorded Achala capability | Achala AI-powered KYC system; published 60% faster onboarding in that case. | https://www.achalasolutions.com/ | 05 MultiBank Group!A41:J41 | Transferable experience; confirm technical and staffing fit
+ 29: 05-CAP2 | 05 MultiBank Group | Recorded Achala capability | BMW SAP finance interface support and German automotive regression automation. | https://www.achalasolutions.com/automotivesolutions | 05 MultiBank Group!A42:J42 | Transferable experience; confirm technical and staffing fit
+ 30: 05-BASE | 05 MultiBank Group | Baseline SAIF | SAIF_Masterfinal.xlsx / A9 | SAIF_Masterfinal.xlsx | 05 MultiBank Group!C10:J11; original archive | Preserved; source date and current role require validation
+ 31: 06-E01 | 06 Julphar | Recorded public signal | IBM and SAP announced S/4HANA modernisation, July 2026 | https://mea.newsroom.ibm.com/julphar-collaborates-with-ibm-and-sap | 06 Julphar!A24:J24 | Carried forward; not independently rechecked in this revision
+ 32: 06-E02 | 06 Julphar | Recorded public signal | Julphar programme announcement | https://www.julphar.net/en/press | 06 Julphar!A25:J25 | Carried forward; not independently rechecked in this revision
+ 33: 06-CAP1 | 06 Julphar | Recorded Achala capability | BMW SAP finance support since 2013, 100+ interfaces; no S/4HANA migration claim. | https://www.achalasolutions.com/automotivesolutions | 06 Julphar!A41:J41 | Transferable experience; confirm technical and staffing fit
+ 34: 06-CAP2 | 06 Julphar | Recorded Achala capability | KIMS operational and financial dashboard case. | https://www.achalasolutions.com/healthcaresolutions | 06 Julphar!A42:J42 | Transferable experience; confirm technical and staffing fit
+ 35: 06-BASE | 06 Julphar | Baseline SAIF | SAIF_Masterfinal.xlsx / A9 | SAIF_Masterfinal.xlsx | 06 Julphar!C10:J11; original archive | Preserved; source date and current role require validation
+ 36: 07-E01 | 07 LeasePlan Emirates | Recorded public signal | BlueFive acquired Ayvens’ 49% stake; Solutions+ holds 51% | https://leaseplanemirates.ae/about-us/ | 07 LeasePlan Emirates!A24:J24 | Carried forward; not independently rechecked in this revision
+ 37: 07-E02 | 07 LeasePlan Emirates | Recorded public signal | BlueFive portfolio reports ~7,000 vehicles | https://bluefivecapital.com/en/portfolio | 07 LeasePlan Emirates!A25:J25 | Carried forward; not independently rechecked in this revision
+ 38: 07-CAP1 | 07 LeasePlan Emirates | Recorded Achala capability | KIMS BI financial and operational reporting. | https://www.achalasolutions.com/healthcaresolutions | 07 LeasePlan Emirates!A41:J41 | Transferable experience; confirm technical and staffing fit
+ 39: 07-CAP2 | 07 LeasePlan Emirates | Recorded Achala capability | German vehicle-to-backend TSSB and connected-platform tests. | https://www.achalasolutions.com/automotivesolutions | 07 LeasePlan Emirates!A42:J42 | Transferable experience; confirm technical and staffing fit
+ 40: 07-BASE | 07 LeasePlan Emirates | Baseline SAIF | SAIF_Masterfinal.xlsx / A9 | SAIF_Masterfinal.xlsx | 07 LeasePlan Emirates!C10:J11; original archive | Preserved; source date and current role require validation
+ 41: 08-E01 | 08 Mashreq Corporate | Recorded public signal | Corporate API marketplace launched May 2025 | https://www.mashreq.com/uae/news/2025/may/mashreq-unveils-api-marketplace/ | 08 Mashreq Corporate!A24:J24 | Carried forward; not independently rechecked in this revision
+ 42: 08-E02 | 08 Mashreq Corporate | Recorded public signal | ISO 20022 updates for corporate H2H/API clients | https://www.uae.mashreqcmsapi.com/en/uae/neo/transparency/swift-iso20022/ | 08 Mashreq Corporate!A25:J25 | Carried forward; not independently rechecked in this revision
+ 43: 08-E03 | 08 Mashreq Corporate | Recorded public signal | Traydstream expanded partnership | https://traydstream.com/news/traydstream-and-mashreq-expand-partnership-to-transform-trade-finance | 08 Mashreq Corporate!A26:J26 | Carried forward; not independently rechecked in this revision
+ 44: 08-CAP1 | 08 Mashreq Corporate | Recorded Achala capability | BMW SAP finance 100+ interfaces; connected-platform regression. | https://www.achalasolutions.com/automotivesolutions | 08 Mashreq Corporate!A42:J42 | Transferable experience; confirm technical and staffing fit
+ 45: 08-CAP2 | 08 Mashreq Corporate | Recorded Achala capability | Indian-bank OCR loan disbursement; transferable document handling, not trade-specific. | https://www.achalasolutions.com/ | 08 Mashreq Corporate!A43:J43 | Transferable experience; confirm technical and staffing fit
+ 46: 08-BASE | 08 Mashreq Corporate | Baseline SAIF | SAIF_Masterfinal.xlsx / A9 | SAIF_Masterfinal.xlsx | 08 Mashreq Corporate!C10:J11; original archive | Preserved; source date and current role require validation
+ 47: 09-E01 | 09 Telford Offshore | Recorded public signal | Q2 revenue $52M, H1 $93M; vessel utilisation varies | https://www.rivieramm.com/news-content-hub/telford-offshore-says-strategy-delivering-satisfactory-returns-89473 | 09 Telford Offshore!A24:J24 | Carried forward; not independently rechecked in this revision
+ 48: 09-E02 | 09 Telford Offshore | Recorded public signal | Olav Andreas Sissener appointed CFO 1 March 2026 | https://telfordoffshore.com/news-events/telford-offshore-changes-to-executive-management-team/ | 09 Telford Offshore!A25:J25 | Carried forward; not independently rechecked in this revision
+ 49: 09-E03 | 09 Telford Offshore | Recorded public signal | Q3 transitional utilisation and revised guidance | https://www.rivieramm.com/news-content-hub/telford-offshore-revises-full-year-editda-guidance-90362 | 09 Telford Offshore!A26:J26 | Carried forward; not independently rechecked in this revision
+ 50: 09-CAP1 | 09 Telford Offshore | Recorded Achala capability | KIMS operational and financial analytics. | https://www.achalasolutions.com/healthcaresolutions | 09 Telford Offshore!A42:J42 | Transferable experience; confirm technical and staffing fit
+ 51: 09-CAP2 | 09 Telford Offshore | Recorded Achala capability | Indian-bank OCR document analysis; transferable administrative workflow. | https://www.achalasolutions.com/ | 09 Telford Offshore!A43:J43 | Transferable experience; confirm technical and staffing fit
+ 52: 09-BASE | 09 Telford Offshore | Baseline SAIF | SAIF_Masterfinal.xlsx / A9 | SAIF_Masterfinal.xlsx | 09 Telford Offshore!C10:J11; original archive | Preserved; source date and current role require validation
+ 53: 10-E01 | 10 Banke International | Recorded public signal | Banke Capital secured Samana Business Hub master agency, May 2026; separate affiliate | https://gulfnews.com/amp/story/business%2Fcorporate-news%2Fbanke-capital-and-samana-developers-join-hands-for-samana-business-hub-in-landmark-dubai-real-estate-event-1.500549739 | 10 Banke International!A24:J24 | Carried forward; not independently rechecked in this revision
+ 54: 10-CAP1 | 10 Banke International | Recorded Achala capability | KIMS operational dashboards; transferable reporting. | https://www.achalasolutions.com/healthcaresolutions | 10 Banke International!A40:J40 | Transferable experience; confirm technical and staffing fit
+ 55: 10-CAP2 | 10 Banke International | Recorded Achala capability | KIMS operational analytics plus published software product engineering capability; no property SaaS credential assumed. | https://www.achalasolutions.com/healthcaresolutions | 10 Banke International!A41:J41 | Transferable experience; confirm technical and staffing fit
+ 56: 10-BASE | 10 Banke International | Baseline SAIF | SAIF_Masterfinal.xlsx / A9 | SAIF_Masterfinal.xlsx | 10 Banke International!C10:J11; original archive | Preserved; source date and current role require validation

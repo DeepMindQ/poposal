@@ -1,0 +1,562 @@
+     1→  1671→allocate sales and delivery capacity.
+     2→  1672→
+     3→  1673→9.1 Qualified pipeline requirements
+     4→  1674→
+     5→  1675→Table 35. Route / Qualified opportunities
+     6→  1676→
+     7→  1677→ Route                                       Qualified opportunities   Value USD K       Win target USD K
+     8→  1678→ Relationships / referrals                 10                   600               150
+     9→  1679→ UAE partners                         10                   600               150
+    10→  1680→ Direct strategic                        10                   650               100
+    11→  1681→ Active demand                        7                    525               75
+    12→  1682→ UAE campaign inbound                  3                    125               25
+    13→  1683→ Total                               40                   2500              500
+    14→  1684→
+    15→  1685→USD 2.5m of cumulative qualified opportunities provides 5x coverage of the USD 500K objective,
+    16→  1686→equivalent to 20% assumed value conversion. This deliberately allows for new-market access,
+    17→  1687→competition and procurement slippage; it is a planning assumption, not an Achala historical or
+    18→  1688→industry benchmark. Monitor observed conversion monthly. Open pipeline excludes won and lost
+    19→  1689→items and is segmented by credible decision date.
+    20→  1690→
+    21→  1691→Table 36. Value conversion assumption / Qualified value required for USD 500K
+    22→  1692→
+    23→  1693→ Value conversion assumption                    Qualified value required for USD 500K
+    24→  1694→ 10%                              USD 5.00m
+    25→  1695→ 15%                              USD 3.33m
+    26→  1696→ 20%                              USD 2.50m
+    27→  1697→ 25%                              USD 2.00m
+    28→  1698→ 30%                              USD 1.67m
+    29→  1699→
+    30→  1700→
+    31→  1701→
+    32→  1702→
+    33→  1703→
+    34→  1704→Figure 16. Revenue architecture: account coverage is not pipeline; qualified value is not booked revenue. Funnel widths
+    35→  1705→are schematic.
+    36→  1706→
+    37→  1707→
+    38→  1708→
+    39→  1709→                                                                             PRIVATE & CONFIDENTIAL   | 31
+    40→  1710→===== PAGE 32 =====
+    41→  1711→ACHALA IT SOLUTIONS / UAE GTM, SALES & REVENUE GENERATION
+    42→  1712→
+    43→  1713→9.2 Monthly commercial milestones
+    44→  1714→
+    45→  1715→
+    46→  1716→
+    47→  1717→
+    48→  1718→
+    49→  1719→Figure 17. Cumulative signed-business objective (USD thousands), with final close-out through 2 July.
+    50→  1720→
+    51→  1721→Table 37. Month / Illustrative closure mix
+    52→  1722→
+    53→  1723→ Month               Illustrative closure mix                                  Cumulative target
+    54→  1724→
+    55→  1725→ January           Scope early work; close earlier if available.             USD 0K baseline
+    56→  1726→
+    57→  1727→ February        USD 25K UAE inbound.                         USD 25K
+    58→  1728→
+    59→  1729→ March         USD 100K relationship-led.                      USD 125K
+    60→  1730→
+    61→  1731→ April          USD 100K partner + USD 25K active demand.          USD 250K
+    62→  1732→
+    63→  1733→ May           USD 75K direct + USD 50K warm.                  USD 375K
+    64→  1734→
+    65→  1735→ June          USD 50K partner + USD 50K active + USD 25K direct.     USD 500K
+    66→  1736→
+    67→  1737→
+    68→  1738→
+    69→  1739→The sequence reconciles with the nine-deal acquisition mix. No particular customer or route is
+    70→  1740→assumed to close in a given month; actual opportunities replace placeholders as evidence emerges.
+    71→  1741→
+    72→  1742→Coverage and forecast control
+    73→  1743→
+    74→  1744→Remaining target divided by the observed value conversion rate provides a working coverage
+    75→  1745→requirement. If USD 250K remains at 20% conversion, approximately USD 1.25m of relevant open
+    76→  1746→qualified value is needed. Adjust for purchasing dates, resource feasibility and concentration risk. A
+    77→  1747→late-stage deal without sponsor-confirmed procurement is not a forecast commitment.
+    78→  1748→
+    79→  1749→
+    80→  1750→
+    81→  1751→
+    82→  1752→
+    83→  1753→                                                                             PRIVATE & CONFIDENTIAL   | 32
+    84→  1754→===== PAGE 33 =====
+    85→  1755→ACHALA IT SOLUTIONS / UAE GTM, SALES & REVENUE GENERATION
+    86→  1756→
+    87→  1757→9.3 Management checkpoints and intervention
+    88→  1758→
+    89→  1759→Table 38. Review / Evidence objective
+    90→  1760→
+    91→  1761→ Review             Evidence objective                     Intervention if behind
+    92→  1762→
+    93→  1763→                  8–12 qualified opportunities; ~USD     Narrow offers; prioritise warm/SI access;
+    94→  1764→ 29 Jan
+    95→  1765→                 500K generated.                      review actual held meetings.
+    96→  1766→
+    97→  1767→               USD 25K secured; ~USD 1m            Escalate weak conversion, resource or
+    98→  1768→ 26 Feb
+    99→  1769→                      generated.                                pricing issues.
+   100→  1770→
+   101→  1771→               USD 125K secured; ~USD 1.6m         Reforecast stalled deals; establish buyer-
+   102→  1772→ 31 Mar
+   103→  1773→                      generated.                          backed action plans.
+   104→  1774→
+   105→  1775→               USD 250K secured; ~USD 2.1m        Resolve procurement, approvals and
+   106→  1776→ 30 Apr
+   107→  1777→                      generated.                           replacement coverage.
+   108→  1778→
+   109→  1779→               USD 375K secured; ~USD 2.5m        Focus on purchase-ready opportunities;
+   110→  1780→ 31 May
+   111→  1781→                      generated.                         keep new access.
+   112→  1782→
+   113→  1783→                                                                Validate settlement and eligible late-stage
+   114→  1784→ 30 Jun / 2 Jul      USD 500K target; final signed value.
+   115→  1785→                                                                 opportunities.
+   116→  1786→
+   117→  1787→
+   118→  1788→
+   119→  1789→9.4 Weekly sales dashboard
+   120→  1790→
+   121→  1791→  Signed net commercial value and recognised revenue / cash collected as separate lines.
+   122→  1792→  New qualified and open opportunity value; ageing, wins and losses by source.
+   123→  1793→  New customer meetings, held versus booked, customer-confirmed actions and decision dates.
+   124→  1794→   Proposals, procurement milestones, delivery capacity and approvals outstanding.
+   125→  1795→   Actual expenditure, available operating advances and budget variance.
+   126→  1796→The weekly dashboard goes to the CGO for decisions on coverage, technical ownership, proposal
+   127→  1797→deadlines, scope changes and bid/no-bid. Escalate material commercial decisions to the CEO
+   128→  1798→through the CGO.
+   129→  1799→
+   130→  1800→
+   131→  1801→
+   132→  1802→
+   133→  1803→
+   134→  1804→                                                                             PRIVATE & CONFIDENTIAL   | 33
+   135→  1805→===== PAGE 34 =====
+   136→  1806→ACHALA IT SOLUTIONS / UAE GTM, SALES & REVENUE GENERATION
+   137→  1807→
+   138→  1808→
+   139→  1809→CHAPTER 10
+   140→  1810→10. Commercial investment and voluntary financial
+   141→  1811→assurance
+   142→  1812→
+   143→  1813→Transparent funding, a lean delivery model and a proportionate refund commitment.
+   144→  1814→
+   145→  1815→10.1 Investment I | One-time establishment and deployment
+   146→  1816→
+   147→  1817→The investment framework separates establishment, recurring operations, and consulting resources.
+   148→  1818→All figures are in AED. The detailed allocations explain the funding requirement; the dated cash
+   149→  1819→schedule in Section 10.4 governs payments. Planned funding is AED 178,048, with a separate AED
+   150→  1820→1,624 approval-only reserve.
+   151→  1821→
+   152→  1822→Table 39. One-time investment and deployment provisions (AED)
+   153→  1823→
+   154→  1824→ Investment item                                              AED
+   155→  1825→ Company incorporation and trade licence                                                  18,000
+   156→  1826→ Insurance, Emirates ID, medicals and biometrics                                               3,000
+   157→  1827→ Engagement commencement fee (5 December)                                               5,000
+   158→  1828→ One-way Hyderabad–Dubai airfare                                                         1,000
+   159→  1829→ Colour multifunction printer / scanner                                                 350
+   160→  1830→  Initial printer cartridges                                                             150
+   161→  1831→  Initial A4 paper                                                                    50
+   162→  1832→ UAE business cards                                                               100
+   163→  1833→ Folders, notebooks and stationery                                                    100
+   164→  1834→ Power adapters / extension board                                                     75
+   165→  1835→ Kitchen and household essentials                                                     250
+   166→  1836→ Airport transfer                                                                  125
+   167→  1837→ SIM activation / setup                                                             100
+   168→  1838→ Five annual outreach domains                                                        432
+   169→  1839→ Refundable housing security deposit                                                        1,500
+   170→  1840→ Total one-time funding                                                                 30,232
+   171→  1841→The AED 1,500 housing deposit is recoverable cash, not consumed expenditure. The AED 2,800 of
+   172→  1842→arrival purchases and deposit is funded from the January advance (AED 1,070 of its cushion) and
+   173→  1843→the AED 1,730 deployment top-up. Annual domains are funded in December. None of these
+   174→  1844→amounts is added twice.
+   175→  1845→
+   176→  1846→Achala provides the corporate laptop, branded shirts, existing CRM and offshore delivery support.
+   177→  1847→No standing rental car, handset, separate operating office or return airfare is budgeted; approved
+   178→  1848→trip-specific transport is within the travel provision.
+   179→  1849→
+   180→  1850→
+   181→  1851→
+   182→  1852→
+   183→  1853→
+   184→  1854→                                                                             PRIVATE & CONFIDENTIAL   | 34
+   185→  1855→===== PAGE 35 =====
+   186→  1856→ACHALA IT SOLUTIONS / UAE GTM, SALES & REVENUE GENERATION
+   187→  1857→
+   188→  1858→10.2 Investment II | Recurring UAE operating requirements
+   189→  1859→
+   190→  1860→The onsite operating budget supports self-cooking, a furnished one-bedroom apartment and
+   191→  1861→economical ride-hailing for customer meetings. The amounts below are planned allocations rather
+   192→  1862→than supplier quotations. Groceries use an average of 52 weeks divided by 12 months.
+   193→  1863→
+   194→  1864→Table 40. Monthly operating investment by component (AED)
+   195→  1865→
+   196→  1866→ Component                          Jan      Feb     Mar     Apr     May     Jun       Total
+   197→  1867→ Accommodation with kitchen            4,200    4,200    4,200    4,200    4,200    4,200        25,200
+   198→  1868→  Electricity, water and Wi-Fi              400     400     400     400     400     400         2,400
+   199→  1869→ Groceries (600 per week)                2,600    2,600    2,600    2,600    2,600    2,600        15,600
+   200→  1870→ Laundry, toiletries and essentials          150     150     150     150     150     150         900
+   201→  1871→ Local Careem / Hala / Uber              1,620    1,620    1,620    1,620    1,620    1,620         9,720
+   202→  1872→ Inter-emirate customer travel            1,000    1,000    1,000    1,000    1,000    1,000         6,000
+   203→  1873→ Customer meeting refreshments          400     400     400     400     400     400         2,400
+   204→  1874→ Networking and events                 100     100     100     100     100     100         600
+   205→  1875→ Unlimited mobile data provision          400     400     400     400     400     400         2,400
+   206→  1876→ Printing and stationery replenishment       60      60      60      60      60      60         360
+   207→  1877→ Recurring estimate                   10,930   10,930   10,930   10,930   10,930   10,930        65,580
+   208→  1878→ Advance funding                     12,000   12,000   12,000   12,000   12,000   12,000        72,000
+   209→  1879→January’s AED 12,000 operating advance is payable on 30 December before departure. Recurring
+   210→  1880→investment of AED 10,930 plus initial setup and deposit of AED 2,800 requires AED 13,730; a one-
+   211→  1881→time AED 1,730 top-up covers the difference. February–June retain AED 1,070 monthly for
+   212→  1882→operational variance (AED 5,350 total).
+   213→  1883→
+   214→  1884→The six advances and deployment provision fund both recurring and one-time items. Unused
+   215→  1885→amounts are returned or offset through monthly reconciliation. Housing deposit recovery is tracked
+   216→  1886→separately; no expense is counted twice.
+   217→  1887→
+   218→  1888→
+   219→  1889→
+   220→  1890→
+   221→  1891→
+   222→  1892→                                                                             PRIVATE & CONFIDENTIAL   | 35
+   223→  1893→===== PAGE 36 =====
+   224→  1894→ACHALA IT SOLUTIONS / UAE GTM, SALES & REVENUE GENERATION
+   225→  1895→
+   226→  1896→10.2 Investment II | Technology and operating reserves (continued)
+   227→  1897→
+   228→  1898→Table 41. Subscription investment and separate funding provisions (AED)
+   229→  1899→
+   230→  1900→ Component                                             Monthly / basis          Total AED
+   231→  1901→ ChatGPT Plus                                                         74                  518
+   232→  1902→  Z.ai                                                                66                  462
+   233→  1903→ Canva Pro                                                           28                  196
+   234→  1904→  lemlist                                                             253                   1,771
+   235→  1905→ Contact enrichment / verification                                         147                   1,029
+   236→  1906→ Five outreach mailboxes                                                130                  910
+   237→  1907→ Existing / free CRM                                                     0                    0
+   238→  1908→ Subscription subtotal (Dec–Jun)                                          698                   4,886
+   239→  1909→ Operational variance (Feb–Jun)                               1,070                                   5,350
+   240→  1910→ Scheduled technology and operating cushion                                                         10,236
+   241→  1911→ Corporate administration reserve                              Approval only                          600
+   242→  1912→ Subscription taxes / FX reserve                                         Approval only                  400
+   243→  1913→ July close-out reserve                                        Approval only                          624
+   244→  1914→ Unscheduled reserve subtotal                                                                        1,624
+   245→  1915→ Total technology and reserves                                                                     11,860
+   246→  1916→Technology funding is AED 698 per month from December through June; five annual domains add
+   247→  1917→AED 432 in December only. The AED 1,624 reserve is not a dated payment obligation: draw only
+   248→  1918→against approved actual requirements. Incremental GCC bulk-marketing infrastructure is excluded
+   249→  1919→unless separately approved.
+   250→  1920→
+   251→  1921→Table 42. Reconciliation of Investment II (AED)
+   252→  1922→
+   253→  1923→ Component                                               AED
+   254→  1924→ Six-month recurring UAE operating estimate                                               65,580
+   255→  1925→ Technology and operating cushion                                                       10,236
+   256→  1926→ Separate approval-only reserve                                                             1,624
+   257→  1927→ Total recurring and variable investment                                                   77,440
+   258→  1928→
+   259→  1929→
+   260→  1930→
+   261→  1931→
+   262→  1932→
+   263→  1933→                                                                             PRIVATE & CONFIDENTIAL   | 36
+   264→  1934→===== PAGE 37 =====
+   265→  1935→ACHALA IT SOLUTIONS / UAE GTM, SALES & REVENUE GENERATION
+   266→  1936→
+   267→  1937→10.3 Investment III | Onsite consulting and SDR resources
+   268→  1938→
+   269→  1939→The India-based SDR is included within the consulting engagement at AED 2,000 per month, with
+   270→  1940→no separate invoice. December mobilisation carries no consulting retainer (AED 0 on 31 December).
+   271→  1941→The first gross retainer of AED 12,000 is due on 31 January 2027, after the month’s services, and
+   272→  1942→thereafter at calendar month-end through June.
+   273→  1943→
+   274→  1944→Table 43. Consulting resource allocation and remittance (AED)
+   275→  1945→
+   276→  1946→ Component                                          Monthly            Jan–Jun
+   277→  1947→ Onsite Sales Consultant: personal fee                                  10,000             60,000
+   278→  1948→ Dedicated SDR allocation (included)                                     2,000             12,000
+   279→  1949→ Gross consulting retainer                                           12,000             72,000
+   280→  1950→ TDS withholding assumption (10%)                                     1,200               7,200
+   281→  1951→ Net India remittance                                               10,800             64,800
+   282→  1952→TDS is included within the gross retainer, not additional investment. India withholding classification,
+   283→  1953→remittance and the treatment of any subsequent fee refund require finance and tax review. No July
+   284→  1954→consulting retainer is assumed.
+   285→  1955→
+   286→  1956→Table 44. Funding bridge: scheduled payments and separate reserve (AED)
+   287→  1957→
+   288→  1958→ Investment category                                                                      Total AED
+   289→  1959→ One-time establishment (incorporation, immigration, commencement, flight)                               27,000
+   290→  1960→  Initial deployment top-up (30 December)                                                               1,730
+   291→  1961→ Six operating advances (12,000 × 6)                                                                72,000
+   292→  1962→ Technology and domains (698 × 7 + 432)                                                               5,318
+   293→  1963→ Consulting retainer including SDR                                                                  72,000
+   294→  1964→ Scheduled funding                                                                            178,048
+   295→  1965→ Approval-only reserve (600 + 400 + 624)                                              1,624
+   296→  1966→ Total investment ceiling                                                                        179,672
+   297→  1967→ Investment excluding retainer (ceiling)                                              107,672
+   298→  1968→ Targeted contract value / ceiling                                                                     10.22x
+   299→  1969→At AED 3.6725/USD, the target is AED 1,836,250. The 10.22x ratio compares contracted value
+   300→  1970→with the AED 179,672 base funding ceiling, excluding project delivery and sales commission. If the
+   301→  1971→entire target becomes eligible net committed value and is collected, 2.85% adds AED 52,333.13;
+   302→  1972→combined investment becomes AED 232,005.13 (7.91x). Commission has no target threshold or
+   303→  1973→cap; neither multiple represents profit or collections.
+   304→  1974→
+   305→  1975→
+   306→  1976→
+   307→  1977→
+   308→  1978→
+   309→  1979→                                                                             PRIVATE & CONFIDENTIAL   | 37
+   310→  1980→===== PAGE 38 =====
+   311→  1981→ACHALA IT SOLUTIONS / UAE GTM, SALES & REVENUE GENERATION
+   312→  1982→
+   313→  1983→10.4 Actual payment calendar | December–March
+   314→  1984→
+   315→  1985→Payment dates below are the funding obligations, not the month of expense utilisation. January
+   316→  1986→operating funds are received before travel on 30 December. No consulting retainer is charged in
+   317→  1987→December; the first AED 12,000 gross retainer is due on 31 January. Software funding is paid
+   318→  1988→separately.
+   319→  1989→
+   320→  1990→Table 45. Dated payments due: mobilisation and first quarter (AED)
+   321→  1991→
+   322→  1992→ Payment date                Funding purpose                                AED
+   323→  1993→ 05 Dec 2026 · Sat           Engagement commencement fee                                          5,000
+   324→  1994→ 07 Dec 2026 · Mon         Company incorporation                                               18,000
+   325→  1995→ 07 Dec 2026 · Mon          December software subscriptions                                     698
+   326→  1996→ 07 Dec 2026 · Mon            Five annual outreach domains                                        432
+   327→  1997→ 21 Dec 2026 · Mon          One-way airfare                                                        1,000
+   328→  1998→ 28 Dec 2026 · Mon            Immigration and insurance provision                                       3,000
+   329→  1999→ 30 Dec 2026 · Wed           January operating advance — before departure                            12,000
+   330→  2000→ 30 Dec 2026 · Wed                Initial deployment top-up — before departure                               1,730
+   331→  2001→ 31 Dec 2026 · Thu          December consulting retainer — no charge                                 0
+   332→  2002→ December total           No December retainer                                                41,860
+   333→  2003→ 01 Jan 2027 · Fri          No payment — January advance already funded                             0
+   334→  2004→ 07 Jan 2027 · Thu             January tools only                                                 698
+   335→  2005→ 31 Jan 2027 · Sun             January gross retainer — in arrears                                      12,000
+   336→  2006→ January total            No second operating advance                                          12,698
+   337→  2007→ 01 Feb 2027 · Mon            February operating advance                                            12,000
+   338→  2008→ 05 Feb 2027 · Fri             February tools                                                    698
+   339→  2009→ 28 Feb 2027 · Sun            February gross retainer — in arrears                                     12,000
+   340→  2010→ February total                                                                                  24,698
+   341→  2011→ 01 Mar 2027 · Mon          March operating advance                                              12,000
+   342→  2012→ 05 Mar 2027 · Fri           March tools                                                      698
+   343→  2013→ 31 Mar 2027 · Wed          March gross retainer — in arrears                                       12,000
+   344→  2014→ March total                                                                                    24,698
+   345→  2015→Sunday retainer due dates remain 31 January and 28 February; arrange banking so funds are
+   346→  2016→available by the due date. Technology dates are proposed funding dates, not confirmed vendor
+   347→  2017→renewal dates. The approval-only reserve has no scheduled payment date.
+   348→  2018→
+   349→  2019→
+   350→  2020→
+   351→  2021→
+   352→  2022→
+   353→  2023→                                                                             PRIVATE & CONFIDENTIAL   | 38
+   354→  2024→===== PAGE 39 =====
+   355→  2025→ACHALA IT SOLUTIONS / UAE GTM, SALES & REVENUE GENERATION
+   356→  2026→
+   357→  2027→10.4 Actual payment calendar | April–July (continued)
+   358→  2028→
+   359→  2029→Table 46. Dated payments due: second quarter and close-out (AED)
+   360→  2030→
+   361→  2031→ Payment date                Funding purpose                                AED
+   362→  2032→ 01 Apr 2027 · Thu               April operating advance                                               12,000
+   363→  2033→ 07 Apr 2027 · Wed              April tools                                                       698
+   364→  2034→ 30 Apr 2027 · Fri                April gross retainer — in arrears                                         12,000
+   365→  2035→ April total                       April only                                                           24,698
+   366→  2036→ 02 May 2027 · Sun         May operating advance — allocated to May                               12,000
+   367→  2037→ 07 May 2027 · Fri          May tools                                                       698
+   368→  2038→ 31 May 2027 · Mon        May gross retainer — in arrears                                         12,000
+   369→  2039→ May total                                                                                      24,698
+   370→  2040→ 01 Jun 2027 · Tue            June operating advance                                               12,000
+   371→  2041→ 07 Jun 2027 · Mon           June tools                                                       698
+   372→  2042→ 30 Jun 2027 · Wed           June gross retainer — in arrears                                         12,000
+   373→  2043→ June total                                                                                      24,698
+   374→  2044→ 02 Jul 2027 · Fri              Completion and expense reconciliation                                   0
+   375→  2045→ 30 Jul 2027 · Fri            Any agreed performance refund (contingent recovery)                   TBD
+   376→  2046→ July scheduled funding      No additional retainer or advance                                       0
+   377→  2047→Table 47. Scheduled gross funding by payment month (AED)
+   378→  2048→
+   379→  2049→ Dec          Jan         Feb        Mar         Apr        May         Jun           Total
+   380→  2050→ 41,860           12,698       24,698       24,698       24,698       24,698       24,698     178,048
+   381→  2051→May’s contractual advance date is 2 May (Sunday); confirm transfer availability without charging it
+   382→  2052→to April. Bank holidays and cut-offs remain subject to finance confirmation. The separate AED 1,624
+   383→  2053→reserve and any performance refund are excluded from scheduled funding.
+   384→  2054→
+   385→  2055→Table 48. Scheduled monthly cash funding by payment type (AED)
+   386→  2056→
+   387→  2057→ Payment month       Operating advances   Other direct funding   Month-end retainer    Total cash
+   388→  2058→ Dec 2026                        12,000               29,860                  0               41,860
+   389→  2059→ Jan 2027                           0                698               12,000               12,698
+   390→  2060→ Feb 2027                        12,000                698               12,000               24,698
+   391→  2061→ Mar 2027                        12,000                698               12,000               24,698
+   392→  2062→ Apr 2027                        12,000                698               12,000               24,698
+   393→  2063→ May 2027                        12,000                698               12,000               24,698
+   394→  2064→ Jun 2027                         12,000                698               12,000               24,698
+   395→  2065→  Jul 2027                           0                  0                  0                 0
+   396→  2066→ Scheduled total                   72,000               34,048               72,000             178,048
+   397→  2067→Scheduled funding of AED 178,048 plus the separate approval-only reserve of AED 1,624 gives the
+   398→  2068→AED 179,672 investment ceiling. Monthly totals aggregate distinct payment dates, not day-one
+   399→  2069→invoices. Gross retainers include TDS and SDR; no separate SDR charge applies.
+   400→  2070→
+   401→  2071→
+   402→  2072→
+   403→  2073→
+   404→  2074→
+   405→  2075→                                                                             PRIVATE & CONFIDENTIAL   | 39
+   406→  2076→===== PAGE 40 =====
+   407→  2077→ACHALA IT SOLUTIONS / UAE GTM, SALES & REVENUE GENERATION
+   408→  2078→
+   409→  2079→10.5 Voluntary performance-linked refund
+   410→  2080→
+   411→  2081→The consultant voluntarily places up to 70% of personal consulting fees at risk: AED 60,000 of the
+   412→  2082→AED 72,000 gross retainer, after protecting the AED 12,000 dedicated SDR allocation. The full-
+   413→  2083→term refund cap is AED 42,000 (58.33% of total gross retainer). The engagement commencement
+   414→  2084→fee, approved business expenses and establishment costs are excluded. This is a bounded fee
+   415→  2085→adjustment, not an unconditional revenue guarantee.
+   416→  2086→
+   417→  2087→
+   418→  2088→
+   419→  2089→
+   420→  2090→
+   421→  2091→Figure 18. Illustrative base refund (AED) against eligible signed contract value (USD), before approved adjustments.
+   422→  2092→
+   423→  2093→Table 49. Achievement / Illustrative base refund
+   424→  2094→
+   425→  2095→ Achievement                                              Illustrative base refund
+   426→  2096→
+   427→  2097→ 0%                                  AED 42,000
+   428→  2098→
+   429→  2099→ 20%                                 AED 33,600
+   430→  2100→
+   431→  2101→ 50%                                 AED 21,000
+   432→  2102→
+   433→  2103→ 80%                                 AED 8,400
+   434→  2104→
+   435→  2105→ 100%                                                    Nil
+   436→  2106→
+   437→  2107→
+   438→  2108→
+   439→  2109→Full-term base refund = AED 42,000 × max(0, (500,000 − achieved) ÷ 500,000). Achieved means
+   440→  2110→net Achala committed value in USD under Table 4. For a shorter engagement, cap the refund at the
+   441→  2111→lesser of AED 42,000 and 70% of eligible personal fees paid. At USD 250,000, the base refund is
+   442→  2112→AED 21,000. Apply agreed adjustments in §11.3.
+   443→  2113→
+   444→  2114→Achala has not requested this refund. The consultant offers it voluntarily, with settlement by 30 July
+   445→  2115→2027, subject to agreed dependency relief, liability cap, invoicing and tax reconciliation; any agreed
+   446→  2116→extension shifts the settlement deadline to within 30 days of completion.
+   447→  2117→
+   448→  2118→
+   449→  2119→
+   450→  2120→
+   451→  2121→
+   452→  2122→                                                                             PRIVATE & CONFIDENTIAL   | 40
+   453→  2123→===== PAGE 41 =====
+   454→  2124→ACHALA IT SOLUTIONS / UAE GTM, SALES & REVENUE GENERATION
+   455→  2125→
+   456→  2126→
+   457→  2127→CHAPTER 11
+   458→  2128→11. Governance, dependencies and risk
+   459→  2129→management
+   460→  2130→
+   461→  2131→Clear responsibilities protect the sales objective and both parties’ commercial
+   462→  2132→interests.
+   463→  2133→
+   464→  2134→11.1 Organisational responsibilities
+   465→  2135→
+   466→  2136→Table 50. Owner / Responsibility and evidence
+   467→  2137→
+   468→  2138→ Owner                              Responsibility and evidence
+   469→  2139→
+   470→  2140→                        Own acquisition, discovery, pricing proposals, negotiations,
+   471→  2141→ Onsite Sales Consultant
+   472→  2142→                                    opportunity records and closures.
+   473→  2143→
+   474→  2144→                                      Verify data, schedule appointments, manage targeted and regional
+   475→  2145→ Dedicated SDR
+   476→  2146→                                   campaigns, record responses and maintain CRM.
+   477→  2147→
+   478→  2148→                                       Single point of contact for the onsite consultant; assign owners,
+   479→  2149→ Chief Growth Officer (offshore)      coordinate finance/presales/delivery, resolve dependencies and
+   480→  2150→                                      escalate to CEO.
+   481→  2151→
+   482→  2152→                           Named owner, feasible scope, estimates, approved references,
+   483→  2153→ Offshore delivery / presales
+   484→  2154→                                       technical proof and mobilisation readiness.
+   485→  2155→
+   486→  2156→                                      Incorporation, funds, commercial authority, pricing decisions,
+   487→  2157→ Management / finance
+   488→  2158→                                       contracting, compliance and escalation.
+   489→  2159→
+   490→  2160→
+   491→  2161→11.2 Dependency and risk register
+   492→  2162→
+   493→  2163→Table 51. Risk / trigger / Mitigation and escalation
+   494→  2164→
+   495→  2165→ Risk / trigger                        Mitigation and escalation
+   496→  2166→
+   497→  2167→                                      Provider escalation; accurate announcement; lawful remote
+   498→  2168→ Licence or legal work status delayed
+   499→  2169→                                          alternatives; management review.
+   500→  2170→
+   501→  2171→                                     Revise offer; prioritise relationship and SI routes; adjust target
+   502→  2172→ Weak customer access
+   503→  2173→                                       cohorts.
+   504→  2174→
+   505→  2175→ Unavailable technical resources     Named owner and feasible start date; no unsupported promises.
+   506→  2176→
+   507→  2177→ Slow price or contracting approval    Agreed turnaround; record customer deadline and escalate.
+   508→  2178→
+   509→  2179→                                 Approve platform, data rights and capacity before send; reduce
+   510→  2180→ Bulk campaign cost / eligibility
+   511→  2181→                                 volume if necessary.
+   512→  2182→
+   513→  2183→                                     Reconcile balances and notify management before expenditure is
+   514→  2184→ Budget / advance delay
+   515→  2185→                                         incurred.
+   516→  2186→
+   517→  2187→ Long procurement cycle             Sponsor-backed action plan and replacement qualified coverage.
+   518→  2188→
+   519→  2189→The CGO logs evidence, deadlines and commercial impact weekly. If licence issuance, funding
+   520→  2190→release, offshore capacity or approvals slip by more than 10 productive working days, extend the
+   521→  2191→target period by the verified delay or scale the refund target proportionately (§11.3). Record smaller
+   522→  2192→affected deals too.
+   523→  2193→
+   524→  2194→
+   525→  2195→
+   526→  2196→                                                                             PRIVATE & CONFIDENTIAL   | 41
+   527→  2197→===== PAGE 42 =====
+   528→  2198→ACHALA IT SOLUTIONS / UAE GTM, SALES & REVENUE GENERATION
+   529→  2199→
+   530→  2200→11.3 Settlement protections and late closures
+   531→  2201→
+   532→  2202→The USD 500K reporting target remains unchanged. For refund only, if no extension is agreed,
+   533→  2203→reduce the target in proportion to verified productive working days lost against the agreed baseline;
+   534→  2204→add evidenced Achala-caused deal losses only where not already credited. Effective target = max(0,
+   535→  2205→USD 500K − approved relief). Use this denominator and target in §10.5; if zero, no refund is due.
+   536→  2206→For example, USD 100K relief and USD 250K signed against USD 400K yield 62.5% achievement
+   537→  2207→and AED 15,750 base refund.
+   538→  2208→
+   539→  2209→Table 52. Business asset acceptance category / Maximum reduction of calculated refund
+   540→  2210→
+   541→  2211→                                                  Maximum reduction of calculated
+   542→  2212→ Business asset acceptance category
+   543→  2213→                                                                 refund
+   544→  2214→
+   545→  2215→ Account intelligence and CRM handover                         2.5%
+   546→  2216→
+   547→  2217→ Sales enablement and marketing infrastructure                    2.5%
+   548→  2218→
+   549→  2219→ Partner / vendor progress                                     2.5%
+   550→  2220→
+   551→  2221→ Validated pipeline and commercial handover                      2.5%
+   552→  2222→
+   553→  2223→ Total cap                                          10%
+   554→  2224→
+   555→  2225→
+   556→  2226→
+   557→  2227→Apply the accepted asset adjustment after dependency relief: final refund = adjusted base refund ×
+   558→  2228→(1 − accepted asset reduction, capped at 10%). An AED 21,000 base refund with full asset
+   559→  2229→recognition becomes AED 18,900. No double credit or speculative revenue.
+   560→  2230→
+   561→
+   562→[showing lines 1671-2230 of 2367; use offset=2231 with limit to continue reading]
