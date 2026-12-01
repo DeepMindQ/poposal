@@ -252,7 +252,7 @@ export default function F4Settlement() {
           </div>
           <div>
             <p className="flex items-center gap-2 text-xs font-semibold text-zinc-900"><motion.span className="inline-block h-4 w-4 rounded-full border-2 border-achala" /> The decision framing</p>
-            <p className="mt-2 text-[11px] leading-relaxed text-zinc-600">A costs nothing to adopt — it is the submitted proposal. B is a settlement-hygiene variant needing a signature. C re-architects the incentive relationship and needs real negotiation: measurement of R, relief treatment and corridor bounds. The walkthrough presents all three; nothing changes without mutual written agreement.</p>
+            <p className="mt-2 text-[11px] leading-relaxed text-zinc-600">A costs nothing to adopt — it is the submitted proposal. B is a settlement-hygiene variant needing a signature. C re-architects the incentive relationship and needs real negotiation: measurement of R, relief treatment and corridor bounds. Nothing changes without mutual written agreement.</p>
           </div>
         </Item>
       </Section>

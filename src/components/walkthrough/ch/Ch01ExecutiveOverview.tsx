@@ -49,7 +49,7 @@ export default function Ch01() {
         </div>
       </Section>
 
-      <Section title="180-day arc" caption="From signing to settlement — presenter walkthrough strip">
+      <Section title="180-day arc" caption="From signing to settlement">
         <Item className="overflow-hidden rounded-xl border border-zinc-200 bg-white">
           <div className="achala-scroll overflow-x-auto">
             <div className="flex min-w-[760px] items-stretch divide-x divide-zinc-100">

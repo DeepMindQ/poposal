@@ -19,7 +19,6 @@ export const metadata: Metadata = {
     "UAE GTM, Sales & Revenue Generation — 180-day onsite sales consulting programme. Executive proposal walkthrough prepared for Achala IT Solutions management review. Private & Confidential.",
   keywords: ["Achala", "UAE GTM", "executive proposal", "sales consulting", "management discussion"],
   authors: [{ name: "Ravi Shanker Pisupati" }],
-  icons: { icon: "/achala-logo.png" },
   openGraph: {
     title: "Achala UAE — Executive Proposal Walkthrough",
     description: "180-day onsite sales consulting programme — for management review",

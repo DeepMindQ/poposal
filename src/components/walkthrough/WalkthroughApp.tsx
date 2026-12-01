@@ -5,7 +5,6 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowLeft, ArrowRight, Expand, Home, LibraryBig } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { toast } from "sonner";
 import Cover from "./Cover";
 import Library from "./Library";
 import Ch01 from "./ch/Ch01ExecutiveOverview";
@@ -65,7 +64,6 @@ export default function WalkthroughApp() {
   const begin = useCallback(() => {
     setStarted(true);
     setChapter(0);
-    toast.success("Presentation started", { description: "Use ← → arrow keys to move between chapters." });
   }, []);
 
   const returnToCover = useCallback(() => setStarted(false), []);
@@ -169,7 +167,7 @@ export default function WalkthroughApp() {
           </button>
           <div className="flex items-center gap-2">
             <span className="hidden rounded-full border border-zinc-200 bg-zinc-50 px-3 py-1 text-[11px] font-medium text-zinc-600 sm:block">
-              {c.bookLabel}{c.book === "I" && c.num !== "08" ? ` — Chapter ${c.num}` : ``}{c.book === "II" ? ` — Module ${c.num}` : ``} · {c.short}
+              {c.book === "II" ? `Module ${c.num}` : c.num === "08" ? "Discussion" : `Chapter ${c.num}`} · {c.short}
             </span>
             <Button variant="outline" size="sm" className="h-8 gap-1.5 rounded-full border-zinc-200 text-xs" onClick={() => setLibraryOpen(true)}>
               <LibraryBig className="h-3.5 w-3.5" /> Library

@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { ArrowRight, Lock, BookOpen, Calculator, CornerDownLeft } from "lucide-react";
+import { ArrowRight, Lock } from "lucide-react";
 import { OBJECTIVE } from "@/data/commercial";
 import { AnimatedNumber } from "./primitives";
 import { aed } from "@/lib/format";
@@ -79,7 +79,7 @@ export default function Cover({ onBegin }: { onBegin: () => void }) {
         >
           180-day onsite sales consulting programme — establishing the UAE sales operation,
           activating customer demand before deployment and converting qualified requirements into
-          signed commercial commitments. Two books: the commercial case, then the money.
+          signed commercial commitments.
         </motion.p>
 
         {/* stat strip */}
@@ -117,78 +117,47 @@ export default function Cover({ onBegin }: { onBegin: () => void }) {
           ))}
         </motion.div>
 
-        {/* the two books */}
+        {/* prepared for / prepared by — highlighted */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.85, duration: 0.6 }}
-          className="mt-8 grid w-full max-w-4xl grid-cols-1 gap-3 sm:grid-cols-2"
+          className="relative mt-8 w-full max-w-4xl overflow-hidden rounded-xl border border-achala-gold/40 bg-gradient-to-r from-achala/[0.14] via-white/[0.05] to-achala-gold/[0.10] backdrop-blur"
         >
-          <div className="group flex items-start gap-3.5 rounded-xl border border-white/10 bg-white/[0.04] p-4 backdrop-blur transition-colors hover:border-achala/40">
-            <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-achala shadow-[0_8px_24px_-8px_rgba(211,0,0,0.8)]">
-              <BookOpen className="h-4 w-4 text-white" />
-            </span>
-            <div>
-              <p className="flex items-center gap-2 text-xs font-semibold text-white">
-                Book I <span className="font-mono text-[9px] font-bold uppercase tracking-wider text-zinc-400">8 chapters</span>
-              </p>
-              <p className="mt-1 text-[11px] leading-relaxed text-zinc-400">
-                The commercial walkthrough — mandate, market, revenue strategy, accounts, engagement, execution, investment.
-              </p>
+          <span className="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-achala via-achala-gold to-transparent" />
+          <div className="grid grid-cols-1 divide-y divide-white/10 sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+            <div className="p-5">
+              <p className="text-[9px] font-bold uppercase tracking-[0.24em] text-achala-gold-soft">Prepared for</p>
+              <p className="mt-2 text-sm font-semibold leading-snug text-white">Mr. Rajesh Raju</p>
+              <p className="mt-0.5 text-[11px] text-zinc-400">Founder &amp; CEO</p>
             </div>
-          </div>
-          <div className="group flex items-start gap-3.5 rounded-xl border border-white/10 bg-white/[0.04] p-4 backdrop-blur transition-colors hover:border-achala-gold/50">
-            <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-achala-gold shadow-[0_8px_24px_-8px_rgba(185,134,47,0.8)]">
-              <Calculator className="h-4 w-4 text-white" />
-            </span>
-            <div>
-              <p className="flex items-center gap-2 text-xs font-semibold text-white">
-                Book II <span className="font-mono text-[9px] font-bold uppercase tracking-wider text-zinc-400">5 modules</span>
-              </p>
-              <p className="mt-1 text-[11px] leading-relaxed text-zinc-400">
-                The financial decision simulator — funding ledger, timing scenarios, break-even, settlement, achievement grid.
-              </p>
+            <div className="p-5">
+              <p className="text-[9px] font-bold uppercase tracking-[0.24em] text-achala-gold-soft">&nbsp;</p>
+              <p className="mt-2 text-sm font-semibold leading-snug text-white">Mr. Srinivas Adur</p>
+              <p className="mt-0.5 text-[11px] text-zinc-400">Chief Growth Officer</p>
+            </div>
+            <div className="p-5">
+              <p className="text-[9px] font-bold uppercase tracking-[0.24em] text-achala-gold-soft">Prepared by</p>
+              <p className="mt-2 text-sm font-semibold leading-snug text-white">Ravi Shanker Pisupati</p>
+              <p className="mt-0.5 text-[11px] text-zinc-400">Onsite Sales Consultant</p>
             </div>
           </div>
         </motion.div>
 
         {/* CTA */}
-        <div className="mt-11 flex flex-wrap items-center gap-5">
-          <motion.button
-            initial={{ opacity: 0, y: 18 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.95, duration: 0.55 }}
-            whileHover={{ scale: 1.02 }}
-            whileTap={{ scale: 0.98 }}
-            onClick={onBegin}
-            className="achala-shine group inline-flex items-center gap-3 rounded-full bg-white px-8 py-4 text-sm font-semibold text-zinc-950 shadow-[0_20px_60px_-18px_rgba(211,0,0,0.65)] transition-colors hover:bg-achala hover:text-white"
-          >
-            Begin Presentation
-            <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-          </motion.button>
-          <motion.p
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 1.15 }}
-            className="flex items-center gap-2 text-xs text-zinc-500"
-          >
-            <CornerDownLeft className="h-3.5 w-3.5" /> or press Enter — presenter controlled, no timers
-          </motion.p>
-        </div>
+        <motion.button
+          initial={{ opacity: 0, y: 18 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.95, duration: 0.55 }}
+          whileHover={{ scale: 1.02 }}
+          whileTap={{ scale: 0.98 }}
+          onClick={onBegin}
+          className="achala-shine group mt-10 inline-flex items-center gap-3 rounded-full bg-white px-8 py-4 text-sm font-semibold text-zinc-950 shadow-[0_20px_60px_-18px_rgba(211,0,0,0.65)] transition-colors hover:bg-achala hover:text-white"
+        >
+          Begin Presentation
+          <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+        </motion.button>
       </div>
-
-      {/* footer */}
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 1.05 }}
-        className="flex flex-wrap items-center justify-between gap-3 border-t border-white/10 px-6 py-5 text-[11px] text-zinc-500 md:px-14"
-      >
-        <span>
-          Prepared for Mr. Rajesh Raju (Founder &amp; CEO) and Mr. Srinivas Adur (Chief Growth Officer) · Ravi Shanker Pisupati
-        </span>
-        <span className="font-mono tracking-tight">AED-only presentation · source-traceable figures</span>
-      </motion.div>
     </motion.div>
   );
 }

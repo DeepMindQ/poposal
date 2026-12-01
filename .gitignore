@@ -55,3 +55,6 @@ server.log
 # local environment & runtime files
 .env
 *.pid
+
+# generated source archive
+/public/achala-source.zip

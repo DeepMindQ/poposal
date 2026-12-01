@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { FileText, ExternalLink, ShieldCheck, CheckCircle2, BookMarked } from "lucide-react";
+import { FileText, ExternalLink, ShieldCheck, CheckCircle2 } from "lucide-react";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetDescription } from "@/components/ui/sheet";
 import { Separator } from "@/components/ui/separator";
 import { SourceChip } from "./primitives";
@@ -34,17 +34,6 @@ const VALIDATION = [
   "Refund: AED 42,000 × max(0, (500K − achieved)/500K); Table 49 levels 0/20/50/80/100% — verified",
   "Relief example: USD 100K relief, USD 250K signed vs USD 400K target → 62.5% → AED 15,750 — verified",
   "Portfolio: ten account sizing rows sum exactly to account totals; portfolio USD 459,300–848,800 — verified",
-  "Currency: AED-only presentation; one-time USD→AED conversion in the data layer; no runtime conversion — verified",
-];
-
-const DELIVERABLES = [
-  "Interactive executive proposal walkthrough — eight chapters",
-  "Ten strategic account dossiers with evidence traceability",
-  "Performance assurance illustration (single validated calculator)",
-  "Management discussion summary — one-click PDF + Markdown export",
-  "Centralised AED-only commercial data architecture",
-  "Financial reconciliation and validation matrix",
-  "Assumptions, discrepancies and limitations register",
 ];
 
 export default function Library({ open, onOpenChange }: { open: boolean; onOpenChange: (v: boolean) => void }) {
@@ -59,8 +48,7 @@ export default function Library({ open, onOpenChange }: { open: boolean; onOpenC
             <SheetTitle className="text-base text-white">Supporting Document Library</SheetTitle>
           </div>
           <SheetDescription className="text-xs leading-relaxed text-zinc-400">
-            Every significant figure in this walkthrough is traceable to one of the three source documents below.
-            USD research values were normalised to AED once, at data-preparation time (3.6725).
+            Three source documents govern every figure in this proposal.
           </SheetDescription>
           <div className="achala-rule-gradient absolute inset-x-0 bottom-0 opacity-80" />
         </SheetHeader>
@@ -98,18 +86,7 @@ export default function Library({ open, onOpenChange }: { open: boolean; onOpenC
         <Separator className="mx-4 mt-7 w-[calc(100%-2rem)]" />
 
         <div className="mt-6 px-4 pb-10">
-          <h4 className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-zinc-900">
-            <BookMarked className="h-4 w-4 text-achala" /> Deliverables in this walkthrough
-          </h4>
-          <ul className="mt-3 space-y-2">
-            {DELIVERABLES.map((d) => (
-              <li key={d} className="flex gap-2 text-xs leading-relaxed text-zinc-600">
-                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-zinc-300" />
-                {d}
-              </li>
-            ))}
-          </ul>
-          <div className="mt-6 rounded-lg border border-amber-200 bg-amber-50 p-3 text-[11px] leading-relaxed text-amber-800">
+          <div className="rounded-lg border border-amber-200 bg-amber-50 p-3 text-[11px] leading-relaxed text-amber-800">
             Integrity note: Document C figures are research hypotheses, not qualified pipeline. All contacts and roles
             require reconfirmation; recorded source references were retained but not independently reverified in the
             latest workbook revision.

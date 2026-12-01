@@ -352,7 +352,6 @@ function ReferenceFigures() {
         </p>
         <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
           <SourceChip source={{ doc: "Brief", location: "Deliverables · Chapters 01–08" }} />
-          <IntegrityChip label="Presenter in control — no timers" tone="neutral" />
           <button onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })} className="flex items-center gap-1.5 rounded-full border border-zinc-200 px-3 py-1 text-[11px] text-zinc-500 hover:border-achala hover:text-achala">
             <ArrowUp className="h-3 w-3" /> Back to top
           </button>
