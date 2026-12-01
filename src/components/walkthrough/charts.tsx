@@ -47,6 +47,7 @@ export function ChartFrame({
 }) {
   return (
     <Item className={`overflow-hidden rounded-xl border border-zinc-200 bg-white ${className ?? ""}`}>
+      <ChartDefs />
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-zinc-100 px-5 py-3">
         <div className="min-w-0">
           <p className="text-xs font-semibold text-zinc-950">{title}</p>
@@ -67,7 +68,6 @@ export function ChartFrame({
 }
 
 /* ---------------- tooltip ---------------- */
-
 interface TipDatum {
   dataKey?: string | number;
   name?: string;
@@ -92,7 +92,7 @@ export function TipBox({
 }: TipContentProps & { labelName?: string; fmt?: (v: number) => string }) {
   if (!active || !payload || payload.length === 0) return null;
   return (
-    <div className="rounded-lg border border-zinc-200 bg-white px-3 py-2 shadow-lg">
+    <div className="min-w-[150px] rounded-lg border border-zinc-200 border-l-2 border-l-achala bg-white px-3 py-2 shadow-xl ring-1 ring-black/5">
       {label !== undefined && label !== "" ? (
         <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-zinc-400">
           {labelName ? `${labelName} ` : ""}
@@ -118,6 +118,39 @@ export function TipBox({
 export const tip = (labelName?: string, fmt?: (v: number) => string) => (
   <Tooltip cursor={{ fill: "#fafafa" }} content={<TipBox labelName={labelName} fmt={fmt} />} />
 );
+
+/* ---------------- gradient defs ---------------- */
+
+/**
+ * Shared SVG gradient definitions. Rendered by ChartFrame as a standalone hidden
+ * SVG — url(#id) references resolve document-wide, so every chart inside a
+ * frame can use fill="url(#gradInk)" etc. without recharts needing to render
+ * the defs itself.
+ */
+export function ChartDefs() {
+  return (
+    <svg width="0" height="0" style={{ position: "absolute" }} aria-hidden focusable="false">
+      <defs>
+        <linearGradient id="gradInk" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#3f3f46" />
+          <stop offset="100%" stopColor="#09090b" />
+        </linearGradient>
+        <linearGradient id="gradAccent" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#ef4444" />
+          <stop offset="100%" stopColor="#a00000" />
+        </linearGradient>
+        <linearGradient id="gradGold" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#e3c27e" />
+          <stop offset="100%" stopColor="#b9862f" />
+        </linearGradient>
+        <linearGradient id="gradSoft" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#a1a1aa" />
+          <stop offset="100%" stopColor="#52525b" />
+        </linearGradient>
+      </defs>
+    </svg>
+  );
+}
 
 /* ---------------- tick helpers ---------------- */
 

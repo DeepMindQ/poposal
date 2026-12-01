@@ -125,6 +125,36 @@ export default function WalkthroughApp() {
   }
 
   const c = SCREENS[chapter];
+  const progress = (chapter / (SCREENS.length - 1)) * 100;
+
+  const railItem = (ch: Screen, i: number) => {
+    const active = i === chapter;
+    const isBook2 = ch.book === "II";
+    return (
+      <button
+        key={ch.num}
+        onClick={() => go(i)}
+        aria-current={active ? "step" : undefined}
+        className={`group flex w-full items-center gap-2.5 rounded-lg px-2.5 py-2 text-left transition-all duration-200 ${
+          active
+            ? isBook2
+              ? "bg-zinc-950 text-white shadow-[0_10px_28px_-12px_rgba(0,0,0,0.55)]"
+              : "bg-achala text-white shadow-[0_10px_28px_-12px_rgba(211,0,0,0.65)]"
+            : "text-zinc-600 hover:bg-zinc-100 hover:text-zinc-950"
+        }`}
+      >
+        <span
+          className={`w-6 shrink-0 text-center font-mono text-[10px] font-bold ${
+            active ? "text-white" : isBook2 ? "text-achala/80" : "text-zinc-400 group-hover:text-zinc-700"
+          }`}
+        >
+          {ch.num}
+        </span>
+        <span className="truncate text-[11px] font-medium">{ch.short}</span>
+        {active ? <span className="achala-pulse-dot ml-auto h-1.5 w-1.5 shrink-0 rounded-full bg-white" /> : null}
+      </button>
+    );
+  };
 
   return (
     <div className="flex min-h-[100dvh] flex-col bg-[#fafafa]">
@@ -152,18 +182,45 @@ export default function WalkthroughApp() {
             </Button>
           </div>
         </div>
+        {/* chapter progress line */}
+        <div className="absolute inset-x-0 bottom-0 h-[2px] bg-zinc-200/60" aria-hidden>
+          <motion.div
+            className="h-full bg-gradient-to-r from-achala to-achala-gold"
+            initial={false}
+            animate={{ width: `${progress}%` }}
+            transition={{ type: "spring", stiffness: 130, damping: 26 }}
+          />
+        </div>
       </header>
+
+      {/* desktop chapter rail */}
+      <aside className="fixed bottom-[62px] left-0 top-[57px] z-30 hidden w-60 flex-col border-r border-zinc-200 bg-white/75 backdrop-blur xl:flex" aria-label="Chapter rail">
+        <div className="flex items-center justify-between px-4 pb-2 pt-4">
+          <p className="text-[9px] font-bold uppercase tracking-[0.24em] text-zinc-400">Contents</p>
+          <span className="font-mono text-[10px] tabular-nums text-zinc-400">{chapter + 1} / {SCREENS.length}</span>
+        </div>
+        <nav className="achala-scroll flex-1 overflow-y-auto px-3 pb-4">
+          <p className="px-2.5 pb-1.5 pt-1 text-[9px] font-semibold uppercase tracking-[0.18em] text-achala">Book I · Commercial</p>
+          <div className="space-y-0.5">{SCREENS.slice(0, 7).map((ch, i) => railItem(ch, i))}</div>
+          <div className="mx-2.5 my-3 h-px bg-gradient-to-r from-achala/40 via-achala-gold/40 to-transparent" />
+          <p className="px-2.5 pb-1.5 pt-1 text-[9px] font-semibold uppercase tracking-[0.18em] text-achala-gold">Book II · Simulator</p>
+          <div className="space-y-0.5">{SCREENS.slice(7, 12).map((ch, i) => railItem(ch, i + 7))}</div>
+          <div className="mx-2.5 my-3 h-px bg-zinc-200" />
+          <p className="px-2.5 pb-1.5 pt-1 text-[9px] font-semibold uppercase tracking-[0.18em] text-zinc-400">The conversation</p>
+          <div className="space-y-0.5">{railItem(SCREENS[12], 12)}</div>
+        </nav>
+      </aside>
 
       {/* chapter body */}
       <main ref={scrollRef} className="achala-scroll relative flex-1 overflow-y-auto">
         <AnimatePresence mode="wait">
           <motion.section
             key={chapter}
-            initial={{ opacity: 0, y: 28 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -22 }}
-            transition={{ duration: 0.42, ease: [0.22, 1, 0.36, 1] }}
-            className="mx-auto w-full max-w-6xl px-4 pb-28 pt-10 md:px-8"
+            initial={{ opacity: 0, y: 28, filter: "blur(6px)" }}
+            animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+            exit={{ opacity: 0, y: -22, filter: "blur(4px)" }}
+            transition={{ duration: 0.44, ease: [0.22, 1, 0.36, 1] }}
+            className="mx-auto w-full max-w-6xl px-4 pb-28 pt-10 md:px-8 xl:pl-64"
           >
             {body}
           </motion.section>

@@ -187,8 +187,8 @@ export default function F5AchievementGrid() {
             <YAxis tickFormatter={aedTick} tick={axisTick} tickLine={false} axisLine={false} width={52} />
             <Tooltip cursor={{ fill: "#fafafa" }} content={<TipBox labelName="Level" fmt={(v) => aedShort(v)} />} />
             <Legend wrapperStyle={{ fontSize: 10, paddingTop: 6 }} iconSize={8} />
-            <Bar dataKey="fresh" name="Fresh capital (total)" stackId="a" fill={ACHART.accent} barSize={26} />
-            <Bar dataKey="reinvested" name="Customer-funded reinvestment" stackId="a" fill={ACHART.mid} barSize={26} />
+            <Bar dataKey="fresh" name="Fresh capital (total)" stackId="a" fill="url(#gradAccent)" barSize={26} />
+            <Bar dataKey="reinvested" name="Customer-funded reinvestment" stackId="a" fill="url(#gradSoft)" barSize={26} />
             <Bar dataKey="refund" name="Conditional refund (Option A)" fill={ACHART.soft} radius={[3, 3, 0, 0]} barSize={26} />
           </BarChart>
         </ChartFrame>

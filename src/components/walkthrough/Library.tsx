@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { FileText, ExternalLink, ShieldCheck } from "lucide-react";
+import { FileText, ExternalLink, ShieldCheck, CheckCircle2, BookMarked } from "lucide-react";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetDescription } from "@/components/ui/sheet";
 import { Separator } from "@/components/ui/separator";
 import { SourceChip } from "./primitives";
@@ -50,28 +50,31 @@ const DELIVERABLES = [
 export default function Library({ open, onOpenChange }: { open: boolean; onOpenChange: (v: boolean) => void }) {
   return (
     <Sheet open={open} onOpenChange={onOpenChange}>
-      <SheetContent className="achala-scroll w-full overflow-y-auto sm:max-w-lg" side="right">
-        <SheetHeader className="pb-0">
+      <SheetContent className="achala-scroll w-full overflow-y-auto bg-[#fafafa] p-0 sm:max-w-lg" side="right">
+        <SheetHeader className="achala-ink-hero relative space-y-3 border-b border-white/10 p-5 text-left">
           <div className="flex items-center gap-3">
-            <Image src="/achala-logo.png" alt="Achala IT Solutions logo" width={92} height={36} className="h-7 w-auto" />
-            <SheetTitle className="text-base">Supporting Document Library</SheetTitle>
+            <span className="rounded-lg bg-white p-1.5">
+              <Image src="/achala-logo.png" alt="Achala IT Solutions logo" width={92} height={36} className="h-6 w-auto" />
+            </span>
+            <SheetTitle className="text-base text-white">Supporting Document Library</SheetTitle>
           </div>
-          <SheetDescription className="text-xs leading-relaxed">
+          <SheetDescription className="text-xs leading-relaxed text-zinc-400">
             Every significant figure in this walkthrough is traceable to one of the three source documents below.
             USD research values were normalised to AED once, at data-preparation time (3.6725).
           </SheetDescription>
+          <div className="achala-rule-gradient absolute inset-x-0 bottom-0 opacity-80" />
         </SheetHeader>
 
         <div className="mt-6 space-y-4 px-4">
           {SOURCES.map((s) => (
-            <div key={s.code} className="rounded-xl border border-zinc-200 bg-white p-4">
+            <div key={s.code} className="achala-card-lift rounded-xl border border-zinc-200 bg-white p-4">
               <div className="flex items-center justify-between gap-3">
-                <span className="font-mono text-[11px] font-semibold text-achala">{s.code}</span>
-                <FileText className="h-4 w-4 text-zinc-400" />
+                <span className="rounded-md bg-[#fdf2f2] px-2 py-0.5 font-mono text-[11px] font-bold text-achala">{s.code}</span>
+                <FileText className="h-4 w-4 text-zinc-300" />
               </div>
-              <p className="mt-1.5 text-sm font-semibold leading-snug text-zinc-900">{s.title}</p>
+              <p className="mt-2 text-sm font-semibold leading-snug text-zinc-900">{s.title}</p>
               <p className="mt-1.5 text-xs leading-relaxed text-zinc-600">{s.role}</p>
-              <p className="mt-2 text-[11px] text-zinc-400">{s.ref}</p>
+              <p className="mt-2 border-t border-zinc-100 pt-2 text-[11px] text-zinc-400">{s.ref}</p>
             </div>
           ))}
         </div>
@@ -85,7 +88,7 @@ export default function Library({ open, onOpenChange }: { open: boolean; onOpenC
           <ul className="mt-3 space-y-2">
             {VALIDATION.map((v) => (
               <li key={v} className="flex gap-2 text-xs leading-relaxed text-zinc-600">
-                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-achala" />
+                <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-achala" />
                 {v}
               </li>
             ))}
@@ -95,7 +98,9 @@ export default function Library({ open, onOpenChange }: { open: boolean; onOpenC
         <Separator className="mx-4 mt-7 w-[calc(100%-2rem)]" />
 
         <div className="mt-6 px-4 pb-10">
-          <h4 className="text-xs font-semibold uppercase tracking-[0.18em] text-zinc-900">Deliverables in this walkthrough</h4>
+          <h4 className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-zinc-900">
+            <BookMarked className="h-4 w-4 text-achala" /> Deliverables in this walkthrough
+          </h4>
           <ul className="mt-3 space-y-2">
             {DELIVERABLES.map((d) => (
               <li key={d} className="flex gap-2 text-xs leading-relaxed text-zinc-600">

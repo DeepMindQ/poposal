@@ -6,7 +6,7 @@
  */
 
 import type { ReactNode } from "react";
-import { Info, RefreshCcw } from "lucide-react";
+import { Info, RefreshCcw, SlidersHorizontal } from "lucide-react";
 import { Slider } from "@/components/ui/slider";
 import { Item, SourceChip, IntegrityChip, AnimatedNumber } from "../primitives";
 import { CASH_CONFIG_RANGES, LEDGER_NOTES, CASH_DEFAULTS, type CashConfig } from "@/data/commercial";
@@ -27,12 +27,15 @@ export function ModuleHeader({
   lead?: string;
 }) {
   return (
-    <Item className="relative overflow-hidden border-b border-zinc-200 pb-8">
-      <div className="pointer-events-none absolute -top-6 right-0 achala-ghost-numeral text-[7rem] md:text-[9rem]">{num}</div>
-      <p className="text-xs font-semibold uppercase tracking-[0.28em] text-achala">{kicker}</p>
-      <h2 className="mt-3 max-w-3xl text-3xl font-semibold tracking-tight text-zinc-950 md:text-4xl">{title}</h2>
-      {lead ? <p className="mt-4 max-w-3xl text-base leading-relaxed text-zinc-600">{lead}</p> : null}
-      <div className="achala-rule mt-6 max-w-xl" />
+    <Item className="achala-ink-hero relative overflow-hidden rounded-2xl p-7 text-white md:p-10">
+      <div className="pointer-events-none absolute -right-6 -top-10 achala-ghost-numeral-dark text-[8rem] md:text-[10rem]">{num}</div>
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-[2px] bg-gradient-to-r from-achala via-achala-gold/80 to-transparent" />
+      <p className="flex items-center gap-2.5 text-[10px] font-semibold uppercase tracking-[0.3em] text-achala-gold-soft">
+        <span className="achala-pulse-dot h-1.5 w-1.5 rounded-full bg-achala" />
+        {kicker}
+      </p>
+      <h2 className="mt-4 max-w-3xl text-3xl font-semibold tracking-tight text-white md:text-4xl">{title}</h2>
+      {lead ? <p className="mt-4 max-w-3xl text-sm leading-relaxed text-zinc-400 md:text-base">{lead}</p> : null}
     </Item>
   );
 }
@@ -50,8 +53,8 @@ export function monthLabel(m: number): string {
 
 export function MonthChip({ label, month, tone = "ink" }: { label: string; month: number | null; tone?: "ink" | "accent" | "muted" }) {
   const styles = {
-    ink: "border-zinc-200 bg-white text-zinc-950",
-    accent: "border-achala/30 bg-[#fdf2f2] text-achala",
+    ink: "border-zinc-200 bg-white text-zinc-950 shadow-sm",
+    accent: "border-achala/30 bg-[#fdf2f2] text-achala shadow-[0_4px_14px_-6px_rgba(211,0,0,0.4)]",
     muted: "border-zinc-100 bg-zinc-50 text-zinc-400",
   } as const;
   return (
@@ -79,13 +82,18 @@ export function TimingControls({ compact = false }: { compact?: boolean }) {
   const shown = compact ? rows.slice(0, 4) : rows;
 
   return (
-    <Item className="overflow-hidden rounded-xl border border-zinc-200 bg-white">
-      <div className="flex items-center justify-between border-b border-zinc-100 px-5 py-3">
-        <div>
-          <p className="text-xs font-semibold text-zinc-950">Modeled timing assumptions</p>
-          <p className="mt-0.5 text-[10px] text-zinc-400">Illustrative discussion set — none of these is established in the reference documents; challenge any of them</p>
+    <Item className="overflow-hidden rounded-xl border border-zinc-200 bg-white shadow-sm">
+      <div className="flex items-center justify-between border-b border-zinc-100 bg-zinc-50/60 px-5 py-3">
+        <div className="flex items-start gap-2.5">
+          <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-[#fdf2f2]">
+            <SlidersHorizontal className="h-3.5 w-3.5 text-achala" />
+          </span>
+          <div>
+            <p className="text-xs font-semibold text-zinc-950">Modeled timing assumptions</p>
+            <p className="mt-0.5 text-[10px] text-zinc-400">Illustrative discussion set — none of these is established in the reference documents; challenge any of them</p>
+          </div>
         </div>
-        <button onClick={cfg.reset} className="flex items-center gap-1.5 rounded-full border border-zinc-200 px-3 py-1 text-[10px] text-zinc-500 hover:border-achala hover:text-achala">
+        <button onClick={cfg.reset} className="flex shrink-0 items-center gap-1.5 rounded-full border border-zinc-200 bg-white px-3 py-1 text-[10px] text-zinc-500 transition-colors hover:border-achala hover:text-achala">
           <RefreshCcw className="h-3 w-3" /> Reset
         </button>
       </div>

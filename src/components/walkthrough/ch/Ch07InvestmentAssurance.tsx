@@ -162,7 +162,7 @@ export default function Ch07() {
             <XAxis dataKey="month" tick={axisTick} tickLine={false} axisLine={{ stroke: ACHART.faint }} />
             <YAxis tickFormatter={aedTick} tick={axisTick} tickLine={false} axisLine={false} width={52} />
             {tip("Month", (v) => aedShort(v))}
-            <Bar dataKey="paymentAed" name="Payment in month" fill={ACHART.ink} radius={[3, 3, 0, 0]} barSize={30} />
+            <Bar dataKey="paymentAed" name="Payment in month" fill="url(#gradInk)" radius={[3, 3, 0, 0]} barSize={30} />
             <Line
               type="monotone"
               dataKey="cumulativeAed"

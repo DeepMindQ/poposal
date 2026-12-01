@@ -138,7 +138,7 @@ export default function Ch03() {
             <XAxis type="number" tickFormatter={aedTick} tick={axisTick} tickLine={false} axisLine={{ stroke: ACHART.faint }} />
             <YAxis type="category" dataKey="short" width={132} tick={{ fontSize: 10, fill: ACHART.mid }} tickLine={false} axisLine={false} />
             {tip("Route", (v) => aedShort(v))}
-            <Bar dataKey="targetAed" name="Route target" fill={ACHART.ink} radius={[0, 3, 3, 0]} barSize={18} cursor="pointer" />
+            <Bar dataKey="targetAed" name="Route target" fill="url(#gradInk)" radius={[0, 3, 3, 0]} barSize={18} cursor="pointer" />
           </BarChart>
         </ChartFrame>
 
@@ -198,7 +198,7 @@ export default function Ch03() {
             <XAxis dataKey="month" tick={axisTick} tickLine={false} axisLine={{ stroke: ACHART.faint }} />
             <YAxis tickFormatter={aedTick} tick={axisTick} tickLine={false} axisLine={false} width={52} />
             {tip("Month", (v) => aedShort(v))}
-            <Bar dataKey="newSignedAed" name="Signed in month" fill={ACHART.ink} radius={[3, 3, 0, 0]} barSize={26} cursor="pointer" />
+            <Bar dataKey="newSignedAed" name="Signed in month" fill="url(#gradInk)" radius={[3, 3, 0, 0]} barSize={26} cursor="pointer" />
             <Line
               type="monotone"
               dataKey="cumulativeAed"

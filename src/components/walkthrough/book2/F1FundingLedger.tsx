@@ -139,11 +139,11 @@ export default function F1FundingLedger() {
             <YAxis tickFormatter={aedTick} tick={axisTick} tickLine={false} axisLine={false} width={52} />
             <Tooltip cursor={{ fill: "#fafafa" }} content={<TipBox labelName="" fmt={(v) => aedShort(v)} />} />
             <Legend wrapperStyle={{ fontSize: 10, paddingTop: 6 }} iconSize={8} />
-            <Bar dataKey="collections" name="Customer collections" fill={ACHART.deep} radius={[3, 3, 0, 0]} barSize={22} />
+            <Bar dataKey="collections" name="Customer collections" fill="url(#gradInk)" radius={[3, 3, 0, 0]} barSize={22} />
             <Bar dataKey="obligations" name="Delivery + partner + commission" fill={ACHART.soft} radius={[3, 3, 0, 0]} barSize={22} />
-            <Bar dataKey="fresh" name="Fresh capital injected" fill={ACHART.accent} radius={[3, 3, 0, 0]} barSize={22}>
+            <Bar dataKey="fresh" name="Fresh capital injected" fill="url(#gradAccent)" radius={[3, 3, 0, 0]} barSize={22}>
               {chartData.map((d, i) => (
-                <Cell key={d.month} fill={d.fresh === 0 && i > 6 ? ACHART.faint : ACHART.accent} />
+                <Cell key={d.month} fill={d.fresh === 0 && i > 6 ? ACHART.faint : "url(#gradAccent)"} />
               ))}
             </Bar>
             <ReferenceLine x={monthLabel(6)} stroke={ACHART.mid} strokeDasharray="4 4" label={{ value: "mandate ends", position: "top", fontSize: 9, fill: ACHART.mid }} />
