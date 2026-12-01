@@ -62,7 +62,10 @@ export default function WalkthroughApp() {
   const go = useCallback(
     (i: number) => {
       setChapter(Math.max(0, Math.min(SCREENS.length - 1, i)));
+      // reset whichever scroller is active (the window scrolls when content
+      // grows beyond the flex shell; main scrolls when it is height-capped)
       scrollRef.current?.scrollTo({ top: 0, behavior: "auto" });
+      window.scrollTo({ top: 0, behavior: "auto" });
     },
     []
   );
@@ -164,7 +167,13 @@ export default function WalkthroughApp() {
   };
 
   return (
-    <div className="flex min-h-[100dvh] flex-col bg-[#fafafa]">
+    <div className="relative flex min-h-[100dvh] flex-col bg-[#fafafa]">
+      {/* ambient page backdrop — faint brand tint corners over paper texture */}
+      <div aria-hidden className="pointer-events-none fixed inset-0 z-0">
+        <div className="absolute inset-0 achala-grid-paper opacity-60" />
+        <div className="absolute -top-32 right-0 h-96 w-[42rem] rounded-full bg-[radial-gradient(closest-side,rgba(211,0,0,0.05),transparent)]" />
+        <div className="absolute bottom-0 left-0 h-80 w-[36rem] rounded-full bg-[radial-gradient(closest-side,rgba(185,134,47,0.05),transparent)]" />
+      </div>
       {/* top bar */}
       <header className="sticky top-0 z-40 border-b border-zinc-200 bg-white/90 backdrop-blur">
         <div className="flex items-center justify-between gap-4 px-4 py-3 md:px-10">

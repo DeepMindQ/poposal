@@ -65,28 +65,39 @@ export function AnimatedNumber({
 /* ---------------- screen header ---------------- */
 
 export function ChapterHeader({
-  num: _num,
+  num,
   title,
   kicker,
   lead,
 }: {
-  /** legacy prop, no longer rendered */
+  /** Rendered as a large ghost numeral in the header backdrop. */
   num?: string;
   title: string;
   kicker: string;
   lead?: string;
 }) {
   return (
-    <Item className="relative overflow-hidden rounded-2xl border border-zinc-200 bg-white p-6 shadow-[0_18px_50px_-32px_rgba(0,0,0,0.4)] md:p-8">
+    <Item className="group/heading relative overflow-hidden rounded-2xl border border-zinc-200 bg-white p-6 shadow-[0_18px_50px_-32px_rgba(0,0,0,0.4)] md:p-8">
+      {/* backdrop layers: radial brand tint + fine grid paper */}
       <div className="pointer-events-none absolute inset-0 rounded-2xl bg-[radial-gradient(720px_260px_at_100%_0%,rgba(211,0,0,0.06),transparent_72%)]" />
+      <div className="pointer-events-none absolute inset-0 rounded-2xl bg-[linear-gradient(to_right,rgba(0,0,0,0.028)_1px,transparent_1px),linear-gradient(to_bottom,rgba(0,0,0,0.028)_1px,transparent_1px)] bg-[size:44px_44px] [mask-image:radial-gradient(560px_220px_at_0%_0%,black,transparent_78%)]" />
       <div className="pointer-events-none absolute inset-x-0 top-0 h-[3px] bg-gradient-to-r from-achala via-achala-gold/70 to-transparent" />
-      <span className="inline-flex items-center gap-2 rounded-full border border-achala/25 bg-[#fdf2f2] px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.24em] text-achala">
+      {/* ghost chapter numeral */}
+      {num ? (
+        <span
+          aria-hidden
+          className="achala-ghost-numeral pointer-events-none absolute -right-2 -top-7 select-none font-mono text-[7.5rem] md:text-[9.5rem]"
+        >
+          {num}
+        </span>
+      ) : null}
+      <span className="relative inline-flex items-center gap-2 rounded-full border border-achala/25 bg-[#fdf2f2] px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.24em] text-achala">
         <span className="achala-pulse-dot h-1.5 w-1.5 rounded-full bg-achala" />
         {kicker}
       </span>
-      <h2 className="mt-4 max-w-4xl text-3xl font-semibold tracking-tight text-zinc-950 md:text-[2.6rem] md:leading-[1.1]">{title}</h2>
-      {lead ? <p className="mt-4 max-w-4xl text-[15px] leading-relaxed text-zinc-600 md:text-base">{lead}</p> : null}
-      <div className="achala-rule-gradient mt-6 max-w-2xl" />
+      <h2 className="relative mt-4 max-w-4xl text-3xl font-semibold tracking-tight text-zinc-950 md:text-[2.6rem] md:leading-[1.1]">{title}</h2>
+      {lead ? <p className="relative mt-4 max-w-4xl text-[15px] leading-relaxed text-zinc-600 md:text-base">{lead}</p> : null}
+      <div className="achala-rule-gradient relative mt-6 max-w-2xl" />
     </Item>
   );
 }
