@@ -58,3 +58,6 @@ server.log
 
 # generated source archive
 /public/achala-source.zip
+
+# static export artifacts
+/out/

@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowLeft, ArrowRight, Expand, Home, LibraryBig } from "lucide-react";
@@ -160,7 +159,8 @@ export default function WalkthroughApp() {
       <header className="sticky top-0 z-40 border-b border-zinc-200 bg-white/90 backdrop-blur">
         <div className="flex items-center justify-between gap-4 px-4 py-3 md:px-8">
           <button onClick={returnToCover} className="flex items-center gap-3 transition-opacity hover:opacity-75" title="Return to cover">
-            <Image src="/achala-logo.png" alt="Achala IT Solutions logo" width={104} height={40} className="h-8 w-auto" />
+            {/* relative src so the logo resolves identically on GitHub Pages and local dev */}
+            <img src="achala-logo.png" alt="Achala IT Solutions logo" width={104} height={40} className="h-8 w-auto" />
             <span className="hidden text-[11px] font-medium uppercase tracking-[0.2em] text-zinc-400 md:block">
               Executive Proposal Walkthrough
             </span>

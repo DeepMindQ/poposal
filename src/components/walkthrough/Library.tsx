@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { FileText, ExternalLink, ShieldCheck, CheckCircle2 } from "lucide-react";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetDescription } from "@/components/ui/sheet";
 import { Separator } from "@/components/ui/separator";
@@ -43,7 +42,8 @@ export default function Library({ open, onOpenChange }: { open: boolean; onOpenC
         <SheetHeader className="achala-ink-hero relative space-y-3 border-b border-white/10 p-5 text-left">
           <div className="flex items-center gap-3">
             <span className="rounded-lg bg-white p-1.5">
-              <Image src="/achala-logo.png" alt="Achala IT Solutions logo" width={92} height={36} className="h-6 w-auto" />
+              {/* relative src so the logo resolves identically on GitHub Pages and local dev */}
+              <img src="achala-logo.png" alt="Achala IT Solutions logo" width={92} height={36} className="h-6 w-auto" />
             </span>
             <SheetTitle className="text-base text-white">Supporting Document Library</SheetTitle>
           </div>

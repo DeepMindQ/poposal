@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { motion } from "framer-motion";
 import { ArrowRight, Lock } from "lucide-react";
 import { OBJECTIVE } from "@/data/commercial";
@@ -27,7 +26,8 @@ export default function Cover({ onBegin }: { onBegin: () => void }) {
           transition={{ duration: 0.55 }}
           className="rounded-xl bg-white p-2 shadow-[0_18px_50px_-18px_rgba(0,0,0,0.8)]"
         >
-          <Image src="/achala-logo.png" alt="Achala IT Solutions logo" width={132} height={52} priority className="h-9 w-auto md:h-10" />
+          {/* relative src so the logo resolves identically on GitHub Pages and local dev */}
+          <img src="achala-logo.png" alt="Achala IT Solutions logo" width={132} height={52} loading="eager" className="h-9 w-auto md:h-10" />
         </motion.div>
         <motion.span
           initial={{ opacity: 0, y: -14 }}
