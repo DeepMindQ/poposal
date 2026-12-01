@@ -1,5 +1,5 @@
 /**
- * Chapter 07 — Investment & Performance Assurance (investment stack)
+ * Investment & Performance Assurance (investment stack)
  * Source: Document A §10 (Tables 39–47). All figures AED as published.
  */
 export const ONE_TIME_ITEMS: { item: string; aed: number }[] = [
@@ -89,15 +89,15 @@ export const PAYMENTS_DECEMBER: DatedPayment[] = [
   { date: "07 Dec 2026", purpose: "Five annual outreach domains", aed: 432 },
   { date: "21 Dec 2026", purpose: "One-way airfare", aed: 1000 },
   { date: "28 Dec 2026", purpose: "Immigration and insurance provision", aed: 3000 },
-  { date: "30 Dec 2026", purpose: "January operating advance — before departure", aed: 12000 },
-  { date: "30 Dec 2026", purpose: "Initial deployment top-up — before departure", aed: 1730 },
-  { date: "31 Dec 2026", purpose: "December consulting retainer — no charge", aed: 0, note: "No December retainer" },
+  { date: "30 Dec 2026", purpose: "January operating advance, paid before departure", aed: 12000 },
+  { date: "30 Dec 2026", purpose: "Initial deployment top-up, paid before departure", aed: 1730 },
+  { date: "31 Dec 2026", purpose: "December consulting retainer (not charged)", aed: 0, note: "No December retainer" },
 ];
 export const DECEMBER_TOTAL = 41860;
 
 export const PAYMENTS_JANUARY: DatedPayment[] = [
   { date: "07 Jan 2027", purpose: "January tools", aed: 698 },
-  { date: "31 Jan 2027", purpose: "January gross retainer — in arrears", aed: 12000 },
+  { date: "31 Jan 2027", purpose: "January gross retainer, paid in arrears", aed: 12000 },
 ];
 export const JANUARY_TOTAL = 12698;
 
@@ -120,7 +120,7 @@ export const MONTHLY_PATTERN = { advance: 12000, tools: 698, retainerInArrears: 
 
 export const PAYMENTS_CLOSE: DatedPayment[] = [
   { date: "02 Jul 2027", purpose: "Completion and expense reconciliation", aed: 0 },
-  { date: "30 Jul 2027", purpose: "Any agreed performance refund (contingent recovery)", aed: 0, note: "TBD — refund only if triggered" },
+  { date: "30 Jul 2027", purpose: "Any agreed performance refund (contingent recovery)", aed: 0, note: "Refund only if triggered" },
 ];
 
 export const FUNDING_TOTAL = {

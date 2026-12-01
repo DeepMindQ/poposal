@@ -144,7 +144,7 @@
   color: #ffffff;
 }
 
-/* engraved dark hero — cover + Book II module banners */
+/* engraved dark hero — cover dashboard + simulator banners */
 .achala-ink-hero {
   background-color: #0b0b0d;
   background-image:
@@ -252,4 +252,64 @@
   .achala-noprint {
     display: none !important;
   }
+}
+
+/* ===== visual-experience layer II ===== */
+
+/* slow-rotating gradient border for highlighted cards */
+@property --achala-ang {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+.achala-aurora {
+  position: relative;
+}
+.achala-aurora::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: conic-gradient(
+    from var(--achala-ang),
+    rgba(211, 0, 0, 0.85),
+    rgba(185, 134, 47, 0.7),
+    rgba(255, 255, 255, 0.16),
+    rgba(211, 0, 0, 0.85)
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  animation: achala-ang-spin 7s linear infinite;
+  pointer-events: none;
+}
+@keyframes achala-ang-spin {
+  to {
+    --achala-ang: 360deg;
+  }
+}
+
+/* soft sheen that sweeps across dark panels on hover */
+.achala-sheen {
+  position: relative;
+  overflow: hidden;
+}
+.achala-sheen::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(420px 160px at 82% -10%, rgba(255, 255, 255, 0.09), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.45s ease;
+  pointer-events: none;
+}
+.achala-sheen:hover::before {
+  opacity: 1;
+}
+
+/* numerals: keep table figures aligned */
+.achala-num {
+  font-variant-numeric: tabular-nums;
 }

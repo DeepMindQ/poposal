@@ -73,8 +73,8 @@ function ExposureCalculator() {
               aria-label="Eligible signed value slider"
             />
             <p className="mt-1.5 text-[10px] leading-relaxed text-zinc-400">
-              Full-term base refund only — relief, months-paid caps and accepted-asset adjustments are exercised in the
-              refund engine above; this tool judges the whole mandate at a glance.
+              Full-term base refund only. Relief, months-paid caps and accepted-asset adjustments run through the
+              refund engine above; this calculator judges the mandate at a glance.
             </p>
           </div>
 
@@ -141,14 +141,14 @@ function ExposureCalculator() {
               <AnimatedNumber value={result.residualExposureAed} format={(v) => aed(Math.round(v))} />
             </p>
             <p className="text-[11px] text-zinc-400">
-              ceiling {aed(FUNDING_TOTAL.ceiling)} − refund {aed(result.refundAed, { decimals: true })} — programme money still at risk
+              ceiling {aed(FUNDING_TOTAL.ceiling)} − refund {aed(result.refundAed, { decimals: true })}; the remainder is programme money still at risk
             </p>
           </div>
 
           <div className="mt-4">
             <ChartFrame
               title="Refund & commission across achievement"
-              caption="Interactive — click the chart to judge any achievement level; dashed marker follows the slider"
+              caption="Interactive: click the chart to judge any achievement level; dashed marker follows the slider"
               height={200}
             >
               <LineChart
@@ -248,14 +248,14 @@ function RecoveryCalculator() {
             <p className="mt-2 text-xs leading-relaxed text-zinc-600">
               At a {margin}% contribution margin, roughly{" "}
               <span className="font-semibold text-zinc-900">{pct(result.pctOfObjective, 0)} of the objective</span> repays the
-              entire {aed(FUNDING_TOTAL.ceiling)} ceiling — the balance of the mandate is the return, not the payback.
+              entire {aed(FUNDING_TOTAL.ceiling)} ceiling. The balance of the mandate is return, not payback.
             </p>
           </div>
 
           <div className="mt-4">
             <ChartFrame
               title="Recovery required at each margin"
-              caption="Interactive — click a bar to test that margin"
+              caption="Interactive: click a bar to test that margin"
               height={180}
             >
               <BarChart
@@ -334,8 +334,8 @@ function DealCalculator() {
             <CtrlSelect label="Partner share" value={input.partnerSharePct} options={DEAL_OPTIONS.partnerShares} onChange={set("partnerSharePct")} format={(v) => `${v}%`} />
           </div>
           <p className="text-[10px] leading-relaxed text-zinc-400">
-            {input.resources} × {input.months} × {DEAL_OPTIONS.hoursPerMonth} billable hours × USD {input.rateUsd} — fully
-            controlled construction inside the published USD 18–28 band. No free monetary input.
+            {input.resources} × {input.months} × {DEAL_OPTIONS.hoursPerMonth} billable hours × USD {input.rateUsd}. Fully
+            controlled construction inside the published USD 18–28 band; no free monetary input.
           </p>
 
           <div className="space-y-2 rounded-lg border border-zinc-100 bg-zinc-50 p-3">
@@ -387,7 +387,7 @@ function DealCalculator() {
             </div>
             <p className="mt-2 text-xs leading-relaxed text-zinc-600">
               One such engagement carries <span className="font-semibold text-zinc-900">{pct(result.pctOfObjective, 1)}</span>{" "}
-              of the mandate; commission accrues at {ASSURANCE.commission.pct}% on the net value —{" "}
+              of the mandate; commission accrues at {ASSURANCE.commission.pct}% on the net value:{" "}
               {aed(result.commissionAccruedAed, { decimals: true })}, payable within 30 days of corresponding collections.{" "}
               {DEAL_NOTES.objectiveBasis}
             </p>
@@ -396,7 +396,7 @@ function DealCalculator() {
           <div className="mt-4 rounded-lg border border-zinc-200 bg-zinc-50 p-3">
             <p className="text-[11px] leading-relaxed text-zinc-600">
               <span className="font-semibold text-zinc-900">Scale check:</span> the nine-win illustrative mix averages{" "}
-              {usdSource(Math.round(ASSURANCE.targetUsd / 9))} per deal — a deal of this construction replaces{" "}
+              {usdSource(Math.round(ASSURANCE.targetUsd / 9))} per deal, so a deal of this construction replaces{" "}
               {Math.max(1, Math.round(result.netUsd / (ASSURANCE.targetUsd / 9)))} of those wins.
             </p>
           </div>
@@ -412,7 +412,7 @@ export default function Ch07Judgment() {
   return (
     <>
       <Section
-        title="CEO judgment I — achievement & exposure"
+        title="Judgment: achievement and exposure"
         caption="If the mandate lands at X%: what is recovered, what commission is owed, what remains at risk"
         right={
           <div className="flex items-center gap-2">
@@ -425,12 +425,12 @@ export default function Ch07Judgment() {
       </Section>
 
       <Section
-        title="CEO judgment II — investment recovery"
+        title="Judgment: investment recovery"
         caption="How much qualifying business repays the AED 179,672 ceiling, at a chosen contribution margin"
         right={
           <div className="flex items-center gap-2">
             <HandCoins className="h-4 w-4 text-achala" />
-            <IntegrityChip label="Margin is a planning assumption — validate with Achala finance" tone="amber" />
+            <IntegrityChip label="Margin is a planning assumption; validate with Achala finance" tone="amber" />
           </div>
         }
       >
@@ -438,12 +438,12 @@ export default function Ch07Judgment() {
       </Section>
 
       <Section
-        title="CEO judgment III — one deal, priced honestly"
+        title="Judgment: one deal, priced honestly"
         caption="A controlled construction of a single engagement and the share of the objective it carries"
         right={
           <div className="flex items-center gap-2">
             <Scale className="h-4 w-4 text-achala" />
-            <IntegrityChip label="Illustrative — inside the published USD 18–28 band" tone="amber" />
+            <IntegrityChip label="Illustrative, inside the published USD 18–28 band" tone="amber" />
           </div>
         }
       >

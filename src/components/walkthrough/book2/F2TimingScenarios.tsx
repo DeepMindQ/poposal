@@ -1,10 +1,10 @@
 "use client";
 
 /**
- * Book II · F2 — Collections, reinvestment & timing scenarios.
+ * Timing screen: collections, reinvestment & timing scenarios.
  * Eight timing cases: what each does to month-wise investment,
  * collections, reinvestment eligibility, fresh capital, exposure, recovery and
- * self-funding — without confusing signed business with available cash.
+ * self-funding, without confusing signed business with available cash.
  */
 
 import { useMemo, useState } from "react";
@@ -31,7 +31,7 @@ export default function F2TimingScenarios() {
   const junRow = L.rows[6];
   const first6 = L.rows.slice(0, 7);
 
-  /** Cumulative fresh-capital curves for every scenario — the comparison chart. */
+  /** Cumulative fresh-capital curves for every scenario: the comparison chart. */
   const curveData = MONTH_LABELS.slice(0, 16).map((_, m) => {
     const point: Record<string, number | string> = { month: monthLabel(m) };
     for (const r of runs) {
@@ -45,14 +45,14 @@ export default function F2TimingScenarios() {
     <Reveal className="space-y-2">
       <ModuleHeader
         num="F2"
-        kicker="Book II · Financial simulator — module 02"
-        title="Timing scenarios — what delay does to Achala's funding"
-        lead="Business signed in February and business cashing in February are different things. These eight selectable cases re-run the whole ledger — month-wise investment, collections, obligations, reinvestment, fresh capital, exposure, recovery and self-funding — under explicitly stated timing assumptions."
+        kicker="Money in, money back"
+        title="What delay does to Achala's funding"
+        lead="Business signed in February and business cashing in February are different things. Eight selectable cases re-run the whole ledger: month-wise investment, collections, obligations, reinvestment, fresh capital, exposure, recovery and self-funding. The timing assumptions are explicit, and every one of them is editable."
       />
 
       <Section
         title="Select a commercial timing scenario"
-        caption="Eight selectable cases — one month of signing slip, collections slipping beyond terms, no early business, or better-than-expected advances"
+        caption="Eight selectable cases: one month of signing slip, collections slipping beyond terms, no early business, or better-than-expected advances"
         right={<IntegrityChip label="Scenarios re-run the single-account ledger" tone="neutral" />}
       >
         <Item className="overflow-hidden rounded-xl border border-zinc-200 bg-white">
@@ -78,7 +78,7 @@ export default function F2TimingScenarios() {
       </Section>
 
       <Section
-        title={`Scenario output — ${current.spec.name}`}
+        title={`Scenario output: ${current.spec.name}`}
         caption="Month-wise investment, collections, obligations, reinvestment and fresh capital, with cumulative exposure"
         right={<SourceChip source={LEDGER_NOTES.source} />}
       >
@@ -89,7 +89,7 @@ export default function F2TimingScenarios() {
             <p className="mt-0.5 text-[10px] text-zinc-400">{pct(L.milestones.achievementPct, 0)} of the objective</p>
           </Item>
           <Item className="rounded-xl border border-zinc-200 bg-white p-4">
-            <p className="text-[10px] uppercase tracking-wider text-zinc-400">Fresh capital — total</p>
+            <p className="text-[10px] uppercase tracking-wider text-zinc-400">Fresh capital, total</p>
             <p className="mt-1 font-mono text-xl font-semibold text-achala"><AnimatedNumber value={L.totals.freshAed} format={(v) => aedShort(v)} /></p>
             <p className="mt-0.5 text-[10px] text-zinc-400">programme + delivery bridging</p>
           </Item>
@@ -148,33 +148,33 @@ export default function F2TimingScenarios() {
           <p className="mt-3 text-sm leading-relaxed text-zinc-700">
             {active === "signing-plus-1" ? (
               <>
-                February&apos;s business arriving in March: signing slips a month, so invoicing, collections, reinvestment and recovery all shift with it — while the programme calendar does not. By the 2 July close-out, cumulative fresh capital is {aedShort(junRow.cumulativeFresh)} against {aedShort(PROGRAMME_SCHEDULED_TOTAL)} of programme spend alone; the delivery bridging beyond it recovers through the post-window collections tail.
+                February&apos;s business arriving in March: signing slips a month, so invoicing, collections, reinvestment and recovery all shift with it, while the programme calendar does not. By the 2 July close-out, cumulative fresh capital is {aedShort(junRow.cumulativeFresh)} against {aedShort(PROGRAMME_SCHEDULED_TOTAL)} of programme spend alone; the delivery bridging beyond it recovers through the post-window collections tail.
               </>
             ) : active === "no-early-business" ? (
               <>
-                February and March fall away entirely: the mandate runs on Achala&apos;s funding alone until April signings mobilise. No collection arrives before {monthLabel(Math.max(0, L.rows.findIndex((r) => r.collections > 0)))}, every programme month is fresh capital, and reinvestment stays zero through the mandate — the floor case that sizes the true cash risk of a slow start.
+                February and March fall away entirely: the mandate runs on Achala&apos;s funding alone until April signings mobilise. No collection arrives before {monthLabel(Math.max(0, L.rows.findIndex((r) => r.collections > 0)))}, every programme month is fresh capital, and reinvestment stays zero through the mandate. It is the floor case, and it sizes the true cash risk of a slow start.
               </>
             ) : active === "early-advances" ? (
               <>
-                The favourable case: 40% advances and lighter collection friction pull the first cash forward and cut total fresh capital to {aedShort(L.totals.freshAed)} — versus {aedShort(runs.find((r) => r.spec.id === "plan")!.ledger.totals.freshAed)} under the default timing. This is the practical lever: advance structure, not hope, is what funds March from February&apos;s signing.
+                The favourable case: 40% advances and lighter collection friction pull the first cash forward and cut total fresh capital to {aedShort(L.totals.freshAed)} against {aedShort(runs.find((r) => r.spec.id === "plan")!.ledger.totals.freshAed)} under the default timing. This is the practical lever: advance structure, not hope, is what funds March from February&apos;s signing.
               </>
             ) : (
               <>
-                Under this timing, cumulative fresh capital peaks at {aedShort(L.milestones.peakCashExposureAed)}; collections reach {aedShort(L.totals.collectionsAed)} across the window plus tail and {aedShort(L.totals.reinvestedAed)} of programme spending is funded internally. Recovery of the programme investment is a derived measure — {L.milestones.recoveryNote}
+                Under this timing, cumulative fresh capital peaks at {aedShort(L.milestones.peakCashExposureAed)}; collections reach {aedShort(L.totals.collectionsAed)} across the window plus tail and {aedShort(L.totals.reinvestedAed)} of programme spending is funded internally. Recovery of the programme investment is a derived measure: {L.milestones.recoveryNote}
               </>
             )}
           </p>
           <p className="mt-2 flex items-start gap-2 text-[11px] leading-relaxed text-zinc-500">
             <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-achala" />
-            {current.spec.description} — every timing parameter behind it sits in the assumption panel below and can be challenged directly.
+            {current.spec.description}. Every timing parameter behind it sits in the assumption panel below; challenge any of them directly.
           </p>
         </Item>
       </Section>
 
-      <Section title="Fresh-capital curves — all eight scenarios" caption="Interactive comparison: cumulative fresh capital injected, month by month, per scenario">
+      <Section title="Fresh-capital curves, all eight scenarios" caption="Interactive comparison: cumulative fresh capital injected, month by month, per scenario">
         <ChartFrame
           title="Cumulative fresh capital by scenario"
-          caption="Every line is the same ledger with one timing assumption changed — the plan is the ink baseline"
+          caption="Every line is the same ledger with one timing assumption changed; the plan is the ink baseline"
           height={300}
           footnote="Programme spend alone is AED 178,048; anything above it at a given month is delivery working-capital bridging that later recovers through collections."
         >
@@ -202,7 +202,7 @@ export default function F2TimingScenarios() {
         </ChartFrame>
       </Section>
 
-      <Section title="Modeled timing assumptions" caption="The shared assumption set — change it and every scenario above re-runs">
+      <Section title="Modeled timing assumptions" caption="The shared assumption set: change it and every scenario above re-runs">
         <TimingControls />
       </Section>
     </Reveal>

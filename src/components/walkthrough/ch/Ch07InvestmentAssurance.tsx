@@ -62,9 +62,9 @@ export default function Ch07() {
     <Reveal className="space-y-2">
       <ChapterHeader
         num="07"
-        kicker="Chapter 07 · Investment & personal accountability"
-        title="AED 178,048 scheduled funding — with the consultant's own fees at risk"
-        lead="The investment framework separates establishment, recurring operations and consulting resources. Every figure below is AED as published in the proposal; the payment calendar governs actual cash flow — and the judgment tools at the end of this chapter test achievement, recovery and deal economics directly in the meeting."
+        kicker="Investment and accountability"
+        title="AED 178,048 scheduled funding, and the consultant's own fees at risk"
+        lead="Three blocks of spend: one-time establishment, recurring operations, consulting resources. Figures are AED as published in the proposal, and the payment calendar governs actual cash flow. The judgment tools at the end test achievement, recovery and deal economics live in the meeting."
       />
 
       <Section title="The investment stack" caption="One-time establishment, recurring operations, technology and reserves">
@@ -145,15 +145,15 @@ export default function Ch07() {
 
         <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-3">
           <StatTile accent animate rawValue={FUNDING_TOTAL.scheduled} value={aed(FUNDING_TOTAL.scheduled)} label="Scheduled gross funding" sub="Dec 41,860 · Jan 12,698 · Feb–Jun 24,698 each" source={{ doc: "A", location: "§10.4 Table 47" }} />
-          <StatTile animate rawValue={FUNDING_TOTAL.approvalOnlyReserve} value={aed(FUNDING_TOTAL.approvalOnlyReserve)} label="Approval-only reserve" sub="Drawn only against approved actual requirements — not a dated obligation" />
+          <StatTile animate rawValue={FUNDING_TOTAL.approvalOnlyReserve} value={aed(FUNDING_TOTAL.approvalOnlyReserve)} label="Approval-only reserve" sub="Drawn only against approved actual requirements, not a dated obligation" />
           <StatTile animate rawValue={FUNDING_TOTAL.ceiling} value={aed(FUNDING_TOTAL.ceiling)} label="Planned funding ceiling" sub="Scheduled funding + reserve; excludes contingent commission and delivery costs" source={{ doc: "A", location: "Table 3" }} />
         </div>
       </Section>
 
-      <Section title="Dated payment calendar" caption="Actual cash flow — no December retainer; retainers in arrears thereafter">
+      <Section title="Dated payment calendar" caption="Actual cash flow: no December retainer; retainers in arrears thereafter">
         <ChartFrame
           title="Scheduled funding by month"
-          caption="Interactive — hover any month; the red line is the cumulative draw on the AED 178,048 schedule"
+          caption="Interactive: hover any month; the red line is the cumulative draw on the AED 178,048 schedule"
           right={<SourceChip source={{ doc: "A", location: "§10.4 Table 47" }} />}
           height={248}
         >
@@ -178,7 +178,7 @@ export default function Ch07() {
         <div className="mt-4 grid grid-cols-1 gap-4 lg:grid-cols-2">
           <Item className="overflow-hidden rounded-xl border border-zinc-200 bg-white">
             <div className="border-b border-zinc-100 px-5 py-3">
-              <p className="text-xs font-semibold text-zinc-950">December 2026 — mobilisation funding</p>
+              <p className="text-xs font-semibold text-zinc-950">December 2026 mobilisation funding</p>
               <p className="text-[10px] text-zinc-400">Table 45</p>
             </div>
             <div className="achala-scroll max-h-80 overflow-y-auto px-5 pb-4">
@@ -218,7 +218,7 @@ export default function Ch07() {
             </Item>
 
             <Item className="rounded-xl border border-zinc-200 bg-white p-5">
-              <p className="text-xs font-semibold text-zinc-950">February – June — repeating pattern</p>
+              <p className="text-xs font-semibold text-zinc-950">February–June, repeating pattern</p>
               <div className="mt-3 grid grid-cols-3 gap-2 text-center">
                 <div className="rounded-lg bg-zinc-50 p-2.5">
                   <p className="font-mono text-[10px] text-zinc-500">01st</p>
@@ -268,7 +268,7 @@ export default function Ch07() {
       <Section title="Retainer anatomy & commission" caption="Personal accountability is explicit: the SDR allocation is protected; personal fees are at risk">
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
           <Item className="rounded-xl border border-zinc-200 bg-white p-5">
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-zinc-900">Gross retainer — {aed(ASSURANCE.grossRetainer)} over the term</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-zinc-900">Gross retainer: {aed(ASSURANCE.grossRetainer)} over the term</p>
             <div className="mt-4 flex h-12 overflow-hidden rounded-lg">
               <motion.div initial={{ width: 0 }} animate={{ width: "83.33%" }} transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }} className="flex items-center justify-center bg-zinc-950 text-[10px] font-semibold text-white">
                 Personal · {aed(ASSURANCE.personalFees)}
@@ -278,9 +278,9 @@ export default function Ch07() {
               </motion.div>
             </div>
             <div className="mt-4 space-y-0">
-              <KV k="Personal consulting fees" v={`${aed(ASSURANCE.personalFees)} — ${aed(ASSURANCE.personalFeePerMonth)} per month × 6 · the portion voluntarily placed at risk (up to 70%)`} mono />
-              <KV k="Dedicated SDR allocation" v={`${aed(ASSURANCE.sdrAllocation)} — protected; India-based SDR included in the retainer, never part of the refundable base`} mono />
-              <KV k="December retainer" v="No December retainer — first month operates on establishment funding alone" />
+              <KV k="Personal consulting fees" v={`${aed(ASSURANCE.personalFees)}: ${aed(ASSURANCE.personalFeePerMonth)} per month × 6 · the portion voluntarily placed at risk (up to 70%)`} mono />
+              <KV k="Dedicated SDR allocation" v={`${aed(ASSURANCE.sdrAllocation)}, protected; India-based SDR included in the retainer, never part of the refundable base`} mono />
+              <KV k="December retainer" v="No December retainer; the first month operates on establishment funding alone" />
               <KV k="Ceiling boundary" v="The AED 179,672 ceiling excludes contingent sales commission and project delivery costs" />
             </div>
           </Item>
@@ -308,20 +308,20 @@ export default function Ch07() {
 
       <Ch07Judgment />
 
-      {/* Bridge into Book II — the financial simulator */}
+      {/* Bridge into the financial simulator */}
       <Section
-        title="Where this chapter hands over — Book II"
-        caption="The mandate economics are settled above; reinvestment and recovery continue in the Financial Simulator"
-        right={<IntegrityChip label="Book II · Financial simulator — five modules" tone="neutral" />}
+        title="Next: the financial simulator"
+        caption="Mandate economics are settled above. Reinvestment and recovery continue in the simulator"
+        right={<IntegrityChip label="Simulator · five working views" tone="neutral" />}
       >
         <Item className="overflow-hidden rounded-xl border border-zinc-950 bg-zinc-950">
           <div className="grid grid-cols-1 gap-0 divide-y divide-zinc-800 md:grid-cols-5 md:divide-y-0 md:divide-x">
             {[
-              { id: "F1", name: "Programme funding & cash ledger", detail: "Signed vs invoiced vs collected — the single-account waterfall" },
-              { id: "F2", name: "Timing scenarios", detail: "Delayed signings, delayed collections, no early business — eight cases" },
-              { id: "F3", name: "Break-even milestones", detail: "Achievement, economic, cash-flow and self-funding — separately dated" },
-              { id: "F4", name: "Settlement frameworks", detail: "Commission and refund — Options A, B and C, both parties" },
-              { id: "F5", name: "Achievement grid", detail: "No business through overachievement — the full financial picture" },
+              { id: "01", name: "Programme funding & cash ledger", detail: "Signed vs invoiced vs collected: the single-account waterfall" },
+              { id: "02", name: "Timing scenarios", detail: "Delayed signings, delayed collections, no early business: eight cases" },
+              { id: "03", name: "Break-even milestones", detail: "Achievement, economic, cash-flow and self-funding, each dated separately" },
+              { id: "04", name: "Settlement frameworks", detail: "Commission and refund: Options A, B and C, both parties" },
+              { id: "05", name: "Achievement grid", detail: "No business through overachievement: the full financial picture" },
             ].map((m) => (
               <div key={m.id} className="p-5">
                 <p className="font-mono text-[10px] font-bold uppercase tracking-widest text-achala">{m.id}</p>
@@ -331,7 +331,7 @@ export default function Ch07() {
             ))}
           </div>
           <div className="border-t border-zinc-800 px-5 py-3">
-            <p className="text-[10px] text-zinc-500">Continue with the right arrow key → Book II · Financial simulator — same verified data model, one AED engine.</p>
+            <p className="text-[10px] text-zinc-500">Next: the simulator, same verified figures, one AED engine.</p>
           </div>
         </Item>
       </Section>
@@ -362,12 +362,12 @@ function AssuranceCalculator() {
 
   return (
     <Section
-      title="Performance assurance — the refund engine"
-      caption="Replicating Document A §10.5 exactly; relief, months-paid caps and accepted-asset adjustments fully bounded"
+      title="Performance assurance: the refund engine"
+      caption="Replicates Document A §10.5 exactly; relief, months-paid caps and accepted-asset adjustments fully bounded"
       right={
         <div className="flex items-center gap-2">
           <Calculator className="h-4 w-4 text-achala" />
-          <IntegrityChip label="Bounded fee adjustment — not a revenue guarantee" tone="amber" />
+          <IntegrityChip label="Bounded fee adjustment, not a revenue guarantee" tone="amber" />
         </div>
       }
     >
@@ -512,7 +512,7 @@ function AssuranceCalculator() {
             {/* Table 49 verification strip */}
             <div className="mt-6 border-t border-zinc-100 pt-4">
               <div className="mb-2 flex items-center justify-between">
-                <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-400">Table 49 presets — click to verify against the published levels</p>
+                <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-400">Table 49 presets: click to verify against the published levels</p>
                 <SourceChip source={{ doc: "A", location: "§10.5 Table 49" }} />
               </div>
               <div className="grid grid-cols-5 gap-2">
@@ -534,7 +534,7 @@ function AssuranceCalculator() {
 
               <div className="mt-4">
                 <ChartFrame
-                  title="The refund ladder — performance-linked recovery"
+                  title="The refund ladder: performance-linked recovery"
                   caption="Click any rung to load that scenario; red marks the rung currently loaded in the engine"
                   height={170}
                 >

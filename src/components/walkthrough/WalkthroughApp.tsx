@@ -20,29 +20,38 @@ import F3 from "./book2/F3BreakEven";
 import F4 from "./book2/F4Settlement";
 import F5 from "./book2/F5AchievementGrid";
 
+export type ScreenGroup = "commercials" | "simulator" | "discussion";
+
 export interface Screen {
-  num: string;
+  key: string;
   title: string;
   short: string;
-  book: "I" | "II";
-  bookLabel: string;
+  group: ScreenGroup;
 }
 
+export const GROUP_LABEL: Record<ScreenGroup, string> = {
+  commercials: "Commercials",
+  simulator: "Simulator",
+  discussion: "Discussion",
+};
+
 export const SCREENS: Screen[] = [
-  { num: "01", title: "Executive Overview", short: "Overview", book: "I", bookLabel: "Book I · Commercial walkthrough" },
-  { num: "02", title: "Target Market & Dynamic ICP", short: "Target Market", book: "I", bookLabel: "Book I · Commercial walkthrough" },
-  { num: "03", title: "Revenue Acquisition Strategy", short: "Revenue Strategy", book: "I", bookLabel: "Book I · Commercial walkthrough" },
-  { num: "04", title: "Illustrative Account Pursuits — The Approach", short: "Accounts", book: "I", bookLabel: "Book I · Commercial walkthrough" },
-  { num: "05", title: "Commercial Engagement Models", short: "Engagement", book: "I", bookLabel: "Book I · Commercial walkthrough" },
-  { num: "06", title: "Execution, Governance & Commercial Ownership", short: "Execution", book: "I", bookLabel: "Book I · Commercial walkthrough" },
-  { num: "07", title: "Investment & Performance Assurance", short: "Investment", book: "I", bookLabel: "Book I · Commercial walkthrough" },
-  { num: "F1", title: "Programme Funding & Cash Ledger", short: "Funding Ledger", book: "II", bookLabel: "Book II · Financial simulator" },
-  { num: "F2", title: "Collections, Reinvestment & Timing Scenarios", short: "Timing Scenarios", book: "II", bookLabel: "Book II · Financial simulator" },
-  { num: "F3", title: "Break-Even Milestones & Recovery", short: "Break-Even", book: "II", bookLabel: "Book II · Financial simulator" },
-  { num: "F4", title: "Settlement Frameworks — Commission & Refund", short: "Settlement", book: "II", bookLabel: "Book II · Financial simulator" },
-  { num: "F5", title: "Achievement Scenario Grid", short: "Scenarios", book: "II", bookLabel: "Book II · Financial simulator" },
-  { num: "08", title: "Management Discussion", short: "Discussion", book: "I", bookLabel: "The conversation" },
+  { key: "overview", title: "Executive Overview", short: "Overview", group: "commercials" },
+  { key: "target-market", title: "Target Market & Dynamic ICP", short: "Target Market", group: "commercials" },
+  { key: "revenue-strategy", title: "Revenue Acquisition Strategy", short: "Revenue Strategy", group: "commercials" },
+  { key: "accounts", title: "Illustrative Account Pursuits", short: "Accounts", group: "commercials" },
+  { key: "engagement", title: "Commercial Engagement Models", short: "Engagement", group: "commercials" },
+  { key: "execution", title: "Execution, Governance & Commercial Ownership", short: "Execution", group: "commercials" },
+  { key: "investment", title: "Investment & Performance Assurance", short: "Investment", group: "commercials" },
+  { key: "funding", title: "Programme Funding & Cash Ledger", short: "Funding Ledger", group: "simulator" },
+  { key: "timing", title: "Collections, Reinvestment & Timing Scenarios", short: "Timing Scenarios", group: "simulator" },
+  { key: "break-even", title: "Break-Even Milestones & Recovery", short: "Break-Even", group: "simulator" },
+  { key: "settlement", title: "Settlement Frameworks: Commission & Refund", short: "Settlement", group: "simulator" },
+  { key: "scenarios", title: "Achievement Scenario Grid", short: "Scenarios", group: "simulator" },
+  { key: "discussion", title: "Management Discussion", short: "Discussion", group: "discussion" },
 ];
+
+const GROUPS: ScreenGroup[] = ["commercials", "simulator", "discussion"];
 
 export default function WalkthroughApp() {
   const [started, setStarted] = useState(false);
@@ -81,6 +90,8 @@ export default function WalkthroughApp() {
     const onKey = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement | null;
       if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.tagName === "SELECT" || t.isContentEditable)) return;
+      // leave arrow keys to slider thumbs when one has focus
+      if (t && t.closest('[role="slider"]')) return;
       if (!started) {
         if (e.key === "Enter") begin();
         return;
@@ -126,28 +137,27 @@ export default function WalkthroughApp() {
 
   const railItem = (ch: Screen, i: number) => {
     const active = i === chapter;
-    const isBook2 = ch.book === "II";
+    const tone =
+      ch.group === "commercials"
+        ? "bg-achala text-white shadow-[0_10px_28px_-12px_rgba(211,0,0,0.65)]"
+        : ch.group === "simulator"
+          ? "bg-zinc-950 text-white shadow-[0_10px_28px_-12px_rgba(0,0,0,0.55)]"
+          : "bg-achala-gold text-white shadow-[0_10px_28px_-12px_rgba(185,134,47,0.6)]";
     return (
       <button
-        key={ch.num}
+        key={ch.key}
         onClick={() => go(i)}
         aria-current={active ? "step" : undefined}
         className={`group flex w-full items-center gap-2.5 rounded-lg px-2.5 py-2 text-left transition-all duration-200 ${
-          active
-            ? isBook2
-              ? "bg-zinc-950 text-white shadow-[0_10px_28px_-12px_rgba(0,0,0,0.55)]"
-              : "bg-achala text-white shadow-[0_10px_28px_-12px_rgba(211,0,0,0.65)]"
-            : "text-zinc-600 hover:bg-zinc-100 hover:text-zinc-950"
+          active ? tone : "text-zinc-600 hover:bg-zinc-100 hover:text-zinc-950"
         }`}
       >
         <span
-          className={`w-6 shrink-0 text-center font-mono text-[10px] font-bold ${
-            active ? "text-white" : isBook2 ? "text-achala/80" : "text-zinc-400 group-hover:text-zinc-700"
+          className={`h-1.5 w-1.5 shrink-0 rounded-full transition-colors ${
+            active ? "bg-white" : ch.group === "commercials" ? "bg-achala/40 group-hover:bg-achala" : ch.group === "simulator" ? "bg-zinc-300 group-hover:bg-zinc-500" : "bg-achala-gold/50 group-hover:bg-achala-gold"
           }`}
-        >
-          {ch.num}
-        </span>
-        <span className="truncate text-[11px] font-medium">{ch.short}</span>
+        />
+        <span className="truncate text-[11.5px] font-medium">{ch.short}</span>
         {active ? <span className="achala-pulse-dot ml-auto h-1.5 w-1.5 shrink-0 rounded-full bg-white" /> : null}
       </button>
     );
@@ -157,17 +167,17 @@ export default function WalkthroughApp() {
     <div className="flex min-h-[100dvh] flex-col bg-[#fafafa]">
       {/* top bar */}
       <header className="sticky top-0 z-40 border-b border-zinc-200 bg-white/90 backdrop-blur">
-        <div className="flex items-center justify-between gap-4 px-4 py-3 md:px-8">
+        <div className="flex items-center justify-between gap-4 px-4 py-3 md:px-10">
           <button onClick={returnToCover} className="flex items-center gap-3 transition-opacity hover:opacity-75" title="Return to cover">
             {/* relative src so the logo resolves identically on GitHub Pages and local dev */}
             <img src="achala-logo.png" alt="Achala IT Solutions logo" width={104} height={40} className="h-8 w-auto" />
             <span className="hidden text-[11px] font-medium uppercase tracking-[0.2em] text-zinc-400 md:block">
-              Executive Proposal Walkthrough
+              UAE GTM Proposal · Executive Review
             </span>
           </button>
           <div className="flex items-center gap-2">
             <span className="hidden rounded-full border border-zinc-200 bg-zinc-50 px-3 py-1 text-[11px] font-medium text-zinc-600 sm:block">
-              {c.num === "08" ? "Discussion" : `${c.book === "II" ? "Module" : "Chapter"} ${c.num} · ${c.short}`}
+              {c.group === "discussion" ? c.short : `${GROUP_LABEL[c.group]} · ${c.short}`}
             </span>
             <Button variant="outline" size="sm" className="h-8 gap-1.5 rounded-full border-zinc-200 text-xs" onClick={() => setLibraryOpen(true)}>
               <LibraryBig className="h-3.5 w-3.5" /> Library
@@ -180,7 +190,7 @@ export default function WalkthroughApp() {
             </Button>
           </div>
         </div>
-        {/* chapter progress line */}
+        {/* progress line */}
         <div className="absolute inset-x-0 bottom-0 h-[2px] bg-zinc-200/60" aria-hidden>
           <motion.div
             className="h-full bg-gradient-to-r from-achala to-achala-gold"
@@ -191,26 +201,35 @@ export default function WalkthroughApp() {
         </div>
       </header>
 
-      {/* desktop chapter rail */}
-      <aside className="fixed bottom-[62px] left-0 top-[57px] z-30 hidden w-60 flex-col border-r border-zinc-200 bg-white/75 backdrop-blur xl:flex" aria-label="Chapter rail">
+      {/* desktop contents rail */}
+      <aside className="fixed bottom-[62px] left-0 top-[57px] z-30 hidden w-56 flex-col border-r border-zinc-200 bg-white/75 backdrop-blur xl:flex" aria-label="Contents">
         <div className="flex items-center justify-between px-4 pb-2 pt-4">
           <p className="text-[9px] font-bold uppercase tracking-[0.24em] text-zinc-400">Contents</p>
           <span className="font-mono text-[10px] tabular-nums text-zinc-400">{chapter + 1} / {SCREENS.length}</span>
         </div>
         <nav className="achala-scroll flex-1 overflow-y-auto px-3 pb-4">
-          <p className="px-2.5 pb-1.5 pt-1 text-[9px] font-semibold uppercase tracking-[0.18em] text-achala">Book I · Commercial</p>
-          <div className="space-y-0.5">{SCREENS.slice(0, 7).map((ch, i) => railItem(ch, i))}</div>
-          <div className="mx-2.5 my-3 h-px bg-gradient-to-r from-achala/40 via-achala-gold/40 to-transparent" />
-          <p className="px-2.5 pb-1.5 pt-1 text-[9px] font-semibold uppercase tracking-[0.18em] text-achala-gold">Book II · Simulator</p>
-          <div className="space-y-0.5">{SCREENS.slice(7, 12).map((ch, i) => railItem(ch, i + 7))}</div>
-          <div className="mx-2.5 my-3 h-px bg-zinc-200" />
-          <p className="px-2.5 pb-1.5 pt-1 text-[9px] font-semibold uppercase tracking-[0.18em] text-zinc-400">The conversation</p>
-          <div className="space-y-0.5">{railItem(SCREENS[12], 12)}</div>
+          {GROUPS.map((g, gi) => (
+            <div key={g}>
+              {gi > 0 ? <div className="mx-2.5 my-3 h-px bg-gradient-to-r from-achala/30 via-achala-gold/30 to-transparent" /> : null}
+              <p
+                className={`px-2.5 pb-1.5 pt-1 text-[9px] font-semibold uppercase tracking-[0.18em] ${
+                  g === "commercials" ? "text-achala" : g === "simulator" ? "text-achala-gold" : "text-zinc-400"
+                }`}
+              >
+                {GROUP_LABEL[g]}
+              </p>
+              <div className="space-y-0.5">
+                {SCREENS.map((s, i) => ({ s, i }))
+                  .filter(({ s }) => s.group === g)
+                  .map(({ s, i }) => railItem(s, i))}
+              </div>
+            </div>
+          ))}
         </nav>
       </aside>
 
-      {/* chapter body */}
-      <main ref={scrollRef} className="achala-scroll relative flex-1 overflow-y-auto">
+      {/* screen body */}
+      <main ref={scrollRef} className="achala-scroll relative flex-1 overflow-y-auto xl:pl-56">
         <AnimatePresence mode="wait">
           <motion.section
             key={chapter}
@@ -218,7 +237,7 @@ export default function WalkthroughApp() {
             animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
             exit={{ opacity: 0, y: -22, filter: "blur(4px)" }}
             transition={{ duration: 0.44, ease: [0.22, 1, 0.36, 1] }}
-            className="mx-auto w-full max-w-6xl px-4 pb-28 pt-10 md:px-8 xl:pl-64"
+            className="mx-auto w-full max-w-[1480px] px-4 pb-28 pt-8 sm:px-6 md:px-10"
           >
             {body}
           </motion.section>
@@ -226,34 +245,32 @@ export default function WalkthroughApp() {
       </main>
 
       {/* bottom navigation */}
-      <nav className="fixed inset-x-0 bottom-0 z-40 border-t border-zinc-200 bg-white/95 backdrop-blur" aria-label="Chapter navigation">
-        <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 md:px-8">
-          <Button variant="ghost" size="sm" className="h-9 gap-2 rounded-full text-xs" onClick={prev} disabled={chapter === 0}>
-            <ArrowLeft className="h-4 w-4" /> {chapter > 0 ? SCREENS[chapter - 1].short : "Start"}
+      <nav className="fixed inset-x-0 bottom-0 z-40 border-t border-zinc-200 bg-white/95 backdrop-blur" aria-label="Screen navigation">
+        <div className="mx-auto flex max-w-[1480px] items-center justify-between gap-3 px-4 py-3 md:px-10">
+          <Button variant="ghost" size="sm" className="h-9 shrink-0 gap-2 rounded-full text-xs" onClick={prev} disabled={chapter === 0}>
+            <ArrowLeft className="h-4 w-4" /> <span className="hidden sm:inline">{chapter > 0 ? SCREENS[chapter - 1].short : "Start"}</span>
           </Button>
 
-          <div className="achala-scroll min-w-0 flex items-center gap-1 overflow-x-auto" role="tablist" aria-label="Direct chapter navigation">
+          <div className="achala-scroll min-w-0 flex items-center gap-1 overflow-x-auto" role="tablist" aria-label="Direct navigation">
             {SCREENS.map((ch, i) => (
-              <span key={ch.num} className="flex items-center gap-1">
-                {i === 7 ? <span aria-hidden className="mx-1 hidden h-4 w-px bg-zinc-200 sm:block" title="Book I → Book II" /> : null}
-                {i === 12 ? <span aria-hidden className="mx-1 hidden h-4 w-px bg-zinc-200 sm:block" /> : null}
+              <span key={ch.key} className="flex items-center">
+                {i > 0 && SCREENS[i - 1].group !== ch.group ? (
+                  <span aria-hidden className="mx-1.5 hidden h-4 w-px shrink-0 bg-zinc-200 sm:block" />
+                ) : null}
                 <button
                   role="tab"
                   aria-selected={i === chapter}
-                  aria-label={`${ch.book === "II" ? "Book II module" : "Chapter"} ${ch.num}: ${ch.title}`}
+                  aria-label={ch.title}
                   onClick={() => go(i)}
-                  className={`group relative flex h-8 ${ch.book === "II" ? "w-auto min-w-10 px-1.5" : "w-8"} items-center justify-center rounded-full text-[11px] font-semibold transition-all ${
+                  className={`whitespace-nowrap rounded-full px-2.5 py-1.5 text-[11px] font-medium transition-all ${
                     i === chapter
-                      ? "bg-achala text-white shadow-[0_6px_18px_-6px_rgba(211,0,0,0.7)]"
-                      : ch.book === "II"
-                        ? "border border-zinc-200 text-zinc-400 hover:border-zinc-400 hover:text-zinc-700"
-                        : "text-zinc-400 hover:bg-zinc-100 hover:text-zinc-700"
+                      ? ch.group === "simulator"
+                        ? "bg-zinc-950 text-white shadow-[0_6px_18px_-6px_rgba(0,0,0,0.6)]"
+                        : "bg-achala text-white shadow-[0_6px_18px_-6px_rgba(211,0,0,0.7)]"
+                      : "text-zinc-400 hover:bg-zinc-100 hover:text-zinc-700"
                   }`}
                 >
-                  {ch.num}
-                  <span className="pointer-events-none absolute -top-9 left-1/2 z-50 -translate-x-1/2 whitespace-nowrap rounded-md border border-zinc-200 bg-white px-2 py-1 text-[10px] font-medium text-zinc-700 opacity-0 shadow-sm transition-opacity group-hover:opacity-100">
-                    {ch.title}
-                  </span>
+                  {ch.short}
                 </button>
               </span>
             ))}
@@ -261,11 +278,11 @@ export default function WalkthroughApp() {
 
           <Button
             size="sm"
-            className="h-9 gap-2 rounded-full bg-zinc-950 text-xs text-white hover:bg-achala"
+            className="h-9 shrink-0 gap-2 rounded-full bg-zinc-950 text-xs text-white hover:bg-achala"
             onClick={next}
             disabled={chapter === SCREENS.length - 1}
           >
-            {chapter < SCREENS.length - 1 ? SCREENS[chapter + 1].short : "End"} <ArrowRight className="h-4 w-4" />
+            <span className="hidden sm:inline">{chapter < SCREENS.length - 1 ? SCREENS[chapter + 1].short : "End"}</span> <ArrowRight className="h-4 w-4" />
           </Button>
         </div>
       </nav>

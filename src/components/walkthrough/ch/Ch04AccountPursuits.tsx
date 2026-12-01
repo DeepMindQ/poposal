@@ -20,7 +20,7 @@ function joinSegments(raw: string): string {
     .join("  ·  ");
 }
 
-/** Range bars sorted by potential high — selection stays synced with the dossier below. */
+/** Range bars sorted by potential high; selection stays synced with the dossier below. */
 const RANGE_DATA = [...ACCOUNTS]
   .map((a, i) => ({
     idx: i,
@@ -44,7 +44,7 @@ function RangeTooltip({ active, payload }: TipContentProps) {
       <p className="mt-1 font-mono text-[11px] font-semibold text-zinc-950">
         {row.low !== undefined && row.high !== undefined ? aedRange(row.low, row.high) : ""}
       </p>
-      {row.industry ? <p className="mt-0.5 text-[10px] text-zinc-500">{row.industry} — illustrative hypothesis</p> : null}
+      {row.industry ? <p className="mt-0.5 text-[10px] text-zinc-500">{row.industry}: illustrative hypothesis</p> : null}
     </div>
   );
 }
@@ -60,26 +60,26 @@ export default function Ch04() {
     <Reveal className="space-y-2">
       <ChapterHeader
         num="04"
-        kicker="Chapter 04 · Illustrative pursuits — methodology in action"
-        title="How a client is approached before closure — ten illustrative dossiers"
-        lead="These ten accounts are illustrative examples only. They are not commitments, not promises, and not the only accounts the engagement will pursue — the working universe is the 813-account target matrix in Chapter 02. Each dossier is a worked example of the approach applied to a real UAE enterprise: signal research, interpretation, capability fit, select-or-reject, access and qualification, priority scoring, approved economics, then the pursue-or-pause decision — all held at hypothesis until validated in the field."
+        kicker="The approach, worked through"
+        title="How we work an account before closure: ten illustrative dossiers"
+        lead="Ten worked examples, chosen to show the method. None of this is a commitment or a promise; the real working universe is the 813-account market matrix in the target market screen. Each dossier runs the approach against a real UAE enterprise: signal research, interpretation, capability fit, select or reject, access and qualification, priority scoring, approved economics, then the pursue or pause call. Everything stays a hypothesis until it is validated in the field."
       />
 
       {/* Illustrative-only framing banner */}
       <Item className="flex flex-wrap items-center gap-3 rounded-xl border border-amber-300 bg-amber-50 px-5 py-4">
         <Info className="h-4 w-4 shrink-0 text-amber-600" />
         <p className="min-w-0 flex-1 text-xs leading-relaxed text-amber-800">
-          <span className="font-semibold">Illustrative examples — read them as demonstrations, not commitments.</span>{" "}
-          No account here is promised, committed or presented as the only path to the objective. They show the depth of
-          preparation the consultant applies to any client before a closure conversation — the same eight gates, the same
-          evidence discipline, run on the next ten accounts that emerge from the field.
+          <span className="font-semibold">Illustrative examples. Read them as demonstrations, not commitments.</span>{" "}
+          No account here is promised or committed, and none is presented as the only path to the objective. Each shows
+          the depth of preparation we apply to any client before a closure conversation: the same eight gates, the same
+          evidence discipline, ready to run on the next ten accounts that emerge from the field.
         </p>
         <IntegrityChip label="No commitment · no promise · not the only accounts" tone="amber" />
       </Item>
 
       <Section
-        title="The approach — eight gates before any closure"
-        caption="Document C §01 methodology · every dossier in this chapter is these gates, worked"
+        title="The approach: eight gates before any closure"
+        caption="Eight gates, one sequence. Every dossier that follows is these gates, worked through"
         right={<SourceChip source={{ doc: "C", location: "§01 Commercial methodology" }} />}
       >
         <Item className="overflow-hidden rounded-xl border border-zinc-200 bg-white">
@@ -108,8 +108,8 @@ export default function Ch04() {
           <div className="flex flex-wrap items-center gap-2 border-t border-zinc-100 bg-zinc-50 px-4 py-2.5">
             <RouteIcon className="h-3.5 w-3.5 shrink-0 text-achala" />
             <p className="text-[10px] leading-relaxed text-zinc-500">
-              A closure only happens after gate 08 — a signed PO/SOW or a verified disqualification. Everything before
-              that is preparation, inspectable in the dossiers below.
+              Nothing closes before gate 08: a signed PO/SOW or a verified disqualification. Everything before that is
+              preparation, and every step of it is visible in the dossiers below.
             </p>
           </div>
         </Item>
@@ -117,7 +117,7 @@ export default function Ch04() {
 
       <Section
         title="The illustrative portfolio at a glance"
-        caption="Document C · 00 Account Portfolio — the arithmetic of prepared hypotheses, not won business"
+        caption="Document C · 00 Account Portfolio: the arithmetic of prepared hypotheses, not won business"
         right={<SourceChip source={PORTFOLIO.source} />}
       >
         <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
@@ -125,40 +125,40 @@ export default function Ch04() {
             accent
             value={`${aedShort(PORTFOLIO.lowAed)} – ${aedShort(PORTFOLIO.highAed)}`}
             label="Illustrative net potential"
-            sub={`${usdSource(PORTFOLIO.lowUsd)} – ${usdSource(PORTFOLIO.highUsd)} converted at ${FX_USD_AED} — planning range, not forecast`}
+            sub={`${usdSource(PORTFOLIO.lowUsd)} – ${usdSource(PORTFOLIO.highUsd)} converted at ${FX_USD_AED}. A planning range, not a forecast`}
             source={PORTFOLIO.source}
           />
           <StatTile
             value={String(PORTFOLIO.hypotheses)}
             label="Opportunity hypotheses"
-            sub="2 per account — each with thesis, evidence, buying centre, play and hour-based sizing"
+            sub="2 per account, each with thesis, evidence, buying centre, play and hour-based sizing"
           />
           <StatTile
             value={aed(largest.potentialHighAed)}
             label={`Largest dossier · ${largest.name}`}
-            sub={`${largest.industry} — potential high, converted from ${usdSource(largest.potentialHighUsd)}`}
+            sub={`${largest.industry}. Potential high, converted from ${usdSource(largest.potentialHighUsd)}`}
           />
           <StatTile
             value={aed(smallest.potentialHighAed)}
             label={`Smallest dossier · ${smallest.name}`}
-            sub={`${smallest.industry} — potential high, converted from ${usdSource(smallest.potentialHighUsd)}`}
+            sub={`${smallest.industry}. Potential high, converted from ${usdSource(smallest.potentialHighUsd)}`}
           />
         </div>
         <Item className="mt-4 flex flex-wrap items-center gap-2">
           <IntegrityChip label="Not validated" tone="red" />
-          <IntegrityChip label="Research hypotheses — not pipeline" tone="amber" />
+          <IntegrityChip label="Research hypotheses, not pipeline" tone="amber" />
           <span className="text-[11px] leading-relaxed text-zinc-500">{PORTFOLIO.integrity}</span>
         </Item>
       </Section>
 
       <Section
         title="Select an illustrative dossier"
-        caption="Ten worked examples of the eight gates — select to inspect thesis, evidence, buying centre, play and sizing"
+        caption="Ten worked examples of the eight gates. Select one to inspect thesis, evidence, buying centre, play and sizing"
         right={<IntegrityChip label={`${ACCOUNTS.length} examples · ${PORTFOLIO.hypotheses} hypotheses`} tone="neutral" />}
       >
         <ChartFrame
           title="Illustrative potential by account"
-          caption="Hypothesis ranges — click any bar to open that dossier below"
+          caption="Hypothesis ranges. Click any bar to open the dossier below"
           height={320}
         >
           <BarChart
@@ -233,11 +233,11 @@ export default function Ch04() {
       </Section>
 
       <Section
-        title="Dossier detail — one worked example"
+        title="Dossier detail: one worked example"
         caption="Thesis · priorities · evidence · opportunities · buying centre · play · sizing & replication"
         right={
           <div className="flex flex-wrap items-center gap-2">
-            <IntegrityChip label="Illustrative example — hypothesis, not verified demand" tone="amber" />
+            <IntegrityChip label="Illustrative example: hypothesis, not verified demand" tone="amber" />
             <span className="font-mono text-[11px] text-zinc-400">
               Dossier {acct.id} / {String(ACCOUNTS.length).padStart(2, "0")}
             </span>
@@ -278,7 +278,7 @@ export default function Ch04() {
                   </p>
                 </div>
                 <div className="flex flex-col items-start gap-2 sm:items-end">
-                  <IntegrityChip label="Illustrative — no verified procurement requirement" tone="amber" />
+                  <IntegrityChip label="Illustrative; no verified procurement requirement" tone="amber" />
                   <span className="text-[10px] uppercase tracking-wider text-zinc-400">
                     Qualification: {acct.qualification}
                   </span>
@@ -295,7 +295,7 @@ export default function Ch04() {
             <div className="mt-4 flex flex-wrap items-center gap-2 rounded-xl border border-zinc-200 bg-zinc-50 p-4">
               <ListChecks className="h-4 w-4 shrink-0 text-achala" />
               <p className="text-xs leading-relaxed text-zinc-600">
-                Dossier {acct.id} — {acct.name} · qualification status{" "}
+                Dossier {acct.id}, {acct.name} · qualification status{" "}
                 <span className="font-semibold text-zinc-900">{acct.qualification}</span> ·{" "}
                 {acct.currentStatus}
               </p>

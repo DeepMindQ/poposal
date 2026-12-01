@@ -62,32 +62,31 @@ export function AnimatedNumber({
   return <motion.span className={className}>{text}</motion.span>;
 }
 
-/* ---------------- chapter header ---------------- */
+/* ---------------- screen header ---------------- */
 
 export function ChapterHeader({
-  num,
+  num: _num,
   title,
   kicker,
   lead,
 }: {
-  num: string;
+  /** legacy prop, no longer rendered */
+  num?: string;
   title: string;
   kicker: string;
   lead?: string;
 }) {
   return (
-    <Item className="relative overflow-hidden border-b border-zinc-200 pb-8">
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(640px_220px_at_100%_0%,rgba(211,0,0,0.055),transparent_70%)]" />
-      <div className="pointer-events-none absolute -top-6 right-0 achala-ghost-numeral text-[7rem] md:text-[9rem]">
-        {num}
-      </div>
-      <span className="inline-flex items-center gap-2 rounded-full border border-achala/25 bg-[#fdf2f2] px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.26em] text-achala">
+    <Item className="relative overflow-hidden rounded-2xl border border-zinc-200 bg-white p-6 shadow-[0_18px_50px_-32px_rgba(0,0,0,0.4)] md:p-8">
+      <div className="pointer-events-none absolute inset-0 rounded-2xl bg-[radial-gradient(720px_260px_at_100%_0%,rgba(211,0,0,0.06),transparent_72%)]" />
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-[3px] bg-gradient-to-r from-achala via-achala-gold/70 to-transparent" />
+      <span className="inline-flex items-center gap-2 rounded-full border border-achala/25 bg-[#fdf2f2] px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.24em] text-achala">
         <span className="achala-pulse-dot h-1.5 w-1.5 rounded-full bg-achala" />
         {kicker}
       </span>
-      <h2 className="mt-4 max-w-3xl text-3xl font-semibold tracking-tight text-zinc-950 md:text-4xl">{title}</h2>
-      {lead ? <p className="mt-4 max-w-3xl text-base leading-relaxed text-zinc-600">{lead}</p> : null}
-      <div className="achala-rule-gradient mt-6 max-w-xl" />
+      <h2 className="mt-4 max-w-4xl text-3xl font-semibold tracking-tight text-zinc-950 md:text-[2.6rem] md:leading-[1.1]">{title}</h2>
+      {lead ? <p className="mt-4 max-w-4xl text-[15px] leading-relaxed text-zinc-600 md:text-base">{lead}</p> : null}
+      <div className="achala-rule-gradient mt-6 max-w-2xl" />
     </Item>
   );
 }
@@ -217,13 +216,13 @@ export function Section({
 }) {
   return (
     <Item className="mt-12">
-      <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
+      <div className="mb-5 flex flex-wrap items-end justify-between gap-3 border-b border-zinc-100 pb-3">
         <div className="min-w-0">
-          <h3 className="flex items-center gap-2.5 text-sm font-semibold uppercase tracking-[0.18em] text-zinc-900">
-            <span className="h-1.5 w-1.5 rotate-45 bg-achala" />
+          <h3 className="flex items-center gap-2.5 text-[15px] font-semibold tracking-tight text-zinc-900">
+            <span className="h-2 w-2 rotate-45 bg-gradient-to-br from-achala to-achala-deep shadow-[0_0_0_3px_rgba(211,0,0,0.08)]" />
             {title}
           </h3>
-          {caption ? <p className="mt-1.5 pl-4 text-xs text-zinc-500">{caption}</p> : null}
+          {caption ? <p className="mt-1.5 pl-[18px] text-xs text-zinc-500">{caption}</p> : null}
         </div>
         {right}
       </div>

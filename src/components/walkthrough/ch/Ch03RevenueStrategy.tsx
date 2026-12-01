@@ -34,7 +34,7 @@ const BAR_SHADES = ["bg-achala", "bg-achala/70", "bg-zinc-900", "bg-zinc-600", "
 const TOUCH_SCALE_MAX = 15000;
 const TOP_ROUTE_USD = Math.max(...ROUTES.map((r) => r.targetUsd));
 
-/** Source-value presentation for illustrative deal chips — USD survives only inside source-style chips. */
+/** Source-value presentation for illustrative deal chips: USD survives only inside source-style chips. */
 const usdK = (v: number) => `USD ${v / 1000}K`;
 
 function RouteCard({ route, index }: { route: Route; index: number }) {
@@ -110,14 +110,14 @@ export default function Ch03() {
     <Reveal className="space-y-2">
       <ChapterHeader
         num="03"
-        kicker="Chapter 03 · How the number is built"
-        title="Five acquisition routes, nine wins — a mix designed to be replaced by evidence as it emerges"
-        lead="The relationship and SI routes carry USD 300K of the target; the direct, procurement and inbound routes contribute the balance. Every deal size below is illustrative, not booked pipeline — the mix exists to sequence effort, and actual opportunities replace it as evidence emerges."
+        kicker="How the number is built"
+        title="Five acquisition routes, nine wins"
+        lead="The relationship and SI routes carry USD 300K of the target; the direct, procurement and inbound routes make up the rest. Every deal size below is illustrative, not booked pipeline. The mix exists to sequence effort, and actual opportunities replace it as evidence emerges."
       />
 
       <Section
         title="Five routes to USD 500,000"
-        caption="Route mix with illustrative deal sizes — reconciled to the monthly closure calendar"
+        caption="Route mix with illustrative deal sizes, reconciled to the monthly closure calendar"
         right={<IntegrityChip label={ROUTE_TOTAL.integrity} tone="neutral" />}
       >
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -128,7 +128,7 @@ export default function Ch03() {
 
         <ChartFrame
           className="mt-4"
-          title="Route composition — the objective by acquisition route"
+          title="The objective by acquisition route"
           caption="Hover any bar to read its share; the five routes reconcile exactly to the AED 1,836,250 objective"
           right={<SourceChip source={ROUTE_TOTAL.source} />}
           height={252}
@@ -150,7 +150,7 @@ export default function Ch03() {
         </Item>
       </Section>
 
-      <Section title="Nine wins" caption="The route mix in one bar — 2 + 2 + 2 + 2 + 1">
+      <Section title="Nine wins" caption="The route mix in one bar: 2 + 2 + 2 + 2 + 1">
         <Item className="rounded-xl border border-zinc-200 bg-white p-5">
           <div className="flex flex-wrap items-baseline justify-between gap-3">
             <p className="font-mono text-2xl font-semibold tracking-tight text-zinc-950">
@@ -164,7 +164,7 @@ export default function Ch03() {
                 key={r.name}
                 className={`${BAR_SHADES[i]} h-full`}
                 style={{ width: `${(r.targetUsd / ROUTE_TOTAL.targetUsd) * 100}%` }}
-                title={`${ROUTE_SHORT[i]} — ${r.wins} wins`}
+                title={`${ROUTE_SHORT[i]}: ${r.wins} wins`}
               />
             ))}
           </div>
@@ -181,12 +181,12 @@ export default function Ch03() {
 
       <Section
         title="Monthly closure calendar"
-        caption="January → June cumulative build to the target — select a month to inspect it"
+        caption="January to June cumulative build to the target. Select a month to inspect it."
       >
         <ChartFrame
           title="Cumulative build to the objective"
-          caption="Interactive — click any month to load its closure plan below"
-          right={<IntegrityChip label="Illustrative sequencing — not booked closures" tone="amber" />}
+          caption="Interactive: click any month to load its closure plan below"
+          right={<IntegrityChip label="Illustrative sequencing, not booked closures" tone="amber" />}
           height={248}
         >
           <ComposedChart
@@ -277,13 +277,13 @@ export default function Ch03() {
         <Item className="mt-4 rounded-xl border border-zinc-200 bg-zinc-50 p-4">
           <p className="text-xs leading-relaxed text-zinc-600">{CALENDAR_NOTE.text}</p>
           <div className="mt-2.5 flex flex-wrap items-center gap-2">
-            <IntegrityChip label="Placeholders — actual opportunities replace them as evidence emerges" tone="amber" />
+            <IntegrityChip label="Placeholders; actual opportunities replace them as evidence emerges" tone="amber" />
             <SourceChip source={CALENDAR_NOTE.source} />
           </div>
         </Item>
       </Section>
 
-      <Section title="Funnel economics" caption="Planning assumptions behind the target — qualified pipeline, coverage and conversion">
+      <Section title="Funnel economics" caption="Planning assumptions behind the target: qualified pipeline, coverage and conversion">
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <StatTile
             accent
@@ -301,7 +301,7 @@ export default function Ch03() {
           />
           <StatTile
             value={pct(FUNNEL.conversionPct)}
-            label="Assumed value-generation conversion"
+            label="Assumed conversion rate"
             sub="Applied to qualified opportunity to derive targeted contract value"
           />
           <StatTile
@@ -317,7 +317,7 @@ export default function Ch03() {
         </Item>
       </Section>
 
-      <Section title="GCC-wide awareness" caption="Demand-generation backdrop run in parallel to direct pursuit">
+      <Section title="GCC-wide awareness" caption="Demand generation running alongside direct pursuits">
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
           <Item className="rounded-xl border border-zinc-200 bg-white p-5 lg:col-span-2">
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-3">

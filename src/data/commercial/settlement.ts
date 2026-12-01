@@ -3,7 +3,7 @@ import { ASSURANCE, computeAssurance } from "./assurance";
 import { PROGRAMME_SCHEDULED_TOTAL } from "./cash";
 
 /**
- * M6 — Commission / refund reconciliation and settlement frameworks A, B, C.
+ * Commission / refund reconciliation and settlement frameworks A, B, C.
  *
  * Verified constants (Document A §10.5, §12.1): gross retainer 72,000; SDR
  * allocation 12,000 (excluded from personal earnings AND the refund base);
@@ -122,11 +122,11 @@ export function computeSettlement(input: SettlementInput): SettlementResult {
   const outstandingCommissionAed = r2(Math.max(0, commissionAccruedAed - commissionPaidAed));
 
   const notes: string[] = [
-    "Signed value, invoiced revenue, recognised revenue and collections are distinct — this statement never treats accrued commission as cash received.",
+    "Signed value, invoiced revenue, recognised revenue and collections are distinct; this statement never treats accrued commission as cash received.",
     "SDR compensation (AED 12,000 inside the gross retainer), operating advances and reimbursable business expenses are excluded from consultant personal earnings and from the refund base.",
   ];
   if (commissionPaidAed > commissionAccruedAed) {
-    notes.push("Commission paid exceeds the amount accrued on the stated signed value — reconcile the inputs; eligibility is capped at collections.");
+    notes.push("Commission paid exceeds the amount accrued on the stated signed value. Reconcile the inputs; eligibility is capped at collections.");
   }
 
   /* ---------- Option A — the submitted proposal ---------- */
@@ -163,9 +163,9 @@ export function computeSettlement(input: SettlementInput): SettlementResult {
     consultantCashReceivedAed: r2(eligiblePersonalFeesAed + commissionPaidAed - BConsultantPays),
     achalaNetExpenditureAed: r2(SETTLEMENT_BASE.scheduledFundingAed - refundAed + commissionPaidAed),
     guardNotes: [
-      `Offset applied: ${offset > 0 ? "yes" : "none available"} — only accrued-but-unpaid eligible commission can offset the refund liability (subject to mutual written agreement).`,
+      `Offset applied: ${offset > 0 ? "yes" : "none available"}. Only accrued-but-unpaid eligible commission can offset the refund liability (subject to mutual written agreement).`,
       "Paid commission is never clawed back; earned commission is never forfeited; the net settlement preserves both parties' entitlements.",
-      "One net payment settles both directions — no double counting, no duplicate deduction.",
+      "One net payment settles both directions: no double counting, no duplicate deduction.",
     ],
   };
 
@@ -185,10 +185,10 @@ export function computeSettlement(input: SettlementInput): SettlementResult {
     consultantCashReceivedAed: r2(months * ASSURANCE.personalFeePerMonth + commissionPaidAed - refundEquivalent),
     achalaNetExpenditureAed: r2(SETTLEMENT_BASE.scheduledFundingAed - refundEquivalent + commissionPaidAed),
     guardNotes: [
-      `Fee retention: AED ${retainedFees.toLocaleString("en-US")} of AED 60,000 — linear in achievement (R = ${(R * 100).toFixed(1)}%), floored at AED 18,000 so the at-risk amount never exceeds the same AED 42,000 cap as the submitted terms.`,
-      "Commission is deliberately untouched: 2.85% on absolute qualifying value, payable on collections — selling effort is never taxed by the fee-adjustment mechanic.",
-      "Alternative framework only — requires negotiation and mutual written approval. The submitted proposal (Option A) remains the default reference position until revised.",
-      "An optional negotiated corridor (floor / cap on total consultant value) can bound extremes for both parties — a discussion parameter, not an imposed formula.",
+      `Fee retention: AED ${retainedFees.toLocaleString("en-US")} of AED 60,000, linear in achievement (R = ${(R * 100).toFixed(1)}%), floored at AED 18,000 so the at-risk amount never exceeds the same AED 42,000 cap as the submitted terms.`,
+      "Commission is deliberately untouched: 2.85% on absolute qualifying value, payable on collections. Selling effort is never taxed by the fee-adjustment mechanic.",
+      "Alternative framework only; requires negotiation and mutual written approval. The submitted proposal (Option A) remains the default reference position until revised.",
+      "An optional negotiated corridor (floor / cap on total consultant value) can bound extremes for both parties: a discussion parameter, not an imposed formula.",
     ],
   };
 
@@ -231,44 +231,44 @@ export const OPTION_COMPARISON: Record<"A" | "B" | "C", {
   A: {
     achalaPosition: "Pays commission on collections; receives the voluntary refund if triggered. Simple, documented exposure on both sides.",
     consultantPosition: "Keeps fees minus a bounded refund (max AED 42,000); commission fully earned on qualifying value.",
-    commissionTreatment: "Independent — accrued at 2.85% on net qualifying value, paid within 30 days of corresponding collections, regardless of achievement.",
-    refundTreatment: "Independent — AED 42,000 × shortfall % (with §11.3 relief, shorter-term caps and Table 52 asset adjustments), settled by 30 July 2027.",
+    commissionTreatment: "Independent: accrued at 2.85% on net qualifying value, paid within 30 days of corresponding collections, regardless of achievement.",
+    refundTreatment: "Independent: AED 42,000 × shortfall % (with §11.3 relief, shorter-term caps and Table 52 asset adjustments), settled by 30 July 2027.",
     cashSettlement: "Two separate legs: commission out (per collections) and refund in (at settlement).",
     incentives: "Selling continues even at low achievement (commission protects effort); the refund bounds the fee downside for Achala.",
     accountability: "The 70% fee-at-risk refund is the accountability instrument; commission carries no achievement condition by design.",
-    advantages: "Exactly as submitted — zero renegotiation cost; both mechanisms already documented; predictable settlement date.",
-    disadvantages: "At low achievement Achala pays commission while recovering only a fraction via refund — two mechanisms interact opaquely at settlement.",
-    contractual: "The submitted proposal as it stands — the default reference position.",
+    advantages: "Exactly as submitted: zero renegotiation cost; both mechanisms already documented; predictable settlement date.",
+    disadvantages: "At low achievement Achala pays commission while recovering only a fraction via refund. The two mechanisms interact opaquely at settlement.",
+    contractual: "The submitted proposal as it stands; the default reference position.",
   },
   B: {
     achalaPosition: "One net settlement at close: refund liability reduced by unpaid eligible commission, or top-up paid if commission exceeds the refund.",
     consultantPosition: "Unpaid commission is applied against the refund; paid commission is untouched; earned value is never forfeited.",
-    commissionTreatment: "Accrues as in Option A; only the unpaid portion is offsettable — payment timing becomes a settlement variable.",
+    commissionTreatment: "Accrues as in Option A; only the unpaid portion is offsettable, so payment timing becomes a settlement variable.",
     refundTreatment: "Same calculation as Option A, then reduced by the agreed offset at settlement.",
     cashSettlement: "Single net payment in whichever direction the balance falls.",
-    incentives: "Similar to A on selling effort; adds timing discipline — both parties want collections closed before settlement.",
-    accountability: "Preserved — the refund obligation still lands, partly self-funded from the consultant's own unpaid commission.",
+    incentives: "Similar to A on selling effort; adds timing discipline: both parties want collections closed before settlement.",
+    accountability: "Preserved: the refund obligation still lands, partly self-funded from the consultant's own unpaid commission.",
     advantages: "Removes the awkward optics of paying commission while collecting a refund; one net figure for finance; no forfeiture.",
     disadvantages: "Requires mutual written agreement; needs clean records of commission paid vs accrued; Achala's cash recovery timing shifts.",
     contractual: "Supplemental written agreement to the submitted terms; the underlying formulae unchanged.",
   },
   C: {
-    achalaPosition: "Fee outflow scales with achievement — the programme's people cost self-adjusts to commercial outcome, capped by the same AED 42,000 at-risk bound.",
+    achalaPosition: "Fee outflow scales with achievement, so the programme's people cost self-adjusts to commercial outcome, capped by the same AED 42,000 at-risk bound.",
     consultantPosition: "Fees retained linearly with achievement (floored at AED 18,000); commission fully earned on absolute qualifying value; optional negotiated corridor bounds extremes.",
-    commissionTreatment: "Untouched from Option A — deliberately protected so selling effort is never taxed by the settlement mechanic.",
+    commissionTreatment: "Untouched from Option A, deliberately protected so selling effort is never taxed by the settlement mechanic.",
     refundTreatment: "Replaced by integrated fee retention: retained = 60,000 × R (floored at 18,000), which preserves the identical 70% / AED 42,000 at-risk discipline at every achievement level.",
     cashSettlement: "Retainer already paid monthly; the adjustment settles as one line at close.",
-    incentives: "Strongest alignment — every point of achievement directly moves the consultant's fee outcome while commission still rewards absolute value creation.",
+    incentives: "Strongest alignment: every point of achievement directly moves the consultant's fee outcome, while commission still rewards absolute value creation.",
     accountability: "Continuous and proportional rather than binary; the floor prevents punitive outcomes at very low achievement.",
     advantages: "One integrated instrument instead of two interacting ones; achievement-driven people cost; symmetric caps preserved.",
-    disadvantages: "Not the submitted deal — requires negotiation and written approval; needs agreed measurement of R and treatment of relief; corridor bounds must be negotiated.",
-    contractual: "Alternative framework for discussion only — presented to enable an informed decision, not to unilaterally vary the submitted proposal.",
+    disadvantages: "Not the submitted deal; requires negotiation and written approval; needs agreed measurement of R and treatment of relief; corridor bounds must be negotiated.",
+    contractual: "Alternative framework for discussion only, presented to enable an informed decision, not to unilaterally vary the submitted proposal.",
   },
 };
 
 export const SETTLEMENT_NOTES = {
-  default: "Option A — the submitted proposal — is the default reference position. Options B and C are management-discussion frameworks: nothing changes without mutual written agreement.",
-  doubleRecovery: "No option permits double recovery, duplicate deduction or automatic forfeiture of earned commission — enforced in the calculation logic, not just the copy.",
+  default: "Option A, the submitted proposal, is the default reference position. Options B and C are management-discussion frameworks: nothing changes without mutual written agreement.",
+  doubleRecovery: "No option permits double recovery, duplicate deduction or automatic forfeiture of earned commission. The calculation logic enforces these limits directly.",
   example: {
     label: "Worked example",
     achievedUsd: 200000,

@@ -228,7 +228,7 @@ function EvidenceTab({ account }: { account: AccountView }) {
       </div>
 
       <div>
-        <GroupLabel>Evidence register — classification & boundaries</GroupLabel>
+        <GroupLabel>Evidence register: classification & boundaries</GroupLabel>
         <div className="mt-3 space-y-3">
           {register.map((r) => (
             <div key={r.id} className="rounded-xl border border-zinc-200 bg-zinc-50 p-4">
@@ -255,7 +255,7 @@ function EvidenceTab({ account }: { account: AccountView }) {
         </div>
       </div>
 
-      <IntegrityChip label="Recorded sources — not independently reverified in latest revision" tone="amber" />
+      <IntegrityChip label="Recorded sources; not reverified in the latest revision" tone="amber" />
     </div>
   );
 }
@@ -293,7 +293,7 @@ function OpportunityCard({
 
       <div className="mt-4 border-t border-zinc-200 pt-4">
         <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-zinc-900">
-          Hour-based sizing — {oppId}
+          Hour-based sizing: {oppId}
         </p>
         <div className="achala-scroll mt-3 overflow-x-auto">
           <table className="w-full min-w-[560px] text-left text-sm">
@@ -383,7 +383,7 @@ function BuyingCentreTab({ account }: { account: AccountView }) {
     <div className="space-y-5">
       <div>
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <GroupLabel>Stakeholders — buying centre map</GroupLabel>
+          <GroupLabel>Buying centre map</GroupLabel>
           <IntegrityChip label="All roles require reconfirmation before engagement" tone="amber" />
         </div>
         <div className="mt-3 overflow-hidden rounded-xl border border-zinc-200 bg-white">
@@ -507,7 +507,7 @@ function SizingTab({ account }: { account: AccountView }) {
     <div className="space-y-6">
       <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
         <GTile
-          label="Account total — both hypotheses"
+          label="Account total, both hypotheses"
           value={aedRange(account.totalLowAed, account.totalHighAed)}
           sub={`source USD ${aedNum(account.totalLowUsd)}–${aedNum(account.totalHighUsd)}`}
         >
@@ -516,14 +516,14 @@ function SizingTab({ account }: { account: AccountView }) {
         <GTile
           label="Entry-fee credit"
           value={entryEqual ? aed(account.entryCreditLow) : aedRange(account.entryCreditLow, account.entryCreditHigh)}
-          sub="Default planning input — no entry fee assumed until a partner or entry engagement is agreed"
+          sub="Default planning input: no entry fee assumed until a partner or entry engagement is agreed"
         >
           <IntegrityChip label="Editable planning input" tone="neutral" />
         </GTile>
         <GTile
           label="Net non-overlapping potential"
           value={aedRange(account.netLowAed, account.netHighAed)}
-          sub="Account total less entry-fee credit — planning arithmetic only"
+          sub="Account total less entry-fee credit. Planning arithmetic only"
         >
           <IntegrityChip label="Planning range, not forecast" tone="amber" />
         </GTile>
@@ -543,7 +543,7 @@ function SizingTab({ account }: { account: AccountView }) {
       </div>
 
       <div>
-        <GroupLabel>Regional reference-led acquisition</GroupLabel>
+        <GroupLabel>Regional reference deals</GroupLabel>
         <div className="mt-3 grid grid-cols-1 gap-4 md:grid-cols-2">
           {account.peers.map((p, i) => (
             <div key={`${p.name}-${i}`} className="rounded-xl border border-zinc-200 bg-white p-5">
@@ -586,7 +586,7 @@ function SizingTab({ account }: { account: AccountView }) {
           <div className="flex flex-wrap items-center gap-2">
             <p className="text-xs leading-relaxed text-zinc-600">
               Weighted priority:{" "}
-              <span className="font-semibold text-zinc-900">Not assessed — completed after validation</span>
+              <span className="font-semibold text-zinc-900">Not assessed; completed after validation</span>
             </p>
             <IntegrityChip label="Not assessed" tone="amber" />
           </div>
@@ -609,13 +609,13 @@ function SizingTab({ account }: { account: AccountView }) {
 /* ---------------- dossier tabs ---------------- */
 
 const TAB_ITEMS: { value: string; label: string }[] = [
-  { value: "thesis", label: "A · Thesis" },
-  { value: "priorities", label: "B · Priorities" },
-  { value: "evidence", label: "C · Evidence" },
-  { value: "opportunities", label: "D · Opportunities" },
-  { value: "buying", label: "E · Buying centre" },
-  { value: "play", label: "F · Sales play" },
-  { value: "sizing", label: "G · Sizing & replication" },
+  { value: "thesis", label: "Thesis" },
+  { value: "priorities", label: "Priorities" },
+  { value: "evidence", label: "Evidence" },
+  { value: "opportunities", label: "Opportunities" },
+  { value: "buying", label: "Buying centre" },
+  { value: "play", label: "Sales play" },
+  { value: "sizing", label: "Sizing & replication" },
 ];
 
 export function DossierTabs({ account }: { account: AccountView }) {

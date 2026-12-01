@@ -75,8 +75,8 @@ export default function Ch06OwnershipJourney() {
   return (
     <>
       <Section
-        title="Commercial ownership — the full 22-stage model"
-        caption="One owner from segmentation to account expansion — click any stage to inspect what the consultant owns, its methodology anchor and its artifact"
+        title="The 22-stage ownership journey"
+        caption="One owner from segmentation to account expansion. Click any stage for what the consultant owns, its methodology anchor and the artifact produced"
         right={<IntegrityChip label="Anchored to Doc C methodology gates" tone="neutral" />}
       >
         {/* stat row + phase filters */}
@@ -116,7 +116,7 @@ export default function Ch06OwnershipJourney() {
           </div>
         </div>
 
-        {/* the journey rail — horizontal on desktop, vertical on mobile, grouped by phase */}
+        {/* the journey rail: horizontal on desktop, vertical on mobile, grouped by phase */}
         <div className="achala-scroll flex flex-col gap-5 md:flex-row md:items-stretch md:gap-6 md:overflow-x-auto md:pb-2">
           {groups.map((g, gi) => (
             <div
@@ -139,7 +139,7 @@ export default function Ch06OwnershipJourney() {
           ))}
         </div>
         <p className="mt-2 hidden font-mono text-[10px] text-zinc-400 md:block">
-          Scroll the rail horizontally — the journey runs stage 01 → {pad(OWNERSHIP_STAGES.length)}.
+          Scroll the rail horizontally. The journey runs stage 01 → {pad(OWNERSHIP_STAGES.length)}.
         </p>
 
         {/* detail panel for the selected stage */}
@@ -155,7 +155,7 @@ export default function Ch06OwnershipJourney() {
               <div className="flex flex-wrap items-start justify-between gap-x-6 gap-y-2 border-b border-zinc-100 pb-4">
                 <div className="min-w-0">
                   <p className="font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-achala">
-                    Stage {pad(selected.id)} · Phase {pad(PHASES.indexOf(selected.phase) + 1)} — {selected.phase}
+                    Stage {pad(selected.id)} · Phase {pad(PHASES.indexOf(selected.phase) + 1)}: {selected.phase}
                   </p>
                   <h4 className="mt-1.5 text-lg font-semibold tracking-tight text-zinc-950">{selected.stage}</h4>
                 </div>
@@ -200,7 +200,7 @@ export default function Ch06OwnershipJourney() {
             </div>
           </div>
           <div className="mt-4 flex flex-wrap items-center gap-2 border-t border-zinc-100 pt-4">
-            <IntegrityChip label="Comprehensive commercial ownership — 22 stages, not lead generation" tone="neutral" />
+            <IntegrityChip label="Full commercial ownership: 22 stages, not lead generation" tone="neutral" />
             <SourceChip source={OWNERSHIP_NOTES.source} />
           </div>
         </Item>

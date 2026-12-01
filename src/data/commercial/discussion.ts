@@ -1,5 +1,5 @@
 /**
- * Chapter 08 — Management Discussion
+ * Management Discussion
  * Structured framework for the CEO/CGO conversation + export reference figures.
  */
 export const DECISIONS_TO_CONFIRM: { title: string; detail: string }[] = [
@@ -17,7 +17,7 @@ export const DECISIONS_TO_CONFIRM: { title: string; detail: string }[] = [
   },
   {
     title: "Confirm the ten-account pursuit portfolio and priorities",
-    detail: "USD 459,300–848,800 (AED 1.69M–3.12M) of planning hypotheses across ten dossiers — qualification, not pipeline. Confirm which accounts lead the first 90 days.",
+    detail: "USD 459,300–848,800 (AED 1.69M–3.12M) of planning hypotheses across ten dossiers. Qualification, not pipeline. Confirm which accounts lead the first 90 days.",
   },
 ];
 

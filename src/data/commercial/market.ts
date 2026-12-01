@@ -1,7 +1,7 @@
 import type { SourceRef } from "./fx";
 
 /**
- * Chapter 02 — Target Market & Achala ICP
+ * Target Market & Achala ICP
  * Source: Document A §3 (Market segmentation and account intelligence)
  * The real market scenario: an 813-company UAE universe in 8 industry groups
  * and 3 engagement tiers. No invented statistics; qualitative context only.
@@ -10,7 +10,7 @@ export const UNIVERSE = {
   total: 813,
   tiers: { t1: 50, t2: 213, t3: 550 },
   basis:
-    "The 813-company universe is organised by fit with Achala's delivery capabilities, identifiable technology demand and plausible access. Allocations are proposed quotas, not an already verified directory.",
+    "The 813-company universe is grouped by fit with Achala's delivery capabilities, identifiable technology demand and plausible access. Tier allocations are proposed quotas, not a verified directory.",
   source: { doc: "A", location: "§3.1 Table 7" } as SourceRef,
   industries: [
     { name: "BFSI / insurance", t1: 10, t2: 32, t3: 70, total: 112 },
@@ -44,7 +44,7 @@ export const UNIVERSE = {
   partners: {
     prospective: 75,
     strategicPlans: 50,
-    note: "Strategic account plans are maintained for 50 priority enterprises; 75 prospective delivery partners are under progressive verification.",
+    note: "We hold strategic account plans for 50 priority enterprises. 75 prospective delivery partners are in progressive verification.",
     source: { doc: "A", location: "Executive summary" } as SourceRef,
   },
   promotion: {
@@ -59,17 +59,17 @@ export const UNIVERSE = {
       "No credible funding path",
       "Procurement timing beyond the mandate",
     ],
-    rule: "Reclassification prevents attractive company names from consuming disproportionate sales effort.",
+    rule: "Reclassification keeps an attractive company name from consuming sales effort it has not earned.",
     source: { doc: "A", location: "§3.4" } as SourceRef,
   },
   context: {
     label: "Qualitative market context",
-    integrity: "Directional context only — no invented statistics. Source: Document A market structure.",
+    integrity: "Directional context only; no invented statistics. Source: Document A market structure.",
     points: [
-      "The UAE's diversification agenda continues to drive enterprise investment in digital platforms, automation and data-driven operations across BFSI, logistics, energy, healthcare and real estate.",
-      "Programmes such as digital-government services, cashless-economy initiatives and GCC-wide trade integration keep demand for integration, assurance and analytics work packages active.",
-      "Enterprises in the 813-company universe typically run multi-vendor estates; bounded, evidence-led entry scopes fit their procurement reality better than broad platform replacements.",
-      "Achala's published delivery evidence (automotive engineering, finance interfaces, OCR workflows, BI dashboards) maps naturally onto the eight industry groups targeted here.",
+      "The UAE's diversification agenda keeps enterprise investment flowing into digital platforms, automation and data-driven operations across BFSI, logistics, energy, healthcare and real estate.",
+      "Digital-government services, cashless-economy initiatives and GCC trade integration sustain demand for integration, assurance and analytics work packages.",
+      "Most of the 813 companies run multi-vendor estates, so bounded, evidence-led entry scopes fit their procurement reality better than broad platform replacements.",
+      "Achala's published delivery evidence (automotive engineering, finance interfaces, OCR workflows, BI dashboards) maps onto all eight industry groups targeted here.",
     ],
   },
 } as const;

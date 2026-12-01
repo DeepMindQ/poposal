@@ -137,11 +137,11 @@ export async function exportMeetingSummaryPdf(): Promise<PdfBuildResult> {
     columnStyles: { 2: { cellWidth: 120, textColor: GREY } },
   });
 
-  // Book II — financial simulator reference (ICP, timing, settlement)
+  // Financial simulator reference (ICP, timing, settlement)
   if (lastY(doc) > H - 320) doc.addPage();
   autoTable(doc, {
     startY: Math.max(lastY(doc) + 28, 90),
-    head: [["Book II — financial simulator reference", "Value", "Source"]],
+    head: [["Financial simulator reference", "Value", "Source"]],
     body: BOOK2_REFERENCE_FIGURES.map((f) => [f.label, f.value, f.source]),
     margin: { left: M, right: M },
     styles: { font: "helvetica", fontSize: 9, textColor: INK, cellPadding: 5, lineWidth: 0.5, lineColor: LINE },
@@ -199,7 +199,7 @@ export async function exportMeetingSummaryMarkdown(): Promise<string> {
   lines.push("|---|---|---|");
   EXPORT_REFERENCE_FIGURES.forEach((f) => lines.push(`| ${f.label} | ${f.value} | ${f.source} |`));
   lines.push("");
-  lines.push("## Book II — financial simulator reference");
+  lines.push("## Financial simulator reference");
   lines.push("");
   lines.push("| Reference | Value | Source |");
   lines.push("|---|---|---|");

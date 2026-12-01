@@ -1,41 +1,42 @@
 "use client";
 
 /**
- * Book II shared chrome — module header, milestone chips, and the timing-controls
- * panel shared by F1/F2/F5. One modeled assumption set, three views on it.
+ * Simulator shared chrome: header, milestone chips, and the timing-controls
+ * panel shared by the funding, timing and scenario views.
  */
 
 import type { ReactNode } from "react";
-import { Info, RefreshCcw, SlidersHorizontal } from "lucide-react";
+import { RefreshCcw, SlidersHorizontal } from "lucide-react";
 import { Slider } from "@/components/ui/slider";
 import { Item, SourceChip, IntegrityChip, AnimatedNumber } from "../primitives";
-import { CASH_CONFIG_RANGES, LEDGER_NOTES, CASH_DEFAULTS, type CashConfig } from "@/data/commercial";
+import { CASH_CONFIG_RANGES, LEDGER_NOTES, type CashConfig } from "@/data/commercial";
 import { useCashStore } from "@/lib/cash-store";
 import { aedShort, aed, pct } from "@/lib/format";
 
-/* ---------------- module header ---------------- */
+/* ---------------- simulator header ---------------- */
 
 export function ModuleHeader({
-  num,
+  num: _num,
   kicker,
   title,
   lead,
 }: {
-  num: string;
+  /** legacy prop, no longer rendered */
+  num?: string;
   kicker: string;
   title: string;
   lead?: string;
 }) {
   return (
-    <Item className="achala-ink-hero relative overflow-hidden rounded-2xl p-7 text-white md:p-10">
-      <div className="pointer-events-none absolute -right-6 -top-10 achala-ghost-numeral-dark text-[8rem] md:text-[10rem]">{num}</div>
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-[2px] bg-gradient-to-r from-achala via-achala-gold/80 to-transparent" />
+    <Item className="achala-ink-hero relative overflow-hidden rounded-2xl p-7 text-white shadow-[0_28px_70px_-30px_rgba(0,0,0,0.7)] md:p-10">
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-[3px] bg-gradient-to-r from-achala via-achala-gold/80 to-transparent" />
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" />
       <p className="flex items-center gap-2.5 text-[10px] font-semibold uppercase tracking-[0.3em] text-achala-gold-soft">
         <span className="achala-pulse-dot h-1.5 w-1.5 rounded-full bg-achala" />
         {kicker}
       </p>
-      <h2 className="mt-4 max-w-3xl text-3xl font-semibold tracking-tight text-white md:text-4xl">{title}</h2>
-      {lead ? <p className="mt-4 max-w-3xl text-sm leading-relaxed text-zinc-400 md:text-base">{lead}</p> : null}
+      <h2 className="mt-4 max-w-4xl text-3xl font-semibold tracking-tight text-white md:text-[2.6rem] md:leading-[1.1]">{title}</h2>
+      {lead ? <p className="mt-4 max-w-4xl text-sm leading-relaxed text-zinc-400 md:text-base">{lead}</p> : null}
     </Item>
   );
 }
@@ -90,7 +91,7 @@ export function TimingControls({ compact = false }: { compact?: boolean }) {
           </span>
           <div>
             <p className="text-xs font-semibold text-zinc-950">Modeled timing assumptions</p>
-            <p className="mt-0.5 text-[10px] text-zinc-400">Illustrative discussion set — none of these is established in the reference documents; challenge any of them</p>
+            <p className="mt-0.5 text-[10px] text-zinc-400">Illustrative discussion set. None of it is fixed in the reference documents, so challenge any of it.</p>
           </div>
         </div>
         <button onClick={cfg.reset} className="flex shrink-0 items-center gap-1.5 rounded-full border border-zinc-200 bg-white px-3 py-1 text-[10px] text-zinc-500 transition-colors hover:border-achala hover:text-achala">
@@ -121,15 +122,9 @@ export function TimingControls({ compact = false }: { compact?: boolean }) {
         })}
       </div>
       {!compact ? (
-        <div className="space-y-2 border-t border-zinc-100 bg-zinc-50 p-4">
-          <p className="flex items-start gap-2 text-[11px] leading-relaxed text-zinc-600">
-            <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-achala" />
-            {LEDGER_NOTES.waterfall}
-          </p>
-          <div className="flex flex-wrap gap-2 pt-1">
-            <IntegrityChip label="Modeled assumptions — not Doc A/B/C figures" tone="amber" />
-            <SourceChip source={LEDGER_NOTES.source} />
-          </div>
+        <div className="flex flex-wrap items-center gap-2 border-t border-zinc-100 bg-zinc-50 px-5 py-3">
+          <IntegrityChip label="Modeled assumptions, not Doc A/B/C figures" tone="amber" />
+          <SourceChip source={LEDGER_NOTES.source} />
         </div>
       ) : null}
     </Item>
@@ -143,14 +138,6 @@ export function BigAed({ value, accent = false }: { value: number; accent?: bool
     <span className={`font-mono text-lg font-semibold ${accent ? "text-achala" : "text-zinc-950"}`}>
       <AnimatedNumber value={value} format={(v) => aedShort(v)} />
     </span>
-  );
-}
-
-export function ControlsFootnote() {
-  return (
-    <p className="text-[10px] leading-relaxed text-zinc-400">
-      Defaults are the approved discussion set: {CASH_DEFAULTS.advancePct}% advance, net {CASH_DEFAULTS.paymentTermsDays}, {CASH_DEFAULTS.collectionDelayDays}-day delay, {CASH_DEFAULTS.marginPct}% margin, {CASH_DEFAULTS.mobilisationMonths}-month mobilisation, {CASH_DEFAULTS.deliveryMonths}-month delivery, {CASH_DEFAULTS.reinvestEligibilityPct}% reinvestment eligibility.
-    </p>
   );
 }
 

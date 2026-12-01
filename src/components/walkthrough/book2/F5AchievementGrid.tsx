@@ -1,11 +1,11 @@
 "use client";
 
 /**
- * Book II · F5 — CEO-level achievement scenario grid.
+ * Scenarios screen: CEO-level achievement scenario grid.
  * Nine levels (0 → 125%), each running the full ledger + settlement stack:
  * value, collections, contribution, reinvestment, fresh capital, commission,
  * refund, settlement, earnings, expenditure and all four milestones.
- * Underperformance is a first-class row — that is the point.
+ * Underperformance is a first-class row, and that is the point.
  */
 
 import { useMemo, useState } from "react";
@@ -39,13 +39,13 @@ export default function F5AchievementGrid() {
     <Reveal className="space-y-2">
       <ModuleHeader
         num="F5"
-        kicker="Book II · Financial simulator — module 05"
-        title="Achievement scenario grid — no business to overachievement"
-        lead="The objective is not only to demonstrate what happens when the target is met. Every level below plan is displayed with the same rigour: collections, contribution, reinvestment, fresh capital, commission against refund, settlement, both parties' positions, and the four break-even milestones. Click any row to expand the full picture."
+        kicker="Outcome scenarios"
+        title="Achievement scenario grid, from no business to overachievement"
+        lead="Every level, no business through overachievement, runs through the same ledger and settlement engine: collections, contribution, reinvestment, fresh capital, commission against refund, settlement, both parties' positions and the four break-even milestones. Underperformance is a row like any other, and it gets the same treatment. Click any row to expand the full picture."
       />
 
       <Section
-        title="The grid — nine levels, one engine"
+        title="The grid: nine levels, one engine"
         caption="Every row runs the single-account ledger at that signing level under the current timing assumptions"
         right={<IntegrityChip label={ACHIEVEMENT_NOTES.equity} tone="neutral" />}
       >
@@ -100,7 +100,7 @@ export default function F5AchievementGrid() {
       </Section>
 
       <Section
-        title={`Expanded picture — ${row.level === 0 ? "no business" : `${row.level}% achievement`}`}
+        title={`Expanded picture: ${row.level === 0 ? "no business" : `${row.level}% achievement`}`}
         caption="The full financial statement for the selected level"
         right={<IntegrityChip label="Same engine, same assumptions, one variable" tone="neutral" />}
       >
@@ -136,7 +136,7 @@ export default function F5AchievementGrid() {
 
             <Item className="mt-4 overflow-hidden rounded-xl border border-zinc-200 bg-white">
               <div className="border-b border-zinc-100 px-5 py-3">
-                <p className="text-xs font-semibold text-zinc-950">Settlement and positions — Option A (the submitted terms)</p>
+                <p className="text-xs font-semibold text-zinc-950">Settlement and positions: Option A (the submitted terms)</p>
               </div>
               <div className="grid grid-cols-1 divide-y divide-zinc-100 md:grid-cols-3 md:divide-y-0 md:divide-x">
                 <div className="p-5">
@@ -153,7 +153,7 @@ export default function F5AchievementGrid() {
                     <p className="flex justify-between text-zinc-600"><span className="text-zinc-400">net earnings</span><span className="font-semibold text-zinc-900">{aedNum(Math.round(row.consultantEarningsAed))}</span></p>
                     <p className="flex justify-between text-zinc-600"><span className="text-zinc-400">cash received</span><span className="font-semibold text-zinc-900">{aedNum(Math.round(row.consultantCashReceivedAed))}</span></p>
                   </div>
-                  <p className="mt-2 text-[10px] leading-relaxed text-zinc-400">Cash received = fees paid + commission paid − refund — accrual is never presented as cash.</p>
+                  <p className="mt-2 text-[10px] leading-relaxed text-zinc-400">Cash received = fees paid + commission paid − refund; accrual is never presented as cash.</p>
                 </div>
                 <div className="p-5">
                   <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-400">Achala</p>
@@ -161,7 +161,7 @@ export default function F5AchievementGrid() {
                     <p className="flex justify-between text-zinc-600"><span className="text-zinc-400">net programme expenditure</span><span className="font-semibold text-zinc-900">{aedNum(Math.round(row.achalaNetExpenditureAed))}</span></p>
                     <p className="flex justify-between text-zinc-600"><span className="text-zinc-400">operations net cash</span><span className="font-semibold text-zinc-900">{aedNum(Math.round(row.netOperatingCashAed))}</span></p>
                   </div>
-                  <p className="mt-2 text-[10px] leading-relaxed text-zinc-400">Mandate economics (funding − refund + commission); delivery economics sit with the ledger modules.</p>
+                  <p className="mt-2 text-[10px] leading-relaxed text-zinc-400">Mandate economics (funding − refund + commission); delivery economics sit with the ledger screens.</p>
                 </div>
               </div>
               <div className="flex flex-wrap items-center gap-2 border-t border-zinc-100 bg-zinc-50 px-5 py-3">
@@ -178,7 +178,7 @@ export default function F5AchievementGrid() {
       <Section title="Fresh capital and refund across the grid" caption="How the exposure and the settlement move together as achievement steps from zero upward">
         <ChartFrame
           title="Fresh capital vs customer-funded reinvestment vs conditional refund"
-          caption="Stacked against each level of achievement — the refund fades as the fresh-capital requirement grows with scale"
+          caption="Stacked against each level of achievement; the refund fades as the fresh-capital requirement grows"
           height={260}
         >
           <BarChart data={barData} margin={{ left: 6, right: 12, top: 8, bottom: 2 }}>
@@ -194,7 +194,7 @@ export default function F5AchievementGrid() {
         </ChartFrame>
       </Section>
 
-      <Section title="Modeled timing assumptions" caption="The shared assumption set — every row of the grid re-runs on change">
+      <Section title="Modeled timing assumptions" caption="The shared assumption set: every row of the grid re-runs on change">
         <TimingControls />
       </Section>
     </Reveal>

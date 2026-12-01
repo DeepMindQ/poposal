@@ -1,7 +1,7 @@
 import type { SourceRef } from "./fx";
 
 /**
- * Chapter 01 — Executive Overview
+ * Executive Overview
  * Source: Document A (UAE GTM, Sales & Revenue Generation Proposal)
  */
 export const OBJECTIVE = {
@@ -18,7 +18,7 @@ export const OBJECTIVE = {
   },
   dates: [
     { date: "05 Dec 2026", label: "Agreement signing & mandate approval", phase: "Mobilisation" },
-    { date: "14 Dec 2026", label: "Outreach begins — UAE appointments + GCC awareness launch", phase: "Activation" },
+    { date: "14 Dec 2026", label: "Outreach begins: UAE appointments + GCC awareness launch", phase: "Activation" },
     { date: "30 Dec 2026", label: "One-way Hyderabad–Dubai travel; January advance funded before departure", phase: "Deployment" },
     { date: "04 Jan 2027", label: "Physical execution begins in UAE", phase: "Field execution" },
     { date: "02 Jul 2027", label: "Engagement close-out and expense reconciliation", phase: "Close" },

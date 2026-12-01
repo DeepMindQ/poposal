@@ -36,9 +36,9 @@ export default function Ch08() {
     <Reveal className="space-y-2">
       <ChapterHeader
         num="08"
-        kicker="Chapter 08 · The conversation"
-        title="Structured management discussion — decisions, unresolved matters, owners and next steps"
-        lead="This chapter closes both books. Book I set the commercial strategy; Book II set the financial simulator — ICP gates, reinvestment policy, settlement approach and timing assumptions. Capture what is agreed as it happens; the meeting summary exports in one click."
+        kicker="The discussion"
+        title="Structured management discussion: decisions, unresolved matters, owners and next steps"
+        lead="Strategy and financials are settled on paper; now they need to be settled in the room. Capture what is agreed as it happens, and the meeting summary exports in one click."
       />
 
       <DecisionFramework />
@@ -55,7 +55,7 @@ export default function Ch08() {
 function DecisionFramework() {
   const add = useDiscussion((s) => s.add);
   return (
-    <Section title="Decisions sought today" caption="Record each decision as it is agreed — one click adds it to the meeting summary">
+    <Section title="Commercial decisions sought today" caption="Record each decision as it is agreed; one click adds it to the meeting summary">
       <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
         {DECISIONS_TO_CONFIRM.map((d) => (
           <Item key={d.title} whileHover={{ y: -3 }} className="flex flex-col rounded-xl border border-zinc-200 bg-white p-5 transition-shadow hover:shadow-lg">
@@ -83,12 +83,12 @@ function DecisionFramework() {
   );
 }
 
-/* ---------------- Book II decisions to confirm ---------------- */
+/* ---------------- simulator decisions to confirm ---------------- */
 
 function Book2DecisionFramework() {
   const add = useDiscussion((s) => s.add);
   return (
-    <Section title="Book II decisions sought today" caption="From the financial simulator — record each as agreed when the room lands on it">
+    <Section title="Decisions sought today" caption="From the simulator: record each as agreed when the room lands on it">
       <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
         {BOOK2_DECISIONS.map((d) => (
           <Item key={d.title} whileHover={{ y: -3 }} className="flex flex-col rounded-xl border border-achala/25 bg-[#fdf5f5] p-5 transition-shadow hover:shadow-lg">
@@ -143,8 +143,8 @@ function DiscussionCapture() {
   return (
     <Section
       title="Live discussion capture"
-      caption="Stored locally in this browser (localStorage) — nothing leaves the room"
-      right={<IntegrityChip label="Private & local — export to share" tone="neutral" />}
+      caption="Stored locally in this browser (localStorage); nothing leaves the room"
+      right={<IntegrityChip label="Private & local, export to share" tone="neutral" />}
     >
       <Item className="mb-4 grid grid-cols-1 gap-3 rounded-xl border border-zinc-200 bg-white p-4 sm:grid-cols-2">
         <div>
@@ -229,7 +229,7 @@ function ExportPanel() {
       const { fileName } = await exportMeetingSummaryPdf();
       toast.success("PDF downloaded", { description: fileName });
     } catch {
-      toast.error("PDF export failed — please retry");
+      toast.error("PDF export failed; please retry");
     } finally {
       setBusy(null);
     }
@@ -242,21 +242,21 @@ function ExportPanel() {
       const fileName = downloadMarkdown(md);
       toast.success("Markdown downloaded", { description: fileName });
     } catch {
-      toast.error("Markdown export failed — please retry");
+      toast.error("Markdown export failed; please retry");
     } finally {
       setBusy(null);
     }
   };
 
   return (
-    <Section title="Meeting summary export" caption="One click — professionally formatted, generated entirely in this browser">
+    <Section title="Meeting summary export" caption="One click: professionally formatted, generated entirely in this browser">
       <Item className="overflow-hidden rounded-xl border border-zinc-950 bg-zinc-950">
         <div className="flex flex-col gap-6 p-6 md:flex-row md:items-center md:justify-between">
           <div>
             <p className="text-sm font-semibold text-white">Management Discussion Summary</p>
             <p className="mt-1.5 max-w-xl text-xs leading-relaxed text-zinc-400">
               Includes discussion points, decisions recorded, unresolved matters, action owners, agreed next steps and the
-              AED-verified commercial reference figures. PDF is built with the embedded jsPDF library — no server, no internet.
+              AED-verified commercial reference figures. The PDF is built with the embedded jsPDF library; no server, no internet.
             </p>
             <p className="mt-3 flex items-center gap-2 font-mono text-[11px] text-zinc-500">
               <HardDriveDownload className="h-3.5 w-3.5" /> {entries.length} {entries.length === 1 ? "entry" : "entries"} captured · autosaved locally
@@ -282,7 +282,7 @@ function ExportPanel() {
 
 function ReferenceFigures() {
   return (
-    <Section title="AED-verified commercial reference" caption="Every figure the discussion relied on — carried into the export">
+    <Section title="AED-verified commercial reference" caption="Every figure the discussion relied on, carried into the export">
       <Item className="overflow-hidden rounded-xl border border-zinc-200 bg-white">
         <div className="achala-scroll overflow-x-auto">
           <table className="w-full min-w-[720px] text-sm">
@@ -351,7 +351,7 @@ function ReferenceFigures() {
           Agreed next steps to confirm: {NEXT_STEPS.map((n) => n.step.split(":")[0]).join(" · ")}.
         </p>
         <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
-          <SourceChip source={{ doc: "Brief", location: "Deliverables · Chapters 01–08" }} />
+          <SourceChip source={{ doc: "Brief", location: "Deliverables · full proposal" }} />
           <button onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })} className="flex items-center gap-1.5 rounded-full border border-zinc-200 px-3 py-1 text-[11px] text-zinc-500 hover:border-achala hover:text-achala">
             <ArrowUp className="h-3 w-3" /> Back to top
           </button>

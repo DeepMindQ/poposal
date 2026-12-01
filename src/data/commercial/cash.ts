@@ -3,7 +3,7 @@ import { FUNDING_TOTAL } from "./investment";
 import { ASSURANCE } from "./assurance";
 
 /**
- * M3–M5 — Programme cash ledger, reinvestment and timing scenarios.
+ * Programme cash ledger, reinvestment and timing scenarios.
  *
  * Single-flow money principle: ONE physical account. Every dirham of customer
  * collection passes the same ordered waterfall — delivery expenditure →
@@ -66,7 +66,7 @@ export const DEFAULT_DEALS: DealSpec[] = [
   { id: "jun-direct", name: "Jun direct win", route: "Direct strategic", month: 6, grossUsd: 25000, partner: false },
 ];
 export const DEFAULT_DEALS_NOTE =
-  "The verified nine-win route mix and monthly closure calendar (Doc A §4.1 Table 11, §9.2 Table 37). Route deal values are the Achala net qualifying targets — the objective basis this application applies consistently (Table 4): partner-route gross customer contracts gross up at the modeled 20% partner share (Apr USD 125K gross → 100K net; Jun USD 62.5K gross → 50K net), so the documented mix delivers exactly the USD 500,000 net objective. Signing shape is verified; every collection-timing parameter below it is modeled.";
+  "Verified nine-win route mix and monthly closure calendar (Doc A §4.1 Table 11, §9.2 Table 37). Deal values are Achala net qualifying targets, the objective basis this application applies consistently (Table 4): partner-route gross contracts gross up at the modeled 20% partner share, so Apr USD 125K gross is 100K net and Jun USD 62.5K gross is 50K net. The documented mix therefore delivers exactly the USD 500,000 net objective. Signing shape is verified; every collection-timing parameter below it is modeled.";
 
 /* ---------------- modeled configuration ---------------- */
 
@@ -104,7 +104,7 @@ export const CASH_DEFAULTS: CashConfig = {
 };
 
 export const CASH_CONFIG_NOTE =
-  "All of these are explicitly labeled illustrative assumptions — the reference documents establish no customer payment terms, delivery margins or advance percentages. Defaults are the approved discussion set; challenge any of them on screen.";
+  "All of these are illustrative assumptions, clearly labeled. The reference documents set no customer payment terms, delivery margins or advance percentages. Defaults are the approved discussion set; challenge any of them on screen.";
 
 export const CASH_CONFIG_RANGES = {
   advancePct: [0, 50] as const,
@@ -423,12 +423,12 @@ export function computeLedger(deals: DealSpec[], config: CashConfig): LedgerResu
       remainingFinancialCommitmentsAed,
       windowMeasures,
       recoveryNote:
-        "Recovery is a derived measure: min(cumulative programme investment, cumulative net operating cash) — never a simultaneous cash draw alongside reinvestment; the single-account waterfall guarantees the separation. Milestones dated after Jun 27 recover through the collections tail, after consulting has ended.",
+        "Recovery is a derived measure: min(cumulative programme investment, cumulative net operating cash). It is never a simultaneous cash draw alongside reinvestment; the single-account waterfall guarantees the separation. Milestones dated after Jun 27 recover through the collections tail, after consulting has ended.",
     },
   };
 }
 
-/* ---------------- M5 — timing scenarios ---------------- */
+/* ---------------- timing scenarios ---------------- */
 
 export interface ScenarioSpec {
   id: string;
@@ -445,48 +445,48 @@ export const SCENARIOS: ScenarioSpec[] = [
   {
     id: "plan",
     name: "Plan as scheduled",
-    description: "The verified closure calendar with the approved default timing assumptions — the reference case.",
+    description: "The verified closure calendar with the approved default timing assumptions. This is the reference case.",
   },
   {
     id: "collections-delayed",
     name: "Signed on schedule, collections delayed",
-    description: "Customers pay to contract but 45 days beyond terms — an extra 75-day total collection lag on every invoice.",
+    description: "Customers pay to contract but 45 days beyond terms: an extra 75-day total collection lag on every invoice.",
     config: { collectionDelayDays: 75 },
   },
   {
     id: "signing-plus-1",
     name: "Contract signing delayed one month",
-    description: "Every closure slips one month — February business arrives in March.",
+    description: "Every closure slips one month; February business arrives in March.",
     shiftMonths: 1,
   },
   {
     id: "signing-plus-2",
     name: "Contract signing delayed two months",
-    description: "Every closure slips two months — the compounding case where mobilisation and decision cycles overrun.",
+    description: "Every closure slips two months, the compounding case where mobilisation and decision cycles overrun.",
     shiftMonths: 2,
   },
   {
     id: "partial-collections",
     name: "Partial customer collections",
-    description: "70% of each invoice collects on schedule; 30% slips 60 days further — receivables stress on top of terms.",
+    description: "70% of each invoice collects on schedule; 30% slips 60 days further. Receivables stress on top of terms.",
     config: { partialCollections: true },
   },
   {
     id: "front-loaded-delivery",
     name: "Higher initial delivery expenditure",
-    description: "Mobilisation-heavy delivery: contribution margin of 15% instead of 25% — early delivery months carry more cost.",
+    description: "Mobilisation-heavy delivery: contribution margin of 15% instead of 25%, so early delivery months carry more cost.",
     config: { marginPct: 15 },
   },
   {
     id: "no-early-business",
     name: "No business in the initial months",
-    description: "February and March signings fall away entirely — the mandate runs on Achala's funding until April.",
+    description: "February and March signings fall away entirely; the mandate runs on Achala's funding until April.",
     dropEarly: true,
   },
   {
     id: "early-advances",
     name: "Earlier-than-expected customer advances",
-    description: "40% advances negotiated and lighter collection friction (15-day delay) — the favourable case worth testing.",
+    description: "40% advances negotiated and lighter collection friction (15-day delay), the favourable case worth testing.",
     config: { advancePct: 40, collectionDelayDays: 15 },
   },
 ];

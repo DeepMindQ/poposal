@@ -1,7 +1,7 @@
 import { usdToAed, type SourceRef } from "./fx";
 
 /**
- * Chapter 03 — Revenue Acquisition Strategy
+ * Revenue Acquisition Strategy
  * Source: Document A §4 (five acquisition routes), §9 (revenue architecture)
  */
 export interface Route {
@@ -20,7 +20,7 @@ export const ROUTES: Route[] = [
     targetUsd: 150000,
     targetAed: usdToAed(150000),
     wins: 2,
-    focus: "Warm introductions through Achala's network and executive referrals; highest-trust entry point.",
+    focus: "Warm introductions through Achala's network and executive referrals; the highest-trust way in.",
   },
   {
     name: "UAE delivery partners",
@@ -28,7 +28,7 @@ export const ROUTES: Route[] = [
     targetUsd: 150000,
     targetAed: usdToAed(150000),
     wins: 2,
-    focus: "Local delivery partners where a UAE footprint is decisive; pursue funded work packages where the model is competitive.",
+    focus: "Local delivery partners where a UAE footprint decides the deal; pursue funded work packages where that model is competitive.",
   },
   {
     name: "Direct strategic acquisition",
@@ -60,8 +60,8 @@ export const ROUTE_TOTAL = {
   targetUsd: 500000,
   targetAed: usdToAed(500000),
   wins: 9,
-  note: "Relationship and SI routes carry USD 300K of the target; direct, procurement and inbound routes contribute the balance.",
-  integrity: "Illustrative deal mix — not booked pipeline.",
+  note: "Relationships and the SI route carry USD 300K of the target. Direct, procurement and inbound contribute the rest.",
+  integrity: "Illustrative deal mix, not booked pipeline.",
   source: { doc: "A", location: "§4.1 Table 11" } as SourceRef,
 };
 

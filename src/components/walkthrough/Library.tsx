@@ -27,12 +27,12 @@ const SOURCES = [
 ];
 
 const VALIDATION = [
-  "Objective: AED 1,836,250 = USD 500,000 × 3.6725 (Doc A §1.1) — verified",
-  "Funding: 41,860 + 12,698 + 24,698×5 = AED 178,048 (Table 47) — verified",
-  "Ceiling: 178,048 + 1,624 reserve = AED 179,672 (Table 3) — verified",
-  "Refund: AED 42,000 × max(0, (500K − achieved)/500K); Table 49 levels 0/20/50/80/100% — verified",
-  "Relief example: USD 100K relief, USD 250K signed vs USD 400K target → 62.5% → AED 15,750 — verified",
-  "Portfolio: ten account sizing rows sum exactly to account totals; portfolio USD 459,300–848,800 — verified",
+  "Objective: AED 1,836,250 = USD 500,000 × 3.6725 (Doc A §1.1), verified",
+  "Funding: 41,860 + 12,698 + 24,698×5 = AED 178,048 (Table 47), verified",
+  "Ceiling: 178,048 + 1,624 reserve = AED 179,672 (Table 3), verified",
+  "Refund: AED 42,000 × max(0, (500K − achieved)/500K); Table 49 levels 0/20/50/80/100%, verified",
+  "Relief example: USD 100K relief, USD 250K signed vs USD 400K target → 62.5% → AED 15,750, verified",
+  "Portfolio: ten account sizing rows sum exactly to account totals; portfolio USD 459,300–848,800, verified",
 ];
 
 export default function Library({ open, onOpenChange }: { open: boolean; onOpenChange: (v: boolean) => void }) {
@@ -71,7 +71,7 @@ export default function Library({ open, onOpenChange }: { open: boolean; onOpenC
 
         <div className="mt-6 px-4">
           <h4 className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-zinc-900">
-            <ShieldCheck className="h-4 w-4 text-achala" /> Financial reconciliation — key results
+            <ShieldCheck className="h-4 w-4 text-achala" /> Financial reconciliation: key results
           </h4>
           <ul className="mt-3 space-y-2">
             {VALIDATION.map((v) => (
@@ -92,7 +92,7 @@ export default function Library({ open, onOpenChange }: { open: boolean; onOpenC
             latest workbook revision.
           </div>
           <div className="mt-4 flex items-center gap-2 text-[10px] text-zinc-400">
-            <ExternalLink className="h-3 w-3" /> Evidence source URLs open from Chapter 04 · Evidence tab
+            <ExternalLink className="h-3 w-3" /> Evidence source URLs open from the accounts screen, Evidence tab
             <SourceChip source={{ doc: "C", location: "02 Evidence Register · 42 entries" }} className="ml-auto" />
           </div>
         </div>

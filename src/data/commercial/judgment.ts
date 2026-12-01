@@ -67,9 +67,9 @@ export const EXPOSURE_CURVE: { achievementPct: number; refundAed: number; commis
 );
 
 export const EXPOSURE_NOTES = {
-  refundBasis: "Full-term base formula — AED 42,000 × max(0, shortfall ÷ 500,000), before dependency relief and accepted-asset adjustments (those live in the refund engine above).",
-  commissionBasis: `${ASSURANCE.commission.pct}% uncapped on qualifying net Achala commitments — accrued on signed value, payable within 30 days of corresponding collections, regardless of target achievement.`,
-  residualBasis: "Funding ceiling (AED 179,672) minus the refund due at this achievement — the programme money still at risk after recovery. Commission is a separate contingent cost, excluded from the ceiling by Document A.",
+  refundBasis: "Full-term base formula: AED 42,000 × max(0, shortfall ÷ 500,000), before dependency relief and accepted-asset adjustments (those live in the refund engine above).",
+  commissionBasis: `${ASSURANCE.commission.pct}% uncapped on qualifying net Achala commitments: accrued on signed value, payable within 30 days of corresponding collections, regardless of target achievement.`,
+  residualBasis: "Funding ceiling (AED 179,672) minus the refund due at this achievement: the programme money still at risk after recovery. Commission is a separate contingent cost, excluded from the ceiling by Document A.",
   source: { doc: "A", location: "§10.5 Table 49; §12.1" } as SourceRef,
 };
 
@@ -102,9 +102,9 @@ export function computeRecovery(marginPct: number): RecoveryResult {
 }
 
 export const RECOVERY_NOTES = {
-  assumption: "Contribution margin is a planning assumption for the discussion — Document A states no delivery costs, loaded cost or margin threshold. Achala finance must validate the real margin before this figure is relied on.",
-  basis: "Net contract value at which margin × value = the AED 179,672 ceiling, converted at 3.6725. Economic recovery assumes delivery and collection; it excludes refunds, financing, overheads, taxes and the time value of money — cash recovery needs the dated cash-flow view.",
-  source: { doc: "A", location: "Table 3 — ceiling; margin is a planning assumption" } as SourceRef,
+  assumption: "Contribution margin is a planning assumption for the discussion. Document A states no delivery costs, loaded cost or margin threshold. Achala finance must validate the real margin before this figure is relied on.",
+  basis: "Net contract value at which margin × value = the AED 179,672 ceiling, converted at 3.6725. Economic recovery assumes delivery and collection; it excludes refunds, financing, overheads, taxes and the time value of money. Cash recovery needs the dated cash-flow view.",
+  source: { doc: "A", location: "Table 3 ceiling; margin is a planning assumption" } as SourceRef,
 };
 
 /* ================= 3. Deal economics engine ================= */
@@ -164,7 +164,7 @@ export function computeDeal(input: DealInput): DealResult {
 }
 
 export const DEAL_NOTES = {
-  pricing: "Blended offshore customer-facing billing rates within the published USD 18–28 band. No approved Achala rate card or loaded cost has been provided — this construction is illustrative.",
+  pricing: "Blended offshore customer-facing billing rates within the published USD 18–28 band. No approved Achala rate card or loaded cost has been provided; this construction is illustrative.",
   marginGate: "Do not quote until delivery validates hours, resource availability, fully loaded cost, utilisation, required margin and any partner discount.",
   objectiveBasis: "Net Achala contract value counts toward the USD 500,000 objective under the Table 4 eligibility rules; the gross customer contract does not.",
   commissionBasis: "Commission accrues on net qualifying value at 2.85% and is payable within 30 days of corresponding collections.",

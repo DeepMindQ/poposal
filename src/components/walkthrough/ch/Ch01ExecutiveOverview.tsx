@@ -11,9 +11,9 @@ export default function Ch01() {
     <Reveal className="space-y-2">
       <ChapterHeader
         num="01"
-        kicker="Chapter 01 · The mandate"
-        title="A defined new-logo target with evidence-based commercial success criteria"
-        lead="The Onsite Sales Consultant leads UAE GTM, sales and revenue generation from Dubai, with the offshore Chief Growth Officer as Achala's single point of contact. Only new-logo UAE business counts; GCC awareness remains a separate workstream."
+        kicker="The mandate"
+        title="A defined new-logo target, with success criteria backed by evidence"
+        lead="The Onsite Sales Consultant runs UAE GTM and revenue generation from Dubai; the offshore Chief Growth Officer is Achala's single point of contact. Only new-logo UAE business counts toward the objective. GCC awareness stays a separate workstream."
       />
 
       <Section title="The commercial mandate" caption="What this engagement commits to deliver">
@@ -24,16 +24,16 @@ export default function Ch01() {
             rawValue={OBJECTIVE.aed}
             value={aed(OBJECTIVE.aed)}
             label="New-business objective"
-            sub="USD 500,000 converted at 3.6725 — qualifying net new-logo value signed by 2 July 2027"
+            sub="USD 500,000 converted at 3.6725. Qualifying net new-logo value signed by 2 July 2027"
             source={{ doc: "A", location: "§1.1", usd: 500000 }}
           />
           <StatTile value="180 days" label="Onsite execution window" sub="Physical execution 4 January – 2 July 2027 inclusive, from Dubai" source={{ doc: "A", location: "§1.1" }} />
           <StatTile value="9 wins" label="Across five acquisition routes" sub="Illustrative deal mix reconciled to the monthly closure calendar" source={{ doc: "A", location: "§4.1 Table 11" }} />
-          <StatTile value="813" label="UAE target universe" sub="8 industry groups × 3 engagement tiers — proposed quotas, not a verified directory" source={{ doc: "A", location: "§3.1 Table 7" }} />
+          <StatTile value="813" label="UAE target universe" sub="8 industry groups × 3 engagement tiers; proposed quotas, not a verified directory" source={{ doc: "A", location: "§3.1 Table 7" }} />
         </div>
       </Section>
 
-      <Section title="Engagement model" caption="Who does what — single point of contact discipline">
+      <Section title="Engagement model" caption="Who does what, under a single point of contact">
         <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
           {[
             { icon: Landmark, k: "Onsite Sales Consultant", v: OBJECTIVE.engagement.consultant },
@@ -71,7 +71,7 @@ export default function Ch01() {
       <Section
         title="What qualifies toward the objective"
         caption="Counted only when it is contractually real"
-        right={<IntegrityChip label="Signed net value only — no double counting" tone="neutral" />}
+        right={<IntegrityChip label="Signed net value only, no double counting" tone="neutral" />}
       >
         <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
           <Item className="rounded-xl border border-zinc-200 bg-white p-5">
@@ -105,17 +105,17 @@ export default function Ch01() {
         </div>
       </Section>
 
-      <Section title="Commercial terms snapshot" caption="Every figure AED — source shown">
+      <Section title="Commercial terms snapshot" caption="Every figure in AED, with its source">
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           <StatTile value={aed(t.funding.aed)} label={t.funding.label} sub="December 41,860 · January 12,698 · February–June 24,698 each" source={t.funding.source} />
           <StatTile value={aed(t.ceiling.aed)} label="Planned funding ceiling" sub="Includes the AED 1,624 approval-only reserve; excludes commission and delivery costs" source={t.ceiling.source} />
-          <StatTile value={aed(t.retainer.aed)} label="Gross consulting retainer" sub="AED 60,000 personal fees + AED 12,000 SDR allocation — SDR included in the retainer" source={t.retainer.source} />
+          <StatTile value={aed(t.retainer.aed)} label="Gross consulting retainer" sub="AED 60,000 personal fees + AED 12,000 SDR allocation; the SDR sits inside the retainer" source={t.retainer.source} />
           <StatTile accent value={`${t.commission.pct}%`} label={t.commission.label} sub="Uncapped; payable within 30 days of corresponding collections, regardless of achievement" source={t.commission.source} />
           <StatTile accent value={aed(t.refundCap.aed)} label="Voluntary refund cap" sub="Up to 70% of eligible personal consulting fees, proportionate to shortfall" source={t.refundCap.source} />
           <Item whileHover={{ y: -3 }} className="flex flex-col justify-between rounded-xl border border-zinc-950 bg-zinc-950 p-5 text-white transition-shadow hover:shadow-xl">
             <div>
               <p className="flex items-center gap-2 text-[11px] font-medium uppercase tracking-[0.14em] text-zinc-400">
-                <ShieldCheck className="h-3.5 w-3.5 text-achala" /> The decision being asked
+                <ShieldCheck className="h-3.5 w-3.5 text-achala" /> The ask
               </p>
               <p className="mt-2 text-sm leading-relaxed text-zinc-200">
                 Approve the UAE mandate, funding calendar, CGO-led offshore support and delegated sales authority.
@@ -127,7 +127,7 @@ export default function Ch01() {
         </div>
       </Section>
 
-      <Section title="Mandate definition" caption="Scope boundaries restated verbatim from the proposal">
+      <Section title="Mandate definition" caption="Scope boundaries, quoted from the proposal">
         <Item className="rounded-xl border border-zinc-200 bg-white px-5 py-2">
           <KV k="Scope" v={OBJECTIVE.scope} />
           <KV k="Reporting & attribution" v="Revenue attribution follows the qualification rules: binding PO / signed SOW / enforceable agreement; committed minimum resource duration, fixed scope or managed service value." />

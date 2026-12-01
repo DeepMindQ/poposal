@@ -1,7 +1,7 @@
 "use client";
 
 /**
- * The dynamic ICP qualification calculator (approved M1) — Chapter 02.
+ * ICP qualification calculator, embedded in the target-market screen.
  * Adjust ~20 attributes; judge the modeled addressable band and the coverage
  * concentration against the verified 813-account execution allocation.
  * Integrity rule (enforced in the engine): gates NEVER scale the 813.
@@ -92,9 +92,9 @@ function FitSlider({
 
 const VERDICT_STYLES: Record<string, { border: string; label: string }> = {
   comfortable: { border: "border-zinc-300 bg-zinc-50 text-zinc-700", label: "Comfortable depth beyond the allocation" },
-  ambitious: { border: "border-amber-300 bg-amber-50 text-amber-800", label: "Ambitious — stress-test against field evidence" },
-  "over-concentrated": { border: "border-achala/40 bg-[#fdf2f2] text-achala", label: "Concentration risk — management call required" },
-  "allocation-exceeds-band": { border: "border-achala bg-achala text-white", label: "Allocation exceeds the modeled band — revisit" },
+  ambitious: { border: "border-amber-300 bg-amber-50 text-amber-800", label: "Ambitious; stress-test against field evidence" },
+  "over-concentrated": { border: "border-achala/40 bg-[#fdf2f2] text-achala", label: "Concentration risk; needs a management call" },
+  "allocation-exceeds-band": { border: "border-achala bg-achala text-white", label: "Allocation exceeds the modeled band; revisit" },
 };
 
 export default function IcpCalculator() {
@@ -105,9 +105,9 @@ export default function IcpCalculator() {
 
   return (
     <Section
-      title="Dynamic ICP qualification calculator"
-      caption="Set the gates — the modeled addressable band and the coverage-concentration judgment follow instantly. The 813 verified allocation is never auto-scaled."
-      right={<IntegrityChip label="Modeled bands — no verified company-level intersection data" tone="amber" />}
+      title="ICP qualification calculator"
+      caption="Set the gates and the modeled addressable band updates instantly, with the coverage-concentration judgment alongside. The 813 verified allocation is never auto-scaled."
+      right={<IntegrityChip label="Modeled bands; no verified company-level intersection data" tone="amber" />}
     >
       <Item className="overflow-hidden rounded-xl border border-zinc-200 bg-white">
         <div className="grid grid-cols-1 xl:grid-cols-5">
@@ -123,14 +123,14 @@ export default function IcpCalculator() {
             </div>
 
             <GateButtons
-              label="Employee strength — minimum"
+              label="Minimum employee strength"
               options={EMPLOYEE_GATES.map((g) => g.min)}
               value={s.minEmployees}
               onChange={(v) => s.setEmployees(v)}
               format={(v) => (v >= 1000 ? `${(v / 1000).toFixed(0)}K+` : `${v}+`)}
             />
             <GateButtons
-              label="Annual revenue — minimum (AED)"
+              label="Minimum annual revenue (AED)"
               options={REVENUE_GATES_AED}
               value={s.minRevenueAed}
               onChange={(v) => s.setRevenue(v)}
@@ -154,9 +154,9 @@ export default function IcpCalculator() {
             </div>
 
             <div className="space-y-2 rounded-lg border border-achala/25 bg-[#fdf5f5] p-3">
-              <p className="text-[10px] font-semibold uppercase tracking-wider text-achala">Fixed principles — not toggleable</p>
-              <p className="text-[11px] leading-relaxed text-zinc-600">100% non-IT end-customer organisations. IT companies, technology service providers and system integrators are excluded from the direct ICP and evaluated under the partner acquisition framework — 75 prospective delivery partners under progressive verification.</p>
-              <p className="text-[11px] leading-relaxed text-zinc-600">Capability matching runs only against Achala&apos;s independently verifiable service evidence, case studies and delivery credentials — no assumed capabilities.</p>
+              <p className="text-[10px] font-semibold uppercase tracking-wider text-achala">Fixed principles, not toggleable</p>
+              <p className="text-[11px] leading-relaxed text-zinc-600">100% non-IT end-customer organisations. IT companies, technology service providers and system integrators are excluded from the direct ICP and evaluated under the partner acquisition framework instead; 75 prospective delivery partners sit under progressive verification.</p>
+              <p className="text-[11px] leading-relaxed text-zinc-600">Capability matching runs only against Achala&apos;s independently verifiable service evidence, case studies and delivery credentials. No assumed capabilities.</p>
             </div>
 
             <SourceChip source={ICP_NOTES.source} />
@@ -173,7 +173,7 @@ export default function IcpCalculator() {
                 <span className="mx-1 text-zinc-300">–</span>
                 <AnimatedNumber value={result.high} format={(v) => aedNum(Math.round(v))} />
               </p>
-              <p className="text-[11px] text-zinc-400">enterprises clear every gate — a band, never a verified count</p>
+              <p className="text-[11px] text-zinc-400">enterprises clear every gate; a band, never a verified count</p>
             </div>
 
             {/* funnel */}
@@ -212,7 +212,7 @@ export default function IcpCalculator() {
 
             {/* concentration judgment */}
             <div className={`mt-5 rounded-lg border p-4 ${VERDICT_STYLES[result.verdict].border}`}>
-              <p className="text-[10px] font-semibold uppercase tracking-wider">Coverage concentration — the honest bridge</p>
+              <p className="text-[10px] font-semibold uppercase tracking-wider">Coverage concentration: the honest bridge</p>
               <div className="mt-1.5 flex flex-wrap items-baseline gap-x-3 gap-y-1">
                 <p className="font-mono text-lg font-semibold">813 ÷ band = {pct(result.concentrationLow, 0)}–{pct(result.concentrationHigh, 0)}</p>
                 <span className="text-[10px] font-medium">{VERDICT_STYLES[result.verdict].label}</span>
@@ -231,7 +231,7 @@ export default function IcpCalculator() {
               </div>
               <div className="rounded-lg border border-achala/25 bg-[#fdf5f5] p-3">
                 <p className="flex items-center gap-1.5 text-[10px] uppercase tracking-wider text-achala"><Users className="h-3 w-3" /> Verified allocation</p>
-                <p className="mt-0.5 font-mono text-sm font-semibold text-achala">{VERIFIED_ALLOCATION} — never auto-scaled</p>
+                <p className="mt-0.5 font-mono text-sm font-semibold text-achala">{VERIFIED_ALLOCATION}, never auto-scaled</p>
               </div>
             </div>
 
@@ -252,7 +252,7 @@ export default function IcpCalculator() {
       {/* ---------------- downstream coverage & capacity ---------------- */}
       <Item className="mt-4 overflow-hidden rounded-xl border border-zinc-200 bg-white">
         <div className="border-b border-zinc-100 px-5 py-3">
-          <p className="text-xs font-semibold text-zinc-950">Downstream coverage — what the gates connect to</p>
+          <p className="text-xs font-semibold text-zinc-950">Downstream coverage: what the gates connect to</p>
           <p className="mt-0.5 text-[10px] text-zinc-400">Derived arithmetic on verified tier standards and the SDR touch band; the meeting-rate is a labeled assumption</p>
         </div>
         <div className="grid grid-cols-1 divide-y divide-zinc-100 sm:grid-cols-3 sm:divide-y-0 sm:divide-x">
@@ -277,7 +277,7 @@ export default function IcpCalculator() {
       {/* ---------------- attribute register ---------------- */}
       <Item className="mt-4 overflow-hidden rounded-xl border border-zinc-200 bg-white">
         <div className="border-b border-zinc-100 px-5 py-3">
-          <p className="text-xs font-semibold text-zinc-950">The full attribute register — how each of the 20+ ICP attributes participates</p>
+          <p className="text-xs font-semibold text-zinc-950">The full attribute register: how each of the 20+ ICP attributes participates</p>
           <p className="mt-0.5 text-[10px] text-zinc-400">Numeric gates enter the funnel; qualitative gates are pass/fail at account level; fit scores shape the relevance band</p>
         </div>
         <div className="grid grid-cols-1 divide-y divide-zinc-100 md:grid-cols-2 md:divide-y-0">

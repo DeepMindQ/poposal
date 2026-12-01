@@ -4,11 +4,11 @@ import { computeLedger, DEFAULT_DEALS, CASH_DEFAULTS, PROGRAMME_SCHEDULED_TOTAL,
 import { computeSettlement, SETTLEMENT_BASE } from "./settlement";
 
 /**
- * M7 — CEO-level achievement scenario grid.
+ * CEO-level achievement scenario grid.
  * Nine levels (0 → 125%) × the full financial picture, each level running the
- * single-account cash ledger (M3) with the default timing assumptions and the
- * settlement engine (M6) at that achievement. Equally weighted toward
- * underperformance and delay — the objective is not to celebrate the plan.
+ * single-account cash ledger with the default timing assumptions and the
+ * settlement engine at that achievement. Equally weighted toward
+ * underperformance and delay: the objective is not to celebrate the plan.
  */
 
 const r2 = (v: number) => Math.round(v * 100) / 100;
@@ -70,7 +70,7 @@ export function achievementScenario(levelPct: number, config: CashConfig = CASH_
 
   const reading =
     levelPct === 0
-      ? "No business: the full AED 178,048 remains fresh capital, the AED 42,000 refund lands at settlement and commission is zero — the floor case."
+      ? "No business: the full AED 178,048 remains fresh capital, the AED 42,000 refund lands at settlement and commission is zero. The floor case."
       : levelPct >= 100
         ? `${levelPct === 100 ? "Plan delivered" : "Overachievement"}: operations generate ${r2((ledger.totals.netOperatingCashAed / PROGRAMME_SCHEDULED_TOTAL) * 100).toFixed(0)}% of the programme investment in net cash; fresh capital ${ledger.totals.freshAed > 0 ? `still required (AED ${Math.round(ledger.totals.freshAed).toLocaleString()})` : "fully avoided"}; recovery completes ${monthLabel(m.cashFlowBreakEvenMonth) !== "—" ? monthLabel(m.cashFlowBreakEvenMonth) : "beyond the horizon"}.`
         : `Below plan: signed AED ${Math.round(achievedAed).toLocaleString()} still generates AED ${Math.round(ledger.totals.collectionsAed).toLocaleString()} of modeled collections; refund of AED ${Math.round(settlement.achievementLinkedRefundAed).toLocaleString()} lands at settlement; fresh capital AED ${Math.round(ledger.totals.freshAed).toLocaleString()}.`;
@@ -103,6 +103,6 @@ export const ACHIEVEMENT_GRID: AchievementRow[] = ACHIEVEMENT_LEVELS.map((l) => 
 
 export const ACHIEVEMENT_NOTES = {
   basis: `Each level scales the verified nine-win route mix by the achievement ratio and runs the same single-account ledger under the default timing assumptions. Signing shape is verified (Doc A §4.1/§9.2); collections, margins and advances remain the labeled modeled set. Objective AED ${SETTLEMENT_BASE.targetAed.toLocaleString("en-US")} (USD ${ASSURANCE.targetUsd.toLocaleString("en-US")} × ${FX_USD_AED}).`,
-  equity: "Underperformance rows are first-class: commission vs refund interplay, fresh-capital exposure and recovery timing at every level — including no business at all.",
-  source: { doc: "A", location: "Table 3; §4.1; §9.2; §10.5 — timing assumptions modeled" } as SourceRef,
+  equity: "Underperformance rows get equal treatment: commission vs refund interplay, fresh-capital exposure and recovery timing at every level, including no business at all.",
+  source: { doc: "A", location: "Table 3; §4.1; §9.2; §10.5; timing assumptions modeled" } as SourceRef,
 };

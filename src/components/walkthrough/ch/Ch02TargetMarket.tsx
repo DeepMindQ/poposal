@@ -34,9 +34,9 @@ const CHART_ROWS = UNIVERSE.industries.map((row) => ({
 
 /** Stacked series, declared bottom-up: Tier 3 base, Tier 2 middle, Tier 1 on top. */
 const TIER_SERIES = [
-  { key: "t3" as const, name: "Tier 3 — segmented", full: ACHART.soft, muted: "#d8d8de" },
-  { key: "t2" as const, name: "Tier 2 — targeted", full: ACHART.mid, muted: "#c3c3ca" },
-  { key: "t1" as const, name: "Tier 1 — deep focus", full: ACHART.accent, muted: "#eba3a3" },
+  { key: "t3" as const, name: "Tier 3 (segmented)", full: ACHART.soft, muted: "#d8d8de" },
+  { key: "t2" as const, name: "Tier 2 (targeted)", full: ACHART.mid, muted: "#c3c3ca" },
+  { key: "t1" as const, name: "Tier 1 (deep focus)", full: ACHART.accent, muted: "#eba3a3" },
 ];
 
 export default function Ch02() {
@@ -50,14 +50,14 @@ export default function Ch02() {
     <Reveal className="space-y-2">
       <ChapterHeader
         num="02"
-        kicker="Chapter 02 · Market understanding"
-        title="The real market scenario: an 813-company UAE universe, built from Achala's delivery fit"
-        lead="No invented statistics and no speculative industry lists. The universe is organised by fit with Achala's delivery capabilities, identifiable technology demand and plausible access — three tiers determine research depth and engagement intensity."
+        kicker="Market understanding"
+        title="An 813-company UAE universe, built from Achala's delivery fit"
+        lead="No invented statistics and no speculative industry lists. Companies are grouped by fit with Achala's delivery capabilities, identifiable technology demand and plausible access. Three tiers set research depth and engagement intensity."
       />
 
-      <Section title="Universe at a glance" caption="Document A §3.1 — the allocations are proposed quotas, not an already verified directory">
+      <Section title="Universe at a glance" caption="Document A §3.1; the allocations are proposed quotas, not a verified directory">
         <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-          <StatTile accent value="813" label="Companies in universe" sub="Proposed quotas — not an already verified directory" source={{ doc: "A", location: "§3.1" }} />
+          <StatTile accent value="813" label="Companies in universe" sub="Proposed quotas, not a verified directory" source={{ doc: "A", location: "§3.1" }} />
           <StatTile value="8" label="Industry groups" sub="Each mapped to Achala's published service evidence" />
           <StatTile value="50 / 213 / 550" label="Tier 1 / Tier 2 / Tier 3" sub="Research depth and engagement intensity step down by tier" />
           <StatTile value={`${UNIVERSE.partners.prospective} + ${UNIVERSE.partners.strategicPlans}`} label="Partners + strategic plans" sub="75 prospective delivery partners under progressive verification; 50 priority account plans" source={UNIVERSE.partners.source} />
@@ -68,17 +68,17 @@ export default function Ch02() {
 
       <Section
         title="Industry × tier matrix"
-        caption="Interactive — click a bar below or a table row to inspect an industry's tier allocation and the account record kept for each company"
-        right={<IntegrityChip label="Qualitative context — no invented statistics" tone="neutral" />}
+        caption="Interactive. Click a bar or a table row to see an industry's tier allocation and the account record kept for each company"
+        right={<IntegrityChip label="Qualitative context, no invented statistics" tone="neutral" />}
       >
         <ChartFrame
           title="The 813-company universe by industry group"
-          caption="Click any bar to judge that industry — the selected group stays highlighted, the table row follows"
+          caption="Click any bar to size up an industry. The selection stays highlighted and the table follows"
           height={220}
           footnote={
             <span>
-              Segments stack Tier 3 (base) → Tier 1 (top, accent). Tier 1 carries the deepest engagement standard — five
-              stakeholder roles per account; Tier 3 activates only on validated demand. Allocations are proposed quotas,
+              Segments stack Tier 3 (base) → Tier 1 (top, accent). Tier 1 carries the deepest engagement standard: five
+              stakeholder roles per account. Tier 3 activates only on validated demand. Allocations are proposed quotas,
               not a verified directory (Doc A §3.1 Table 7).
             </span>
           }
@@ -159,9 +159,9 @@ export default function Ch02() {
             className="mt-4 grid grid-cols-1 gap-4 lg:grid-cols-3"
           >
             <div className="rounded-xl border border-achala/25 bg-[#fdf5f5] p-5">
-              <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-achala">{ind.name} — allocation</p>
+              <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-achala">{ind.name} allocation</p>
               <p className="mt-2 font-mono text-2xl font-semibold text-zinc-950">{ind.t1} · {ind.t2} · {ind.t3}</p>
-              <p className="mt-1.5 text-xs leading-relaxed text-zinc-600">Tier 1 / Tier 2 / Tier 3 companies — {ind.total} in total across the universe of 813.</p>
+              <p className="mt-1.5 text-xs leading-relaxed text-zinc-600">Tier 1 / Tier 2 / Tier 3 companies; {ind.total} in total across the universe of 813.</p>
             </div>
             <div className="rounded-xl border border-zinc-200 bg-white p-5 lg:col-span-2">
               <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-zinc-500">Account record kept per company</p>
@@ -172,7 +172,7 @@ export default function Ch02() {
         </AnimatePresence>
       </Section>
 
-      <Section title="Tier engagement standards" caption="Depth steps down deliberately — effort follows evidence">
+      <Section title="Tier engagement standards" caption="Depth steps down deliberately; effort follows evidence">
         <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
           {UNIVERSE.tierStandards.map((t) => (
             <Item key={t.tier} whileHover={{ y: -3 }} className={`rounded-xl border p-5 transition-shadow hover:shadow-lg ${t.tier === "Tier 1" ? "border-achala/25 bg-[#fdf5f5]" : "border-zinc-200 bg-white"}`}>
@@ -186,7 +186,7 @@ export default function Ch02() {
         </div>
       </Section>
 
-      <Section title="Promotion and deprioritisation" caption="Discipline rules that keep sales effort where evidence is">
+      <Section title="Promotion and deprioritisation" caption="Rules that keep sales effort where the evidence is">
         <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
           <Item className="rounded-xl border border-zinc-200 bg-white p-5">
             <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-zinc-900">
@@ -219,7 +219,7 @@ export default function Ch02() {
         </Item>
       </Section>
 
-      <Section title="Market context — real and qualitative" caption={UNIVERSE.context.integrity}>
+      <Section title="Market context" caption={UNIVERSE.context.integrity}>
         <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
           {UNIVERSE.context.points.map((p, i) => (
             <Item key={i} whileHover={{ y: -3 }} className="flex gap-3 rounded-xl border border-zinc-200 bg-white p-5 transition-shadow hover:shadow-lg">
@@ -229,12 +229,12 @@ export default function Ch02() {
           ))}
         </div>
         <Item className="mt-4 flex flex-wrap items-center gap-2">
-          <IntegrityChip label="Directional context only — no fabricated market statistics" tone="neutral" />
+          <IntegrityChip label="Directional context only; no fabricated market statistics" tone="neutral" />
           <SourceChip source={UNIVERSE.source} />
           <span className="text-[11px] text-zinc-400">
             Ten prepared dossiers sit across five of these industry groups, with account potential from{" "}
             {aed(Math.min(...ACCOUNTS.map((a) => a.potentialLowAed)))} to{" "}
-            {aed(Math.max(...ACCOUNTS.map((a) => a.potentialHighAed)))} — see Chapter 04.
+            {aed(Math.max(...ACCOUNTS.map((a) => a.potentialHighAed)))}. Illustrative pursuits follow.
           </span>
         </Item>
       </Section>

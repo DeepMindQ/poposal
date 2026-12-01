@@ -78,7 +78,7 @@ export function computeAssurance(input: AssuranceInput): AssuranceResult {
 
   const effectiveTargetUsd = r2(Math.max(0, ASSURANCE.targetUsd - Math.max(0, reliefUsd)));
   if (effectiveTargetUsd === 0) {
-    notes.push("Effective target is zero after relief — no refund is due under §11.3.");
+    notes.push("Effective target is zero after relief; no refund is due under §11.3.");
     return {
       effectiveTargetUsd: 0,
       achievementPct: 0,

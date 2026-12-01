@@ -1,5 +1,5 @@
 /**
- * Chapter 06 — Execution & Governance
+ * Execution & Governance
  * Source: Document A §8 (mobilisation and 180-day execution), §11 (governance, Tables 50–51)
  */
 export const RESPONSIBILITIES: { owner: string; responsibility: string }[] = [
@@ -63,7 +63,7 @@ export const PHASES: { phase: string; window: string; items: string[] }[] = [
     window: "30 December – 3 January",
     items: [
       "One-way Hyderabad–Dubai travel (30 December)",
-      "Housing, local SIM, equipment and communication setup (31 December) — no December consulting retainer",
+      "Housing, local SIM, equipment and communication setup (31 December); no December consulting retainer",
       "Holiday/weekend readiness buffer (1–3 January)",
     ],
   },

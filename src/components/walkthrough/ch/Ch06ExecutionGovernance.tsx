@@ -11,12 +11,12 @@ export default function Ch06() {
     <Reveal className="space-y-2">
       <ChapterHeader
         num="06"
-        kicker="Chapter 06 · Execution capability"
+        kicker="Running the engagement"
         title="A dated 180-day execution calendar with named owners and honest risk management"
-        lead="Mobilisation begins the day the mandate is signed. Every phase below is date-bound, with responsibilities assigned and dependencies logged weekly by the offshore CGO."
+        lead="Mobilisation starts the day the mandate is signed. Every phase is date-bound, responsibilities are assigned, and the offshore CGO logs dependencies weekly."
       />
 
-      <Section title="Mobilisation and 180-day execution" caption="Date-bound phases — continuous preparation; sales, SDR, offshore and management activities in parallel">
+      <Section title="Mobilisation and 180-day execution" caption="Date-bound phases with continuous preparation; sales, SDR, offshore and management run in parallel">
         <Item className="overflow-hidden rounded-xl border border-zinc-200 bg-white">
           <div className="achala-scroll overflow-x-auto">
             <div className="flex min-w-[820px]">

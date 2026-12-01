@@ -1,0 +1,593 @@
+     1→     1→"use client";
+     2→     2→
+     3→     3→import { useMemo, useState } from "react";
+     4→     4→import { motion, AnimatePresence } from "framer-motion";
+     5→     5→import { Calculator, Coins, Landmark, ReceiptText, ShieldCheck, Info } from "lucide-react";
+     6→     6→import { Bar, BarChart, CartesianGrid, Cell, ComposedChart, Line, XAxis, YAxis } from "recharts";
+     7→     7→import { Input } from "@/components/ui/input";
+     8→     8→import { Slider } from "@/components/ui/slider";
+     9→     9→import { Checkbox } from "@/components/ui/checkbox";
+    10→    10→import { Button } from "@/components/ui/button";
+    11→    11→import { Reveal, Item, ChapterHeader, Section, SourceChip, IntegrityChip, StatTile, KV, AnimatedNumber } from "../primitives";
+    12→    12→import { ChartFrame, ACHART, axisTick, aedTick, tip } from "../charts";
+    13→    13→import Ch07Judgment from "./Ch07Judgment";
+    14→    14→import { aed, aedNum, aedShort, usdSource } from "@/lib/format";
+    15→    15→import {
+    16→    16→  ONE_TIME_ITEMS,
+    17→    17→  ONE_TIME_TOTAL,
+    18→    18→  ONE_TIME_NOTES,
+    19→    19→  MONTHLY_OPERATING,
+    20→    20→  MONTHLY_OPERATING_TOTAL,
+    21→    21→  SUBSCRIPTIONS,
+    22→    22→  SUBSCRIPTION_NOTES,
+    23→    23→  RECURRING_TOTAL,
+    24→    24→  PAYMENTS_DECEMBER,
+    25→    25→  DECEMBER_TOTAL,
+    26→    26→  PAYMENTS_JANUARY,
+    27→    27→  JANUARY_TOTAL,
+    28→    28→  PAYMENTS_MONTHLY,
+    29→    29→  MONTHLY_PATTERN,
+    30→    30→  PAYMENTS_CLOSE,
+    31→    31→  FUNDING_TOTAL,
+    32→    32→  ASSURANCE,
+    33→    33→  computeAssurance,
+    34→    34→  usdToAed,
+    35→    35→} from "@/data/commercial";
+    36→    36→
+    37→    37→const PRESET_LEVELS = [0, 20, 50, 80, 100];
+    38→    38→
+    39→    39→/** Table 49 ladder for the interactive refund chart. */
+    40→    40→const REFUND_LADDER = ASSURANCE.presetLevels.map((level, i) => ({
+    41→    41→  level: level as number,
+    42→    42→  levelLabel: `${level}%`,
+    43→    43→  refundAed: ASSURANCE.presetRefunds[i],
+    44→    44→}));
+    45→    45→
+    46→    46→/** Table 47 as an interactive funding curve — scheduled payments only. */
+    47→    47→const FUNDING_CHART = (() => {
+    48→    48→  const rows = [
+    49→    49→    { month: "Dec '26", paymentAed: DECEMBER_TOTAL },
+    50→    50→    { month: "Jan '27", paymentAed: JANUARY_TOTAL },
+    51→    51→    ...PAYMENTS_MONTHLY.map((m) => ({ month: m.month.slice(0, 3), paymentAed: MONTHLY_PATTERN.total })),
+    52→    52→  ];
+    53→    53→  let cum = 0;
+    54→    54→  return rows.map((r) => {
+    55→    55→    cum += r.paymentAed;
+    56→    56→    return { ...r, cumulativeAed: cum };
+    57→    57→  });
+    58→    58→})();
+    59→    59→
+    60→    60→export default function Ch07() {
+    61→    61→  return (
+    62→    62→    <Reveal className="space-y-2">
+    63→    63→      <ChapterHeader
+    64→    64→        num="07"
+    65→    65→        kicker="Chapter 07 · Investment & personal accountability"
+    66→    66→        title="AED 178,048 scheduled funding — with the consultant's own fees at risk"
+    67→    67→        lead="The investment framework separates establishment, recurring operations and consulting resources. Every figure below is AED as published in the proposal; the payment calendar governs actual cash flow — and the judgment tools at the end of this chapter test achievement, recovery and deal economics directly in the meeting."
+    68→    68→      />
+    69→    69→
+    70→    70→      <Section title="The investment stack" caption="One-time establishment, recurring operations, technology and reserves">
+    71→    71→        <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
+    72→    72→          {/* one-time */}
+    73→    73→          <Item className="rounded-xl border border-zinc-200 bg-white p-5">
+    74→    74→            <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-zinc-900">
+    75→    75→              <Landmark className="h-4 w-4 text-achala" /> One-time establishment
+    76→    76→            </p>
+    77→    77→            <div className="achala-scroll mt-3 max-h-72 overflow-y-auto pr-1">
+    78→    78→              {ONE_TIME_ITEMS.map((it) => (
+    79→    79→                <div key={it.item} className="flex items-baseline justify-between gap-3 border-b border-zinc-50 py-1.5 text-xs">
+    80→    80→                  <span className="text-zinc-600">{it.item}</span>
+    81→    81→                  <span className="font-mono text-zinc-900">{aedNum(it.aed)}</span>
+    82→    82→                </div>
+    83→    83→              ))}
+    84→    84→            </div>
+    85→    85→            <div className="mt-3 flex items-baseline justify-between border-t-2 border-zinc-900 pt-2.5">
+    86→    86→              <span className="text-xs font-semibold text-zinc-950">Total one-time funding</span>
+    87→    87→              <span className="font-mono text-base font-semibold text-achala">{aed(ONE_TIME_TOTAL)}</span>
+    88→    88→            </div>
+    89→    89→            <ul className="mt-3 space-y-1.5">
+    90→    90→              {ONE_TIME_NOTES.map((n) => (
+    91→    91→                <li key={n} className="text-[10px] leading-relaxed text-zinc-500">· {n}</li>
+    92→    92→              ))}
+    93→    93→            </ul>
+    94→    94→          </Item>
+    95→    95→
+    96→    96→          {/* monthly operating */}
+    97→    97→          <Item className="rounded-xl border border-zinc-200 bg-white p-5">
+    98→    98→            <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-zinc-900">
+    99→    99→              <Coins className="h-4 w-4 text-achala" /> Recurring UAE operating
+   100→   100→            </p>
+   101→   101→            <div className="achala-scroll mt-3 max-h-72 overflow-y-auto pr-1">
+   102→   102→              {MONTHLY_OPERATING.map((it) => (
+   103→   103→                <div key={it.item} className="flex items-baseline justify-between gap-3 border-b border-zinc-50 py-1.5 text-xs">
+   104→   104→                  <span className="text-zinc-600">{it.item}</span>
+   105→   105→                  <span className="font-mono text-zinc-900">
+   106→   106→                    {aedNum(it.monthly)}<span className="text-zinc-400">/mo</span>
+   107→   107→                  </span>
+   108→   108→                </div>
+   109→   109→              ))}
+   110→   110→            </div>
+   111→   111→            <div className="mt-3 flex items-baseline justify-between border-t-2 border-zinc-900 pt-2.5">
+   112→   112→              <span className="text-xs font-semibold text-zinc-950">Six-month recurring estimate</span>
+   113→   113→              <span className="font-mono text-base font-semibold text-achala">{aed(RECURRING_TOTAL.recurringEstimate)}</span>
+   114→   114→            </div>
+   115→   115→            <p className="mt-2 text-[10px] leading-relaxed text-zinc-500">
+   116→   116→              {aed(MONTHLY_OPERATING_TOTAL.monthly)}/month × 6 · advance funding {aed(12000)}/month with {aed(1070)} monthly variance retained February–June.
+   117→   117→            </p>
+   118→   118→          </Item>
+   119→   119→
+   120→   120→          {/* technology + reserves */}
+   121→   121→          <Item className="rounded-xl border border-zinc-200 bg-white p-5">
+   122→   122→            <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-zinc-900">
+   123→   123→              <ReceiptText className="h-4 w-4 text-achala" /> Technology & reserves
+   124→   124→            </p>
+   125→   125→            <div className="achala-scroll mt-3 max-h-72 overflow-y-auto pr-1">
+   126→   126→              {SUBSCRIPTIONS.map((it) => (
+   127→   127→                <div key={it.item} className="flex items-baseline justify-between gap-3 border-b border-zinc-50 py-1.5 text-xs">
+   128→   128→                  <span className="text-zinc-600">{it.item}</span>
+   129→   129→                  <span className="font-mono text-zinc-900">
+   130→   130→                    {aedNum(it.monthly)}<span className="text-zinc-400">/mo</span>
+   131→   131→                  </span>
+   132→   132→                </div>
+   133→   133→              ))}
+   134→   134→            </div>
+   135→   135→            <div className="mt-3 space-y-1.5 border-t-2 border-zinc-900 pt-2.5 text-xs">
+   136→   136→              <div className="flex justify-between"><span className="text-zinc-600">Subscriptions subtotal (Dec–Jun)</span><span className="font-mono font-semibold">{aed(SUBSCRIPTION_NOTES.subtotalTotal)}</span></div>
+   137→   137→              <div className="flex justify-between"><span className="text-zinc-600">Operational variance cushion</span><span className="font-mono font-semibold">{aed(RECURRING_TOTAL.techCushion)}</span></div>
+   138→   138→              <div className="flex justify-between"><span className="text-zinc-600">Approval-only reserve</span><span className="font-mono font-semibold">{aed(RECURRING_TOTAL.approvalOnlyReserve)}</span></div>
+   139→   139→            </div>
+   140→   140→            <p className="mt-2 text-[10px] leading-relaxed text-zinc-500">
+   141→   141→              {SUBSCRIPTION_NOTES.window}. {SUBSCRIPTION_NOTES.reserveNote}
+   142→   142→            </p>
+   143→   143→          </Item>
+   144→   144→        </div>
+   145→   145→
+   146→   146→        <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-3">
+   147→   147→          <StatTile accent animate rawValue={FUNDING_TOTAL.scheduled} value={aed(FUNDING_TOTAL.scheduled)} label="Scheduled gross funding" sub="Dec 41,860 · Jan 12,698 · Feb–Jun 24,698 each" source={{ doc: "A", location: "§10.4 Table 47" }} />
+   148→   148→          <StatTile animate rawValue={FUNDING_TOTAL.approvalOnlyReserve} value={aed(FUNDING_TOTAL.approvalOnlyReserve)} label="Approval-only reserve" sub="Drawn only against approved actual requirements — not a dated obligation" />
+   149→   149→          <StatTile animate rawValue={FUNDING_TOTAL.ceiling} value={aed(FUNDING_TOTAL.ceiling)} label="Planned funding ceiling" sub="Scheduled funding + reserve; excludes contingent commission and delivery costs" source={{ doc: "A", location: "Table 3" }} />
+   150→   150→        </div>
+   151→   151→      </Section>
+   152→   152→
+   153→   153→      <Section title="Dated payment calendar" caption="Actual cash flow — no December retainer; retainers in arrears thereafter">
+   154→   154→        <ChartFrame
+   155→   155→          title="Scheduled funding by month"
+   156→   156→          caption="Interactive — hover any month; the red line is the cumulative draw on the AED 178,048 schedule"
+   157→   157→          right={<SourceChip source={{ doc: "A", location: "§10.4 Table 47" }} />}
+   158→   158→          height={248}
+   159→   159→        >
+   160→   160→          <ComposedChart data={FUNDING_CHART} margin={{ left: 6, right: 12, top: 10, bottom: 2 }}>
+   161→   161→            <CartesianGrid stroke={ACHART.grid} vertical={false} />
+   162→   162→            <XAxis dataKey="month" tick={axisTick} tickLine={false} axisLine={{ stroke: ACHART.faint }} />
+   163→   163→            <YAxis tickFormatter={aedTick} tick={axisTick} tickLine={false} axisLine={false} width={52} />
+   164→   164→            {tip("Month", (v) => aedShort(v))}
+   165→   165→            <Bar dataKey="paymentAed" name="Payment in month" fill="url(#gradInk)" radius={[3, 3, 0, 0]} barSize={30} />
+   166→   166→            <Line
+   167→   167→              type="monotone"
+   168→   168→              dataKey="cumulativeAed"
+   169→   169→              name="Cumulative"
+   170→   170→              stroke={ACHART.accent}
+   171→   171→              strokeWidth={2.5}
+   172→   172→              dot={{ r: 3, fill: ACHART.accent, strokeWidth: 0 }}
+   173→   173→              activeDot={{ r: 5 }}
+   174→   174→            />
+   175→   175→          </ComposedChart>
+   176→   176→        </ChartFrame>
+   177→   177→
+   178→   178→        <div className="mt-4 grid grid-cols-1 gap-4 lg:grid-cols-2">
+   179→   179→          <Item className="overflow-hidden rounded-xl border border-zinc-200 bg-white">
+   180→   180→            <div className="border-b border-zinc-100 px-5 py-3">
+   181→   181→              <p className="text-xs font-semibold text-zinc-950">December 2026 — mobilisation funding</p>
+   182→   182→              <p className="text-[10px] text-zinc-400">Table 45</p>
+   183→   183→            </div>
+   184→   184→            <div className="achala-scroll max-h-80 overflow-y-auto px-5 pb-4">
+   185→   185→              {PAYMENTS_DECEMBER.map((p) => (
+   186→   186→                <div key={p.date + p.purpose} className="flex items-baseline justify-between gap-3 border-b border-zinc-50 py-2 text-xs">
+   187→   187→                  <div>
+   188→   188→                    <span className="font-mono text-[10px] font-semibold text-achala">{p.date}</span>
+   189→   189→                    <span className="ml-2 text-zinc-600">{p.purpose}</span>
+   190→   190→                    {p.note ? <span className="ml-1.5 text-[10px] text-zinc-400">({p.note})</span> : null}
+   191→   191→                  </div>
+   192→   192→                  <span className="font-mono text-zinc-900">{aedNum(p.aed)}</span>
+   193→   193→                </div>
+   194→   194→              ))}
+   195→   195→              <div className="mt-2 flex justify-between pt-1">
+   196→   196→                <span className="text-xs font-semibold text-zinc-950">December total</span>
+   197→   197→                <span className="font-mono text-sm font-semibold text-achala">{aed(DECEMBER_TOTAL)}</span>
+   198→   198→              </div>
+   199→   199→            </div>
+   200→   200→          </Item>
+   201→   201→
+   202→   202→          <div className="space-y-4">
+   203→   203→            <Item className="overflow-hidden rounded-xl border border-zinc-200 bg-white px-5 py-4">
+   204→   204→              <p className="text-xs font-semibold text-zinc-950">January 2027</p>
+   205→   205→              {PAYMENTS_JANUARY.map((p) => (
+   206→   206→                <div key={p.date + p.purpose} className="mt-2 flex items-baseline justify-between gap-3 border-b border-zinc-50 py-1.5 text-xs">
+   207→   207→                  <div>
+   208→   208→                    <span className="font-mono text-[10px] font-semibold text-achala">{p.date}</span>
+   209→   209→                    <span className="ml-2 text-zinc-600">{p.purpose}</span>
+   210→   210→                  </div>
+   211→   211→                  <span className="font-mono text-zinc-900">{aedNum(p.aed)}</span>
+   212→   212→                </div>
+   213→   213→              ))}
+   214→   214→              <div className="mt-1 flex justify-between pt-1">
+   215→   215→                <span className="text-xs font-semibold text-zinc-950">January total</span>
+   216→   216→                <span className="font-mono text-sm font-semibold text-achala">{aed(JANUARY_TOTAL)}</span>
+   217→   217→              </div>
+   218→   218→            </Item>
+   219→   219→
+   220→   220→            <Item className="rounded-xl border border-zinc-200 bg-white p-5">
+   221→   221→              <p className="text-xs font-semibold text-zinc-950">February – June — repeating pattern</p>
+   222→   222→              <div className="mt-3 grid grid-cols-3 gap-2 text-center">
+   223→   223→                <div className="rounded-lg bg-zinc-50 p-2.5">
+   224→   224→                  <p className="font-mono text-[10px] text-zinc-500">01st</p>
+   225→   225→                  <p className="mt-0.5 font-mono text-sm font-semibold text-zinc-950">{aedNum(MONTHLY_PATTERN.advance)}</p>
+   226→   226→                  <p className="text-[10px] text-zinc-400">Operating advance</p>
+   227→   227→                </div>
+   228→   228→                <div className="rounded-lg bg-zinc-50 p-2.5">
+   229→   229→                  <p className="font-mono text-[10px] text-zinc-500">05th–07th</p>
+   230→   230→                  <p className="mt-0.5 font-mono text-sm font-semibold text-zinc-950">{aedNum(MONTHLY_PATTERN.tools)}</p>
+   231→   231→                  <p className="text-[10px] text-zinc-400">Tools</p>
+   232→   232→                </div>
+   233→   233→                <div className="rounded-lg bg-[#fdf2f2] p-2.5">
+   234→   234→                  <p className="font-mono text-[10px] text-achala">Month-end</p>
+   235→   235→                  <p className="mt-0.5 font-mono text-sm font-semibold text-zinc-950">{aedNum(MONTHLY_PATTERN.retainerInArrears)}</p>
+   236→   236→                  <p className="text-[10px] text-zinc-500">Gross retainer · in arrears</p>
+   237→   237→                </div>
+   238→   238→              </div>
+   239→   239→              <div className="mt-3 flex items-baseline justify-between border-t border-zinc-100 pt-2">
+   240→   240→                <span className="text-xs font-semibold text-zinc-950">Monthly total</span>
+   241→   241→                <span className="font-mono text-sm font-semibold text-achala">{aed(MONTHLY_PATTERN.total)}</span>
+   242→   242→              </div>
+   243→   243→              <div className="mt-2 flex flex-wrap gap-1.5">
+   244→   244→                {PAYMENTS_MONTHLY.map((m) => (
+   245→   245→                  <span key={m.month} className="rounded-full border border-zinc-200 px-2 py-0.5 text-[10px] text-zinc-500">
+   246→   246→                    {m.month} · {m.retainerDate}
+   247→   247→                  </span>
+   248→   248→                ))}
+   249→   249→              </div>
+   250→   250→            </Item>
+   251→   251→
+   252→   252→            <Item className="rounded-xl border border-zinc-200 bg-white px-5 py-4">
+   253→   253→              {PAYMENTS_CLOSE.map((p) => (
+   254→   254→                <div key={p.date + p.purpose} className="flex items-baseline justify-between gap-3 border-b border-zinc-50 py-1.5 text-xs last:border-b-0">
+   255→   255→                  <div>
+   256→   256→                    <span className="font-mono text-[10px] font-semibold text-achala">{p.date}</span>
+   257→   257→                    <span className="ml-2 text-zinc-600">{p.purpose}</span>
+   258→   258→                  </div>
+   259→   259→                  <span className="font-mono text-zinc-500">{p.aed === 0 ? (p.note ? "TBD" : aedNum(0)) : aedNum(p.aed)}</span>
+   260→   260→                </div>
+   261→   261→              ))}
+   262→   262→            </Item>
+   263→   263→          </div>
+   264→   264→        </div>
+   265→   265→        <Item className="mt-3"><SourceChip source={{ doc: "A", location: "§10.4 Tables 45–47" }} /></Item>
+   266→   266→      </Section>
+   267→   267→
+   268→   268→      <Section title="Retainer anatomy & commission" caption="Personal accountability is explicit: the SDR allocation is protected; personal fees are at risk">
+   269→   269→        <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
+   270→   270→          <Item className="rounded-xl border border-zinc-200 bg-white p-5">
+   271→   271→            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-zinc-900">Gross retainer — {aed(ASSURANCE.grossRetainer)} over the term</p>
+   272→   272→            <div className="mt-4 flex h-12 overflow-hidden rounded-lg">
+   273→   273→              <motion.div initial={{ width: 0 }} animate={{ width: "83.33%" }} transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }} className="flex items-center justify-center bg-zinc-950 text-[10px] font-semibold text-white">
+   274→   274→                Personal · {aed(ASSURANCE.personalFees)}
+   275→   275→              </motion.div>
+   276→   276→              <motion.div initial={{ width: 0 }} animate={{ width: "16.67%" }} transition={{ duration: 0.8, delay: 0.15 }} className="flex items-center justify-center bg-achala text-[10px] font-semibold text-white">
+   277→   277→                SDR {aed(ASSURANCE.sdrAllocation)}
+   278→   278→              </motion.div>
+   279→   279→            </div>
+   280→   280→            <div className="mt-4 space-y-0">
+   281→   281→              <KV k="Personal consulting fees" v={`${aed(ASSURANCE.personalFees)} — ${aed(ASSURANCE.personalFeePerMonth)} per month × 6 · the portion voluntarily placed at risk (up to 70%)`} mono />
+   282→   282→              <KV k="Dedicated SDR allocation" v={`${aed(ASSURANCE.sdrAllocation)} — protected; India-based SDR included in the retainer, never part of the refundable base`} mono />
+   283→   283→              <KV k="December retainer" v="No December retainer — first month operates on establishment funding alone" />
+   284→   284→              <KV k="Ceiling boundary" v="The AED 179,672 ceiling excludes contingent sales commission and project delivery costs" />
+   285→   285→            </div>
+   286→   286→          </Item>
+   287→   287→
+   288→   288→          <Item className="rounded-xl border border-zinc-200 bg-white p-5">
+   289→   289→            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-zinc-900">Commission & settlement terms</p>
+   290→   290→            <div className="mt-4 space-y-0">
+   291→   291→              <KV k="Commission" v={`${ASSURANCE.commission.pct}% uncapped on all qualifying net Achala commitments signed by 2 July 2027`} mono />
+   292→   292→              <KV k="Payment" v={ASSURANCE.commission.payment} />
+   293→   293→              <KV k="Progression" v={ASSURANCE.commission.conversion} />
+   294→   294→              <KV k="Refund exclusions" v={ASSURANCE.exclusions.join(" · ")} />
+   295→   295→              <KV k="Settlement" v={ASSURANCE.settlement} />
+   296→   296→            </div>
+   297→   297→            <div className="mt-4 rounded-lg border border-zinc-200 bg-zinc-50 p-3">
+   298→   298→              <p className="flex items-start gap-2 text-[11px] leading-relaxed text-zinc-600">
+   299→   299→                <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-achala" />
+   300→   300→                {ASSURANCE.character} Refund cap equals {ASSURANCE.capShareOfGross} of the total gross retainer.
+   301→   301→              </p>
+   302→   302→            </div>
+   303→   303→          </Item>
+   304→   304→        </div>
+   305→   305→      </Section>
+   306→   306→
+   307→   307→      <AssuranceCalculator />
+   308→   308→
+   309→   309→      <Ch07Judgment />
+   310→   310→
+   311→   311→      {/* Bridge into Book II — the financial simulator */}
+   312→   312→      <Section
+   313→   313→        title="Where this chapter hands over — Book II"
+   314→   314→        caption="The mandate economics are settled above; reinvestment and recovery continue in the Financial Simulator"
+   315→   315→        right={<IntegrityChip label="Book II · Financial simulator — five modules" tone="neutral" />}
+   316→   316→      >
+   317→   317→        <Item className="overflow-hidden rounded-xl border border-zinc-950 bg-zinc-950">
+   318→   318→          <div className="grid grid-cols-1 gap-0 divide-y divide-zinc-800 md:grid-cols-5 md:divide-y-0 md:divide-x">
+   319→   319→            {[
+   320→   320→              { id: "F1", name: "Programme funding & cash ledger", detail: "Signed vs invoiced vs collected — the single-account waterfall" },
+   321→   321→              { id: "F2", name: "Timing scenarios", detail: "Delayed signings, delayed collections, no early business — eight cases" },
+   322→   322→              { id: "F3", name: "Break-even milestones", detail: "Achievement, economic, cash-flow and self-funding — separately dated" },
+   323→   323→              { id: "F4", name: "Settlement frameworks", detail: "Commission and refund — Options A, B and C, both parties" },
+   324→   324→              { id: "F5", name: "Achievement grid", detail: "No business through overachievement — the full financial picture" },
+   325→   325→            ].map((m) => (
+   326→   326→              <div key={m.id} className="p-5">
+   327→   327→                <p className="font-mono text-[10px] font-bold uppercase tracking-widest text-achala">{m.id}</p>
+   328→   328→                <p className="mt-1.5 text-xs font-semibold text-white">{m.name}</p>
+   329→   329→                <p className="mt-1 text-[11px] leading-relaxed text-zinc-400">{m.detail}</p>
+   330→   330→              </div>
+   331→   331→            ))}
+   332→   332→          </div>
+   333→   333→          <div className="border-t border-zinc-800 px-5 py-3">
+   334→   334→            <p className="text-[10px] text-zinc-500">Continue with the right arrow key → Book II · Financial simulator — same verified data model, one AED engine.</p>
+   335→   335→          </div>
+   336→   336→        </Item>
+   337→   337→      </Section>
+   338→   338→    </Reveal>
+   339→   339→  );
+   340→   340→}
+   341→   341→
+   342→   342→/* ==================== THE SINGLE FINANCIAL CALCULATOR ==================== */
+   343→   343→
+   344→   344→function AssuranceCalculator() {
+   345→   345→  const [achievedUsd, setAchievedUsd] = useState(0);
+   346→   346→  const [reliefUsd, setReliefUsd] = useState(0);
+   347→   347→  const [monthsPaid, setMonthsPaid] = useState(6);
+   348→   348→  const [assets, setAssets] = useState<boolean[]>([false, false, false, false]);
+   349→   349→
+   350→   350→  const assetReductionPct = useMemo(() => assets.filter(Boolean).length * 2.5, [assets]);
+   351→   351→  const result = useMemo(
+   352→   352→    () => computeAssurance({ achievedUsd, reliefUsd, monthsPaid, assetReductionPct }),
+   353→   353→    [achievedUsd, reliefUsd, monthsPaid, assetReductionPct]
+   354→   354→  );
+   355→   355→
+   356→   356→  const applyPreset = (level: number) => {
+   357→   357→    setReliefUsd(0);
+   358→   358→    setMonthsPaid(6);
+   359→   359→    setAssets([false, false, false, false]);
+   360→   360→    setAchievedUsd(Math.round((level / 100) * ASSURANCE.targetUsd));
+   361→   361→  };
+   362→   362→
+   363→   363→  return (
+   364→   364→    <Section
+   365→   365→      title="Performance assurance — the refund engine"
+   366→   366→      caption="Replicating Document A §10.5 exactly; relief, months-paid caps and accepted-asset adjustments fully bounded"
+   367→   367→      right={
+   368→   368→        <div className="flex items-center gap-2">
+   369→   369→          <Calculator className="h-4 w-4 text-achala" />
+   370→   370→          <IntegrityChip label="Bounded fee adjustment — not a revenue guarantee" tone="amber" />
+   371→   371→        </div>
+   372→   372→      }
+   373→   373→    >
+   374→   374→      <Item className="overflow-hidden rounded-xl border border-zinc-200 bg-white">
+   375→   375→        <div className="grid grid-cols-1 lg:grid-cols-5">
+   376→   376→          {/* inputs */}
+   377→   377→          <div className="space-y-6 border-b border-zinc-100 p-6 lg:col-span-2 lg:border-b-0 lg:border-r">
+   378→   378→            <div>
+   379→   379→              <div className="flex items-baseline justify-between">
+   380→   380→                <label className="text-xs font-semibold uppercase tracking-wider text-zinc-700">Eligible signed value</label>
+   381→   381→                <span className="font-mono text-xs text-zinc-500">{usdSource(achievedUsd)} → {aed(usdToAed(achievedUsd))}</span>
+   382→   382→              </div>
+   383→   383→              <Input
+   384→   384→                type="number"
+   385→   385→                min={0}
+   386→   386→                max={1000000}
+   387→   387→                step={5000}
+   388→   388→                value={achievedUsd}
+   389→   389→                onChange={(e) => setAchievedUsd(Math.max(0, Math.min(1000000, Number(e.target.value) || 0)))}
+   390→   390→                className="mt-2 border-zinc-300 font-mono"
+   391→   391→                aria-label="Eligible signed contract value in USD"
+   392→   392→              />
+   393→   393→              <Slider
+   394→   394→                value={[Math.min(achievedUsd, ASSURANCE.targetUsd)]}
+   395→   395→                min={0}
+   396→   396→                max={ASSURANCE.targetUsd}
+   397→   397→                step={2500}
+   398→   398→                onValueChange={(v) => setAchievedUsd(v[0])}
+   399→   399→                className="mt-3 [&_[data-slot=slider-range]]:bg-achala [&_[data-slot=slider-thumb]]:border-achala"
+   400→   400→                aria-label="Eligible signed value slider"
+   401→   401→              />
+   402→   402→              <p className="mt-1.5 text-[10px] text-zinc-400">Net Achala committed value in USD, counted under the Table 4 eligibility rules.</p>
+   403→   403→            </div>
+   404→   404→
+   405→   405→            <div>
+   406→   406→              <div className="flex items-baseline justify-between">
+   407→   407→                <label className="text-xs font-semibold uppercase tracking-wider text-zinc-700">Dependency relief</label>
+   408→   408→                <span className="font-mono text-xs text-zinc-500">{usdSource(reliefUsd)}</span>
+   409→   409→              </div>
+   410→   410→              <Input
+   411→   411→                type="number"
+   412→   412→                min={0}
+   413→   413→                max={ASSURANCE.targetUsd}
+   414→   414→                step={5000}
+   415→   415→                value={reliefUsd}
+   416→   416→                onChange={(e) => setReliefUsd(Math.max(0, Math.min(ASSURANCE.targetUsd, Number(e.target.value) || 0)))}
+   417→   417→                className="mt-2 border-zinc-300 font-mono"
+   418→   418→                aria-label="Approved dependency relief in USD"
+   419→   419→              />
+   420→   420→              <p className="mt-1.5 text-[10px] text-zinc-400">Evidenced Achala-caused losses deducted from the USD 500K target (§11.3). Effective target: {usdSource(result.effectiveTargetUsd)}.</p>
+   421→   421→            </div>
+   422→   422→
+   423→   423→            <div>
+   424→   424→              <label className="text-xs font-semibold uppercase tracking-wider text-zinc-700">Personal retainer months paid</label>
+   425→   425→              <div className="mt-2 flex gap-1.5">
+   426→   426→                {[1, 2, 3, 4, 5, 6].map((m) => (
+   427→   427→                  <button
+   428→   428→                    key={m}
+   429→   429→                    onClick={() => setMonthsPaid(m)}
+   430→   430→                    className={`h-9 flex-1 rounded-md border font-mono text-xs font-semibold transition-colors ${
+   431→   431→                      monthsPaid === m ? "border-achala bg-[#fdf2f2] text-achala" : "border-zinc-200 text-zinc-500 hover:border-zinc-400"
+   432→   432→                    }`}
+   433→   433→                    aria-pressed={monthsPaid === m}
+   434→   434→                  >
+   435→   435→                    {m}
+   436→   436→                  </button>
+   437→   437→                ))}
+   438→   438→              </div>
+   439→   439→              <p className="mt-1.5 text-[10px] text-zinc-400">
+   440→   440→                Shorter engagement caps the refund at the lesser of AED 42,000 and 70% of eligible personal fees paid ({aed(monthsPaid * ASSURANCE.personalFeePerMonth)} paid).
+   441→   441→              </p>
+   442→   442→            </div>
+   443→   443→
+   444→   444→            <div>
+   445→   445→              <label className="text-xs font-semibold uppercase tracking-wider text-zinc-700">Accepted business assets (Table 52)</label>
+   446→   446→              <div className="mt-2 space-y-2">
+   447→   447→                {ASSURANCE.assetCategories.map((c, i) => (
+   448→   448→                  <label key={c.name} className="flex cursor-pointer items-center gap-2.5 text-xs text-zinc-700">
+   449→   449→                    <Checkbox
+   450→   450→                      checked={assets[i]}
+   451→   451→                      onCheckedChange={(v) => setAssets((a) => a.map((x, j) => (j === i ? v === true : x)))}
+   452→   452→                      className="data-[state=checked]:border-achala data-[state=checked]:bg-achala"
+   453→   453→                    />
+   454→   454→                    <span className="flex-1 leading-snug">{c.name}</span>
+   455→   455→                    <span className="font-mono text-[10px] text-zinc-400">{c.pct}%</span>
+   456→   456→                  </label>
+   457→   457→                ))}
+   458→   458→              </div>
+   459→   459→              <p className="mt-1.5 text-[10px] text-zinc-400">Applied after dependency relief · total cap {ASSURANCE.assetCapPct}% · current: {assetReductionPct}%</p>
+   460→   460→            </div>
+   461→   461→          </div>
+   462→   462→
+   463→   463→          {/* results */}
+   464→   464→          <div className="relative p-6 lg:col-span-3">
+   465→   465→            <div className="pointer-events-none absolute right-0 top-0 h-56 w-56 translate-x-16 -translate-y-16 rounded-full bg-achala/[0.05] blur-2xl" />
+   466→   466→            <p className="text-xs font-semibold uppercase tracking-wider text-zinc-500">Base refund (full-term formula)</p>
+   467→   467→            <p className="mt-1 font-mono text-[11px] text-zinc-400">
+   468→   468→              AED 42,000 × max(0, ({usdSource(result.effectiveTargetUsd)} − {usdSource(achievedUsd)}) ÷ {usdSource(result.effectiveTargetUsd)})
+   469→   469→            </p>
+   470→   470→
+   471→   471→            <div className="mt-5 flex flex-wrap items-end gap-x-10 gap-y-4">
+   472→   472→              <div>
+   473→   473→                <p className="text-[11px] font-medium uppercase tracking-wider text-zinc-400">Achievement</p>
+   474→   474→                <p className="mt-1 font-mono text-3xl font-semibold text-zinc-950">{result.achievementPct.toFixed(2)}%</p>
+   475→   475→              </div>
+   476→   476→              <div className="flex-1" />
+   477→   477→              <div className="text-right">
+   478→   478→                <p className="text-[11px] font-medium uppercase tracking-wider text-zinc-400">Final refund due</p>
+   479→   479→                <p className="mt-1 font-mono text-4xl font-semibold tracking-tight text-achala md:text-5xl">
+   480→   480→                  <AnimatedNumber value={result.finalRefundAed} format={(v) => `AED ${aedNum(Math.round(v * 100) / 100, { decimals: true })}`} />
+   481→   481→                </p>
+   482→   482→              </div>
+   483→   483→            </div>
+   484→   484→
+   485→   485→            <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-3">
+   486→   486→              <div className="rounded-lg border border-zinc-100 bg-zinc-50 p-3">
+   487→   487→                <p className="text-[10px] uppercase tracking-wider text-zinc-400">Base refund</p>
+   488→   488→                <p className="mt-0.5 font-mono text-sm font-semibold text-zinc-950">{aed(result.baseRefundAed, { decimals: true })}</p>
+   489→   489→              </div>
+   490→   490→              <div className="rounded-lg border border-zinc-100 bg-zinc-50 p-3">
+   491→   491→                <p className="text-[10px] uppercase tracking-wider text-zinc-400">Shorter-engagement cap</p>
+   492→   492→                <p className="mt-0.5 font-mono text-sm font-semibold text-zinc-950">{result.capAppliedAed === null ? "Not applied" : aed(result.capAppliedAed, { decimals: true })}</p>
+   493→   493→              </div>
+   494→   494→              <div className="rounded-lg border border-zinc-100 bg-zinc-50 p-3">
+   495→   495→                <p className="text-[10px] uppercase tracking-wider text-zinc-400">Asset adjustment</p>
+   496→   496→                <p className="mt-0.5 font-mono text-sm font-semibold text-zinc-950">−{result.assetReductionPct}%</p>
+   497→   497→              </div>
+   498→   498→            </div>
+   499→   499→
+   500→   500→            <AnimatePresence>
+   501→   501→              {result.notes.length > 0 && (
+   502→   502→                <motion.ul initial={{ opacity: 0, height: 0 }} animate={{ opacity: 1, height: "auto" }} exit={{ opacity: 0, height: 0 }} className="mt-4 space-y-1.5 overflow-hidden">
+   503→   503→                  {result.notes.map((n) => (
+   504→   504→                    <li key={n} className="flex gap-2 rounded-lg bg-[#fdf5f5] px-3 py-2 text-[11px] leading-relaxed text-zinc-700">
+   505→   505→                      <ShieldCheck className="mt-0.5 h-3 w-3 shrink-0 text-achala" /> {n}
+   506→   506→                    </li>
+   507→   507→                  ))}
+   508→   508→                </motion.ul>
+   509→   509→              )}
+   510→   510→            </AnimatePresence>
+   511→   511→
+   512→   512→            {/* Table 49 verification strip */}
+   513→   513→            <div className="mt-6 border-t border-zinc-100 pt-4">
+   514→   514→              <div className="mb-2 flex items-center justify-between">
+   515→   515→                <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-400">Table 49 presets — click to verify against the published levels</p>
+   516→   516→                <SourceChip source={{ doc: "A", location: "§10.5 Table 49" }} />
+   517→   517→              </div>
+   518→   518→              <div className="grid grid-cols-5 gap-2">
+   519→   519→                {PRESET_LEVELS.map((lvl, i) => (
+   520→   520→                  <button
+   521→   521→                    key={lvl}
+   522→   522→                    onClick={() => applyPreset(lvl)}
+   523→   523→                    className={`rounded-lg border p-2.5 text-center transition-all hover:border-achala hover:shadow-sm ${
+   524→   524→                      achievedUsd === Math.round((lvl / 100) * ASSURANCE.targetUsd) && reliefUsd === 0 && monthsPaid === 6 && assetReductionPct === 0
+   525→   525→                        ? "border-achala bg-[#fdf2f2]"
+   526→   526→                        : "border-zinc-200 bg-white"
+   527→   527→                    }`}
+   528→   528→                  >
+   529→   529→                    <p className="font-mono text-[11px] font-semibold text-zinc-950">{lvl}%</p>
+   530→   530→                    <p className="mt-0.5 font-mono text-[10px] text-achala">{aed(ASSURANCE.presetRefunds[i])}</p>
+   531→   531→                  </button>
+   532→   532→                ))}
+   533→   533→              </div>
+   534→   534→
+   535→   535→              <div className="mt-4">
+   536→   536→                <ChartFrame
+   537→   537→                  title="The refund ladder — performance-linked recovery"
+   538→   538→                  caption="Click any rung to load that scenario; red marks the rung currently loaded in the engine"
+   539→   539→                  height={170}
+   540→   540→                >
+   541→   541→                  <BarChart
+   542→   542→                    data={REFUND_LADDER}
+   543→   543→                    margin={{ left: 6, right: 12, top: 8, bottom: 2 }}
+   544→   544→                    onClick={(e: unknown) => {
+   545→   545→                      const idx = (e as { activeTooltipIndex?: number } | null)?.activeTooltipIndex;
+   546→   546→                      if (typeof idx === "number" && REFUND_LADDER[idx]) applyPreset(REFUND_LADDER[idx].level);
+   547→   547→                    }}
+   548→   548→                  >
+   549→   549→                    <CartesianGrid stroke={ACHART.grid} vertical={false} />
+   550→   550→                    <XAxis dataKey="levelLabel" tick={axisTick} tickLine={false} axisLine={{ stroke: ACHART.faint }} />
+   551→   551→                    <YAxis tickFormatter={aedTick} tick={axisTick} tickLine={false} axisLine={false} width={52} domain={[0, 42000]} />
+   552→   552→                    {tip("Achievement", (v) => aedShort(v))}
+   553→   553→                    <Bar dataKey="refundAed" name="Base refund" radius={[3, 3, 0, 0]} barSize={30} cursor="pointer">
+   554→   554→                      {REFUND_LADDER.map((r) => (
+   555→   555→                        <Cell
+   556→   556→                          key={r.level}
+   557→   557→                          fill={
+   558→   558→                            achievedUsd === Math.round((r.level / 100) * ASSURANCE.targetUsd) && reliefUsd === 0 && monthsPaid === 6 && assetReductionPct === 0
+   559→   559→                              ? ACHART.accent
+   560→   560→                              : ACHART.ink
+   561→   561→                          }
+   562→   562→                        />
+   563→   563→                      ))}
+   564→   564→                    </Bar>
+   565→   565→                  </BarChart>
+   566→   566→                </ChartFrame>
+   567→   567→              </div>
+   568→   568→            </div>
+   569→   569→
+   570→   570→            {/* worked example */}
+   571→   571→            <div className="mt-4 rounded-lg border border-zinc-200 bg-zinc-50 p-3">
+   572→   572→              <p className="text-[11px] leading-relaxed text-zinc-600">
+   573→   573→                <span className="font-semibold text-zinc-900">Worked example (§11.3):</span> USD 100K relief and USD 250K signed against a USD 400K effective target yield 62.5%
+   574→   574→                achievement and <span className="font-mono font-semibold text-achala">{aed(ASSURANCE.reliefExample.refundAed)}</span> base refund.{" "}
+   575→   575→                <button className="ml-1 rounded border border-zinc-300 bg-white px-1.5 py-0.5 text-[10px] font-medium text-zinc-600 hover:border-achala hover:text-achala"
+   576→   576→                  onClick={() => { setReliefUsd(ASSURANCE.reliefExample.reliefUsd); setAchievedUsd(ASSURANCE.reliefExample.achievedUsd); setMonthsPaid(6); setAssets([false, false, false, false]); }}>
+   577→   577→                  Try it
+   578→   578→                </button>
+   579→   579→              </p>
+   580→   580→            </div>
+   581→   581→          </div>
+   582→   582→        </div>
+   583→   583→      </Item>
+   584→   584→
+   585→   585→      <Item className="mt-4 flex flex-wrap items-center gap-2">
+   586→   586→        <SourceChip source={{ doc: "A", location: "§10.5, §11.3.4, Tables 48–52" }} />
+   587→   587→        <IntegrityChip label="Refunds never negative · 2-dp rounding · one AED display layer" tone="neutral" />
+   588→   588→        <span className="text-[11px] text-zinc-400">Independent validation: all five published levels and the §11.3 worked example reproduce exactly.</span>
+   589→   589→      </Item>
+   590→   590→    </Section>
+   591→   591→  );
+   592→   592→}
+   593→   593→

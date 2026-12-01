@@ -1,7 +1,7 @@
 import { usdToAed, type SourceRef } from "./fx";
 
 /**
- * Chapter 05 — Commercial Engagement Models
+ * Commercial Engagement Models
  * Source: Document C §01 Commercial Methodology; Document A §7 + per-account pricing framework
  */
 export const METHODOLOGY: { step: string; evidence: string; decision: string; control: string; role: string }[] = [
@@ -39,23 +39,23 @@ export const PRICING = {
 
 export const ENGAGEMENT_PATTERN = {
   entry: {
-    name: "Entry — paid assessment",
+    name: "Entry: paid assessment",
     definition: "Assessment, baseline and agreed demonstration. Bounded scope (one journey / one workflow / one channel), synthetic data, agreed measures before the demo.",
   },
   core: {
-    name: "Core — bounded implementation",
+    name: "Core: bounded implementation",
     definition: "Bounded implementation and acceptance testing. Milestone-priced, acceptance criteria agreed, signed PO/SOW before mobilisation.",
   },
   credit: {
     name: "Entry-fee credit / overlap",
-    definition: "Editable adjustment if entry fees are credited toward implementation. Default is AED 0 — core and entry are separate only if not credited or overlapping.",
+    definition: "Editable adjustment if entry fees are credited toward implementation. Default is AED 0; core and entry are separate only if not credited or overlapping.",
   },
   rules: [
     "Trade scope, not arbitrary discounts.",
     "Reduce scope or interfaces before reducing fees.",
     "Agree acceptance criteria and measures before any demonstration.",
     "Proceed only with a business sponsor, measurable gap, budget/approval route and suitable delivery scope.",
-    "If an incumbent covers the need, offer co-delivery or a separate work package — never a platform replacement pitch.",
+    "If an incumbent covers the need, offer co-delivery or a separate work package. Never a platform replacement pitch.",
   ],
 };
 
@@ -71,4 +71,4 @@ export const PRIORITY_CRITERIA: { criterion: string; weight: number }[] = [
 ];
 
 export const PRIORITY_RULE =
-  "Score 1 (weak) to 5 (strong) only where there is evidence. Leave unknowns blank. Weighted percentage appears only when every criterion has a score. A score is not a sales probability. Not assessed in this revision — completed after validation.";
+  "Score 1 (weak) to 5 (strong) only where there is evidence. Leave unknowns blank. Weighted percentage appears only when every criterion has a score. A score is not a sales probability. Not assessed in this revision; completed after validation.";

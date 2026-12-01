@@ -43,14 +43,14 @@ export default function Ch05() {
     <Reveal className="space-y-2">
       <ChapterHeader
         num="05"
-        kicker="Chapter 05 · How Achala sells"
+        kicker="How we sell"
         title="Bounded entry engagements that earn the larger scope"
-        lead="Research to commercial decision is a controlled method: every hypothesis passes an eight-step process before money or time is committed. Entry engagements are paid and bounded; core scope is milestone-priced and mobilises only on a signed PO/SOW — evidence, not enthusiasm, buys the larger scope."
+        lead="Every hypothesis passes the same eight steps before money or time is committed. Entry engagements are paid and bounded. Core scope is milestone-priced and mobilises only on a signed PO/SOW. Evidence, not enthusiasm, buys the larger scope."
       />
 
       <Section
-        title="Research to commercial decision — eight controlled steps"
-        caption="Select a step — every hypothesis passes all eight before money or time is committed"
+        title="Research to commercial decision: eight controlled steps"
+        caption="Select a step: what it requires, what it decides, who is accountable"
         right={<span className="font-mono text-[11px] text-zinc-400">{String(step + 1).padStart(2, "0")} / 08</span>}
       >
         <Item className="rounded-xl border border-zinc-200 bg-white p-4">
@@ -110,7 +110,7 @@ export default function Ch05() {
       <Section
         title="Evidence classification and limits"
         caption="What each class of statement is allowed to claim"
-        right={<IntegrityChip label="Customer validated — none established in this revision" tone="amber" />}
+        right={<IntegrityChip label="Customer validated: none established in this revision" tone="amber" />}
       >
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {EVIDENCE_CLASSES.map((e, i) => (
@@ -127,7 +127,7 @@ export default function Ch05() {
         </div>
       </Section>
 
-      <Section title="The engagement pattern" caption="Bounded entry that earns the larger scope — never an open-ended pitch">
+      <Section title="The engagement pattern" caption="Paid entry, milestone-priced core. Never an open-ended pitch.">
         <div className="flex flex-col gap-3 lg:flex-row lg:items-center">
           {PATTERN_STAGES.map((s, i) => (
             <Fragment key={s.name}>
@@ -177,7 +177,7 @@ export default function Ch05() {
         </Item>
       </Section>
 
-      <Section title="Pricing framework" caption="Proposed blended offshore billing band — gated on validated cost">
+      <Section title="Pricing framework" caption="Proposed blended offshore billing band, gated on validated cost">
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
           <StatTile
             accent
@@ -194,11 +194,11 @@ export default function Ch05() {
         </div>
         <Item className="mt-4 flex flex-wrap items-center gap-2">
           <IntegrityChip label="Do not quote until cost is validated" tone="amber" />
-          <span className="text-[11px] text-zinc-400">Basis and gate restated from the account pricing assumptions in Document C.</span>
+          <span className="text-[11px] text-zinc-400">Basis and gate restated from the account pricing assumptions.</span>
         </Item>
       </Section>
 
-      <Section title="Pursuit priority scoring" caption="Weighted 1–5 scoring — percentages appear only when every criterion has a score">
+      <Section title="Pursuit priority scoring" caption="Weighted 1–5 scoring. Percentages appear only when every criterion has a score">
         <Item className="rounded-xl border border-zinc-200 bg-white p-5">
           <div className="grid gap-x-10 sm:grid-cols-2">
             {PRIORITY_CRITERIA.map((c, i) => {
